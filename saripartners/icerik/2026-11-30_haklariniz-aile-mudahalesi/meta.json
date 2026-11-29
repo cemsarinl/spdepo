@@ -1,7 +1,7 @@
 {
   "saat": "10:00",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tarih": "2026-11-30",
   "tur": "haklariniz",
   "format": "carousel",
@@ -18,5 +18,6 @@
     "Yargıtay kararında kusur sayılan üç davranış.",
     "Tepki olarak evi terk eden eşin durumu.",
     "Ne yapmalı: not alma, delil saklama, koruma kararı."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 29.11.2026"
 }

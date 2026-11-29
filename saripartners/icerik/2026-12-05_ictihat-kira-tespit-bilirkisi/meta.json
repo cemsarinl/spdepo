@@ -1,7 +1,7 @@
 {
   "saat": "10:00",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tarih": "2026-12-05",
   "tur": "ictihat",
   "format": "carousel",
@@ -20,5 +20,6 @@
     "Yapılacak incelemenin adımları.",
     "Sonuç ve uygulama notları.",
     "Künye."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 29.11.2026"
 }

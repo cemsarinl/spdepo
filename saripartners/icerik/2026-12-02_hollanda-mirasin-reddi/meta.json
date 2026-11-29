@@ -1,7 +1,7 @@
 {
   "saat": "10:00",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tarih": "2026-12-02",
   "tur": "hollanda",
   "format": "carousel",
@@ -18,5 +18,6 @@
     "Krem zeminde 'Türkiye'deki yakınınızdan borçlu miras mı kaldı?' ve büyük harflerle '3 AY içinde reddetme hakkınız var.'",
     "Mirasın reddinin yolu: sulh hukuk mahkemesi, vekil, kayıtsız şartsız beyan.",
     "Dikkat edilecekler: sürenin başlangıcı, sürenin kaçırılması, mirastan mal almak."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 29.11.2026"
 }

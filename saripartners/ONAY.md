@@ -43,7 +43,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Kararda 'ailesinin kadına hakaretine sessiz kaldığı' ifadesi geçiyor; kapakta 'eşinizin ailesi' olarak genelleştirildi.
 - [ ] Konu, @buseninhakkin yorum analizinde en çok ilgi gören başlıktan (kayınvalide ve aile müdahalesi) seçildi.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -69,7 +69,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 
 - [ ] Kanca metni videonun içeriğiyle örtüşüyor mu?
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -107,7 +107,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Gönderi, Türkiye'de yaşayan yakının terekesiyle sınırlıdır; Hollanda'da yerleşik kişinin mirasında AB Miras Tüzüğü ayrıca değerlendirilir.
 - [ ] Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -129,7 +129,7 @@ Erişilebilirlik bir lütuf değil, haktır. ♿
 
 - [ ] Genel kontrol.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -154,7 +154,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 
 - [ ] 30 Kasım kaydırmalısının Reels sürümü; içerik aynıdır.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -186,7 +186,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Basında 24 Kasım'da yer alan 'yeni sözleşme beş yıllık süreyi sıfırlamaz' kararı UltraLaw deposunda bulunamadı; bu yüzden işlenmedi.
 - [ ] TBK m. 344/3 metni UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -213,6 +213,6 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 
 - [ ] 2 Aralık kaydırmalısının Reels sürümü; içerik aynıdır.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
