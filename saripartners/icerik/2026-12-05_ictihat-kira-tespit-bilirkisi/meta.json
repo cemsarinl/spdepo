@@ -1,0 +1,24 @@
+{
+  "saat": "10:00",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "tarih": "2026-12-05",
+  "tur": "ictihat",
+  "format": "carousel",
+  "kaynaklar": [
+    "Yargıtay 3. HD, E. 2026/1265, K. 2026/3231, 20.05.2026 (UltraLaw deposunda dava özeti, gerekçe ve hüküm okundu; bozma, oy birliği)"
+  ],
+  "dogrulanacak": [
+    "Kararın ilk derece ve istinaf gerekçelerini içeren orta bölümü (yaklaşık 2.000 karakter) okunmadı; gönderi yalnızca dava özeti, Yargıtay gerekçesi ve hükme dayanıyor.",
+    "Basında 24 Kasım'da yer alan 'yeni sözleşme beş yıllık süreyi sıfırlamaz' kararı UltraLaw deposunda bulunamadı; bu yüzden işlenmedi.",
+    "TBK m. 344/3 metni UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu."
+  ],
+  "alt_text": [
+    "Antrasit zeminde 'Kira tespitinde internet ilanı ortalaması yetmez.' başlığı ve karar künyesi.",
+    "Olay özeti.",
+    "Dairenin değerlendirmesi.",
+    "Yapılacak incelemenin adımları.",
+    "Sonuç ve uygulama notları.",
+    "Künye."
+  ]
+}

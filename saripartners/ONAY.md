@@ -1,147 +1,60 @@
-# Onay paketi: 23 Kasım Pazartesi – 29 Kasım Pazar
+# Onay paketi: 30 Kasım Pazartesi – 6 Aralık Pazar
 
 Onaylamak için sohbete gönderilerin tarihlerini yazmanız yeterli, örneğin **"16, 17 ve 18 Kasım'ı onaylıyorum"**. Düzeltme isterseniz tarihi ve değişikliği yazın. Onaylanan gönderiler planlanan gün sabah 09:50'de yayınlanır.
 
 | # | Tarih | Seri | Format | Önizleme |
 |---|---|---|---|---|
-| 1 | 23 Kasım Pazartesi 10:00 | Haftanın Gündemi · Haklarınız | Kaydırmalı | [önizleme](onay/01_2026-11-23_haklariniz-ucus-iptali.jpg) |
-| 2 | 24 Kasım Salı 09:30 | Özel Günler | Tek görsel | [önizleme](onay/02_2026-11-24_ogretmenler-gunu.jpg) |
-| 3 | 25 Kasım Çarşamba 10:00 | Özel Günler | Reels | [önizleme](onay/03_2026-11-25_kadina-siddet.jpg) |
-| 4 | 26 Kasım Perşembe 10:00 | Hollanda'daki Türkler | Kaydırmalı | [önizleme](onay/04_2026-11-26_hollanda-ev-satisi.jpg) |
-| 5 | 27 Kasım Cuma 10:00 | Bu Senin Hakkın | Reels | [önizleme](onay/05_2026-11-27_repost-iade-yoktur.jpg) |
-| 6 | 28 Kasım Cumartesi 10:00 | İçtihat Notu | Kaydırmalı | [önizleme](onay/06_2026-11-28_ictihat-ibk-ilk-uygulama.jpg) |
-| 7 | 29 Kasım Pazar 10:00 | Haftanın Gündemi · Haklarınız | Reels | [önizleme](onay/07_2026-11-29_reels-ucus-iptali.jpg) |
+| 1 | 30 Kasım Pazartesi 10:00 | Haftanın Gündemi · Haklarınız | Kaydırmalı | [önizleme](onay/01_2026-11-30_haklariniz-aile-mudahalesi.jpg) |
+| 2 | 1 Aralık Salı 10:00 | Bu Senin Hakkın | Reels | [önizleme](onay/02_2026-12-01_repost-whatsapp-delil.jpg) |
+| 3 | 2 Aralık Çarşamba 10:00 | Hollanda'daki Türkler | Kaydırmalı | [önizleme](onay/03_2026-12-02_hollanda-mirasin-reddi.jpg) |
+| 4 | 3 Aralık Perşembe 10:00 | Özel Günler | Tek görsel | [önizleme](onay/04_2026-12-03_engelliler-gunu.jpg) |
+| 5 | 4 Aralık Cuma 10:00 | Haftanın Gündemi · Haklarınız | Reels | [önizleme](onay/05_2026-12-04_reels-aile-mudahalesi.jpg) |
+| 6 | 5 Aralık Cumartesi 10:00 | İçtihat Notu | Kaydırmalı | [önizleme](onay/06_2026-12-05_ictihat-kira-tespit-bilirkisi.jpg) |
+| 7 | 6 Aralık Pazar 10:00 | Hollanda'daki Türkler | Reels | [önizleme](onay/07_2026-12-06_reels-mirasin-reddi.jpg) |
 
 
-## 1. 23 Kasım Pazartesi · Haftanın Gündemi · Haklarınız · Kaydırmalı
+## 1. 30 Kasım Pazartesi · Haftanın Gündemi · Haklarınız · Kaydırmalı
 
-![2026-11-23_haklariniz-ucus-iptali](onay/01_2026-11-23_haklariniz-ucus-iptali.jpg)
+![2026-11-30_haklariniz-aile-mudahalesi](onay/01_2026-11-30_haklariniz-aile-mudahalesi.jpg)
 
 **Açıklama metni:**
 
 ```
-Uçuşunuz fırtına yüzünden iptal edildiyse bilet paranızı geri alabilirsiniz. ✈️
+Eşinizin ailesi size hakaret ederken eşiniz sessiz kalıyorsa, bu sessizlik boşanma davasında kusur sayılabilir. ⚖️
 
-Havayolu size şunları sağlamak zorundadır:
-1️⃣ Bilet iadesi veya yeni uçuş. Seçim sizindir.
-2️⃣ Bekleme sürenize göre yiyecek ve içecek.
-3️⃣ Gerekirse konaklama ve ulaşım.
+Yargıtay 2. Hukuk Dairesi bir kararında şu davranışları kusur olarak kabul etti:
+1️⃣ Ailesinin eşine hakaretine sessiz kalmak.
+2️⃣ Bağımsız konut sağlamamak.
+3️⃣ Eşini evden kovmak.
 
-Fırtına gibi olağanüstü hâllerde ayrıca tazminat ödenmez. İptal havayolundan kaynaklanıyorsa iç hatta 100 avro, dış hatta mesafeye göre 250, 400 veya 600 avro tazminat ödenir.
+Aynı kararda, eşinin kusurlu davranışları yüzünden tepki olarak evden ayrılan kadına kusur yüklenmedi. Her olay kendi koşullarına göre değerlendirilir.
 
-Yakında uçacak birine gönderin.
+Bu bilgiye ihtiyacı olan birine gönderin.
 
-Kaynak: Hava Yoluyla Seyahat Eden Yolcuların Haklarına Dair Yönetmelik (SHY-YOLCU).
+Kaynak: Yargıtay 2. HD, E. 2024/4478, K. 2025/1756, 20.02.2025; Türk Medeni Kanunu m. 166.
 Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
 
-#yolcuhakları #uçuşiptali #tüketicihakları #haklarınız
+#boşanma #ailehukuku #yargıtay #haklarınız
 ```
 
 **Kontrol edilecekler:**
 
-- [ ] Tazminat tutarları (100 / 250 / 400 / 600 avro) ve yedi günlük iade süresi ikincil kaynaklardan alındı; SHY-YOLCU metninden teyit edilmeli. Büroda UltraLaw açık olmadığı için yönetmelik metni açılamadı.
-- [ ] İptal en az 14 gün önce bildirilmişse tazminat doğmaz; gönderide bu ayrıntı yer almıyor.
+- [ ] TMK m. 166 metni UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu.
+- [ ] Kararda 'ailesinin kadına hakaretine sessiz kaldığı' ifadesi geçiyor; kapakta 'eşinizin ailesi' olarak genelleştirildi.
+- [ ] Konu, @buseninhakkin yorum analizinde en çok ilgi gören başlıktan (kayınvalide ve aile müdahalesi) seçildi.
 
-**Durum:** ✅ Onaylandı
+**Durum:** ⏳ Onay bekliyor
 
 ---
 
-## 2. 24 Kasım Salı · Özel Günler · Tek görsel
+## 2. 1 Aralık Salı · Bu Senin Hakkın · Reels
 
-![2026-11-24_ogretmenler-gunu](onay/02_2026-11-24_ogretmenler-gunu.jpg)
+![2026-12-01_repost-whatsapp-delil](onay/02_2026-12-01_repost-whatsapp-delil.jpg)
 
 **Açıklama metni:**
 
 ```
-Hakkı, adaleti ve sorumluluğu bize ilk kez sınıfta anlattılar. 📚
-
-Başta Başöğretmenimiz Mustafa Kemal Atatürk olmak üzere tüm öğretmenlerimizin 24 Kasım Öğretmenler Günü'nü saygıyla kutlarız.
-
-#24KasımÖğretmenlerGünü #ÖğretmenlerGünü
-```
-
-**Kontrol edilecekler:**
-
-- [ ] Genel kontrol
-
-**Durum:** ✅ Onaylandı
-
----
-
-## 3. 25 Kasım Çarşamba · Özel Günler · Reels
-
-![2026-11-25_kadina-siddet](onay/03_2026-11-25_kadina-siddet.jpg)
-
-**Açıklama metni:**
-
-```
-25 Kasım, Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü. 🟣
-
-6284 sayılı Kanun'a göre, koruyucu tedbir kararı verilmesi için şiddetin uygulandığına dair delil veya belge aranmaz.
-
-📍 Başvuru: aile mahkemesi, Cumhuriyet başsavcılığı, polis veya jandarma, valilik veya kaymakamlık.
-📞 Acil durumda: 112, ALO 183 ve KADES uygulaması.
-
-Bu bilgiye ihtiyacı olabilecek biriyle paylaşın.
-
-Kaynak: 6284 sayılı Kanun m.8.
-Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
-
-#25Kasım #KadınaŞiddeteHayır #6284 #KADES
-```
-
-**Kontrol edilecekler:**
-
-- [ ] 6284 s. K. m.8/3 ifadesi ikincil kaynaklarla uyumlu; büroda UltraLaw açık olmadığı için madde metni açılamadı.
-- [ ] Acil hat numaralarının güncelliği (ALO 183, KADES) kontrol edilmeli.
-
-**Durum:** ✅ Onaylandı
-
----
-
-## 4. 26 Kasım Perşembe · Hollanda'daki Türkler · Kaydırmalı
-
-![2026-11-26_hollanda-ev-satisi](onay/04_2026-11-26_hollanda-ev-satisi.jpg)
-
-**Açıklama metni:**
-
-```
-Türkiye'deki evinizi satmak için Türkiye'ye gelmeniz gerekmez. 🇳🇱🇹🇷
-
-Satış, vekâletnameyle yapılabilir. Vekâletname için iki yol vardır:
-1️⃣ Türk konsolosluğu: Burada düzenlenen vekâletname, Türkiye'deki noter vekâletnamesiyle aynı değerdedir.
-2️⃣ Hollanda noteri: Vekâletnameye apostil şerhi ve yeminli Türkçe tercüme gerekir.
-
-Vekâletname fotoğraflı olmalı; satış ve bedeli alma yetkisi açıkça yazılmalıdır.
-
-Türkiye'de evi olan bir yakınınıza gönderin.
-
-🇳🇱 Uw woning in Turkije verkopen kan zonder zelf naar Turkije te reizen. U geeft een volmacht af bij het Turkse consulaat, of bij een Nederlandse notaris met apostille en beëdigde vertaling. De volmacht moet een pasfoto bevatten en de verkoopbevoegdheid uitdrukkelijk vermelden.
-
-Kaynak: 1512 sayılı Noterlik Kanunu m.89, Tapu ve Kadastro Genel Müdürlüğü genelgeleri.
-Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz. Hollanda tarafındaki işlemler için yerel bir uzmana danışın.
-
-#HollandadakiTürkler #tapu #vekâletname #konsolosluk
-```
-
-**Kontrol edilecekler:**
-
-- [ ] Noterlik Kanunu m.89 atfı (tapu işlemlerine ilişkin vekâletnamelerin düzenleme şeklinde yapılması) kanun metninden teyit edilmeli; büroda UltraLaw açık olmadığı için madde açılamadı.
-- [ ] Fotoğraf zorunluluğu TKGM genelgesine dayanıyor; güncel genelge sayısı teyit edilmeli.
-- [ ] Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı.
-
-**Durum:** ✅ Onaylandı
-
----
-
-## 5. 27 Kasım Cuma · Bu Senin Hakkın · Reels
-
-![2026-11-27_repost-iade-yoktur](onay/05_2026-11-27_repost-iade-yoktur.jpg)
-
-**Açıklama metni:**
-
-```
-“İade yoktur” yazısını gördünüz diye haklarınızdan vazgeçmeyin! 👀
+WhatsApp mesajları mahkemede delil olarak kullanılabilir mi? 👀
 
 🎥 Videonun tamamı @buseninhakkin hesabında.
 
@@ -150,69 +63,156 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 #BuSeninHakkın #SarıAvukatlıkOrtaklığı
 ```
 
-**Kaynak gönderi:** https://www.instagram.com/reel/DfzC2iEIhPr/
+**Kaynak gönderi:** https://www.instagram.com/reel/DgFiqJIoNdt/
 
 **Kontrol edilecekler:**
 
 - [ ] Kanca metni videonun içeriğiyle örtüşüyor mu?
 
-**Durum:** ✅ Onaylandı
+**Durum:** ⏳ Onay bekliyor
 
 ---
 
-## 6. 28 Kasım Cumartesi · İçtihat Notu · Kaydırmalı
+## 3. 2 Aralık Çarşamba · Hollanda'daki Türkler · Kaydırmalı
 
-![2026-11-28_ictihat-ibk-ilk-uygulama](onay/06_2026-11-28_ictihat-ibk-ilk-uygulama.jpg)
+![2026-12-02_hollanda-mirasin-reddi](onay/03_2026-12-02_hollanda-mirasin-reddi.jpg)
 
 **Açıklama metni:**
 
 ```
-İçtihat Notu | İçtihadı birleştirme kararından sonraki ilk Hukuk Genel Kurulu kararı.
+Türkiye'den borçlu miras mı kaldı? 3 ay içinde reddedebilirsiniz. 🇳🇱🇹🇷
 
-Yargıtay Hukuk Genel Kurulu, E. 2020/672, K. 2026/448, T. 01.07.2026.
+Bunun için Türkiye'ye gelmeniz gerekmez.
 
-Rücuen tazminat davasında davacı, kısmi ıslah dilekçesiyle dava dilekçesinde yer almayan kamulaştırma bedelini ve temyiz masraflarını da talep etmiştir. Genel Kurul, bu istemin mevcut talebin artırılması değil, daha önce hiç talep edilmeyen yeni bir talebin eklenmesi olduğunu; dava konusu edilmeyen bir şeyin kısmen ıslah yoluyla davaya dâhil edilemeyeceğini belirtmiştir.
+1️⃣ Ret, vefat edenin son yerleşim yerindeki sulh hukuk mahkemesine yapılan beyanla olur.
+2️⃣ Vekil aracılığıyla da yapılabilir. Vekâletnamede mirası reddetme yetkisi açıkça yazmalıdır; vekâletnameyi Türk konsolosluğunda düzenletebilirsiniz.
+3️⃣ Süreyi kaçırırsanız miras, borçlarıyla birlikte size geçer.
 
-Kararda ayrıca, içtihadı birleştirme kararlarının derdest dava dosyaları bakımından da mahkemeleri bağladığı vurgulanmış; E. 2021/8, K. 2026/1 sayılı kararın sonucu bekletici mesele yapılmıştır. Direnme kararı, değişik gerekçeyle ve oy birliğiyle onanmıştır.
+Mirastan mal almak veya hesaptan para çekmek, ret hakkınızı kaybettirebilir.
 
-Uygulama açısından, görülmekte olan davalardaki ıslah dilekçelerinin bu ölçüte göre gözden geçirilmesi yerinde olacaktır.
+Türkiye'de yakını olan birine gönderin.
 
-Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
+🇳🇱 Heeft een familielid in Turkije u een erfenis met schulden nagelaten? U kunt de erfenis binnen 3 maanden verwerpen bij de Turkse vrederechter (sulh hukuk mahkemesi). Dat kan ook via een gevolmachtigde, met een volmacht van het Turkse consulaat waarin de bevoegdheid tot verwerping uitdrukkelijk staat. Na de termijn gaat de erfenis met de schulden op u over.
 
-#Yargıtay #HukukGenelKurulu #ıslah #HMK #medeniusulhukuku
+Kaynak: Türk Medeni Kanunu m. 605, 606, 609, 610.
+Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz. Hollanda'daki mal varlığı için yerel bir uzmana danışın.
+
+#HollandadakiTürkler #miras #mirasınreddi #konsolosluk
 ```
 
 **Kontrol edilecekler:**
 
-- [ ] Künye, olay, gerekçe (26–27. paragraflar), bağlayıcılık (22–23. paragraflar) ve hüküm UltraLaw deposunda karar metninden doğrulandı (22.11.2026).
-- [ ] Son uygulama notu büronun değerlendirmesidir; kararda geçmez.
+- [ ] TMK m. 605, 606, 609, 610 metinleri UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu. Bilinen metne göre yazıldı.
+- [ ] Vekille ret için özel yetki gerektiği (HMK m. 74) kanun metninden teyit edilmeli.
+- [ ] Gönderi, Türkiye'de yaşayan yakının terekesiyle sınırlıdır; Hollanda'da yerleşik kişinin mirasında AB Miras Tüzüğü ayrıca değerlendirilir.
+- [ ] Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı.
 
-**Durum:** ✅ Onaylandı
+**Durum:** ⏳ Onay bekliyor
 
 ---
 
-## 7. 29 Kasım Pazar · Haftanın Gündemi · Haklarınız · Reels
+## 4. 3 Aralık Perşembe · Özel Günler · Tek görsel
 
-![2026-11-29_reels-ucus-iptali](onay/07_2026-11-29_reels-ucus-iptali.jpg)
+![2026-12-03_engelliler-gunu](onay/04_2026-12-03_engelliler-gunu.jpg)
 
 **Açıklama metni:**
 
 ```
-Uçuşunuz iptal mi oldu? Bilet paranızı geri alabilirsiniz. ✈️
+Erişilebilirlik bir lütuf değil, haktır. ♿
 
-Havayolu; iade veya yeni uçuş, ikram ve gerekirse konaklama sağlamak zorundadır. Ayrıntılar profilimizdeki gönderide.
+3 Aralık Dünya Engelliler Günü'nde, herkes için engelsiz bir yaşam diliyoruz.
 
-Kaynak: SHY-YOLCU.
-Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
-
-#yolcuhakları #uçuşiptali #haklarınız
+#3Aralık #DünyaEngellilerGünü #erişilebilirlik
 ```
 
 **Kontrol edilecekler:**
 
-- [ ] Tazminat tutarları (100 / 250 / 400 / 600 avro) ve yedi günlük iade süresi ikincil kaynaklardan alındı; SHY-YOLCU metninden teyit edilmeli. Büroda UltraLaw açık olmadığı için yönetmelik metni açılamadı.
-- [ ] İptal en az 14 gün önce bildirilmişse tazminat doğmaz; gönderide bu ayrıntı yer almıyor.
+- [ ] Genel kontrol.
 
-**Durum:** ✅ Onaylandı
+**Durum:** ⏳ Onay bekliyor
+
+---
+
+## 5. 4 Aralık Cuma · Haftanın Gündemi · Haklarınız · Reels
+
+![2026-12-04_reels-aile-mudahalesi](onay/05_2026-12-04_reels-aile-mudahalesi.jpg)
+
+**Açıklama metni:**
+
+```
+Eşinizin ailesi size hakaret ederken eşiniz susuyor mu? Bu sessizlik, boşanmada kusur sayılabilir. ⚖️
+
+Yargıtay kararının ayrıntıları profilimizdeki gönderide. Her olay kendi koşullarına göre değerlendirilir.
+
+Kaynak: Yargıtay 2. HD, E. 2024/4478, K. 2025/1756, 20.02.2025.
+Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
+
+#boşanma #ailehukuku #haklarınız
+```
+
+**Kontrol edilecekler:**
+
+- [ ] 30 Kasım kaydırmalısının Reels sürümü; içerik aynıdır.
+
+**Durum:** ⏳ Onay bekliyor
+
+---
+
+## 6. 5 Aralık Cumartesi · İçtihat Notu · Kaydırmalı
+
+![2026-12-05_ictihat-kira-tespit-bilirkisi](onay/06_2026-12-05_ictihat-kira-tespit-bilirkisi.jpg)
+
+**Açıklama metni:**
+
+```
+İçtihat Notu | Kira tespit davasında internet ilanlarının ortalamasına dayanan bilirkişi raporu hükme esas alınamaz.
+
+Yargıtay 3. Hukuk Dairesi, E. 2026/1265, K. 2026/3231, T. 20.05.2026.
+
+Özel okul olarak kullanılan işyerine ilişkin davada Daire, kira bedelinin TBK m. 344/3 uyarınca hak ve nesafete göre belirlenmesini yerinde bulmuştur. Buna karşılık bilirkişi raporu, internet sitelerinden alınan ilanların ortalamasına dayandığı, ilanlardaki taşınmazlar görülüp değerlendirilmediği ve davalının itirazları karşılanmadığı için yetersiz sayılmıştır.
+
+Daire'ye göre emsal kira sözleşmelerinin aslı veya onaylı örnekleri dosyaya alınmalı; üç kişilik bilirkişi kurulu kiralananı ve emsalleri tek tek görmeli; emsaller somut gerekçelerle karşılaştırılmalı ve kiralananın boş olarak yeniden kiraya verilmesi hâlinde getireceği bedel belirlenmelidir. Bölge adliye mahkemesi kararı kaldırılmış, ilk derece mahkemesi kararı oy birliğiyle bozulmuştur.
+
+Kira tespit davalarının yoğunlaştığı bu dönemde, bilirkişi raporlarının bu ölçüte göre denetlenmesi yerinde olacaktır.
+
+Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
+
+#Yargıtay #kiratespit #TBK344 #kirahukuku #bilirkişi
+```
+
+**Kontrol edilecekler:**
+
+- [ ] Kararın ilk derece ve istinaf gerekçelerini içeren orta bölümü (yaklaşık 2.000 karakter) okunmadı; gönderi yalnızca dava özeti, Yargıtay gerekçesi ve hükme dayanıyor.
+- [ ] Basında 24 Kasım'da yer alan 'yeni sözleşme beş yıllık süreyi sıfırlamaz' kararı UltraLaw deposunda bulunamadı; bu yüzden işlenmedi.
+- [ ] TBK m. 344/3 metni UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu.
+
+**Durum:** ⏳ Onay bekliyor
+
+---
+
+## 7. 6 Aralık Pazar · Hollanda'daki Türkler · Reels
+
+![2026-12-06_reels-mirasin-reddi](onay/07_2026-12-06_reels-mirasin-reddi.jpg)
+
+**Açıklama metni:**
+
+```
+Türkiye'deki yakınınızdan borçlu miras mı kaldı? 3 ay içinde reddedebilirsiniz; Türkiye'ye gelmeniz gerekmez. 🇳🇱🇹🇷
+
+Ayrıntılar profilimizdeki gönderide.
+
+🇳🇱 Een erfenis met schulden uit Turkije kunt u binnen 3 maanden verwerpen, ook via een gevolmachtigde.
+
+Kaynak: Türk Medeni Kanunu m. 605, 606, 609, 610.
+Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye niteliği taşımaz.
+
+#HollandadakiTürkler #miras #mirasınreddi
+```
+
+**Kontrol edilecekler:**
+
+- [ ] 2 Aralık kaydırmalısının Reels sürümü; içerik aynıdır.
+
+**Durum:** ⏳ Onay bekliyor
 
 ---

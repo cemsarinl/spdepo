@@ -1,4 +1,4 @@
-# @buseninhakkin: yorum ve ilgi analizi (24 Kasım 2026)
+# @buseninhakkin: yorum ve ilgi analizi (24 Kasım 2026, son güncelleme 29 Kasım 2026)
 
 Veri: Instagram Business Discovery, 44 gönderi, toplam 602 yorum. Ham liste `gonderiler.json` dosyasında.
 
@@ -41,3 +41,10 @@ Aile ve miras ağırlıklı, her biri hem @buseninhakkin videosu hem @saripartne
 8. Kardeşim miras kalan evde oturuyor: ecrimisil ve ortaklığın giderilmesi.
 9. Sokak hayvanına zarar verene ne olur, ihbar nasıl yapılır?
 10. Araç park hâlindeyken çarpıp kaçtılar: Güvence Hesabı ve kasko.
+
+## 29 Kasım 2026 güncellemesi
+
+- Yorum metinleri hâlâ okunamıyor; erişim anahtarı değişmedi.
+- 23 Kasım tarihli "WhatsApp mesajları delil olur mu?" videosu 31 beğeni aldı, yorum yok.
+- Konu havuzundan iki başlık bu hafta kullanıldı: aile müdahalesi (30 Kasım @saripartners gönderisi ve 1 numaralı video metni) ve muris muvazaası (2 numaralı video metni).
+- @saripartners tarafında geçen hafta en çok erişimi Reels aldı (113, 52 ve 52 hesap); kaydırmalı gönderiler 10–17 hesapta kaldı.

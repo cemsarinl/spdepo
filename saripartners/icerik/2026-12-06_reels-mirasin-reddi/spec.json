@@ -1,0 +1,47 @@
+{
+  "format": "reel",
+  "seri": "hollanda",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Türkiye'deki yakınınızdan borçlu miras mı kaldı?",
+      "buyuk": "**3 AY** içinde\nreddetme\nhakkınız var.",
+      "sonra": "Bunun için Türkiye'ye gelmeniz gerekmez."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Mirasın reddi nasıl yapılır?",
+      "cevaplar": [
+        {
+          "baslik": "Sulh hukuk mahkemesine beyanla.",
+          "aciklama": "Yetkili mahkeme, vefat edenin son yerleşim yerindedir."
+        },
+        {
+          "baslik": "Vekil aracılığıyla da yapılabilir.",
+          "aciklama": "Vekâletnamede ret yetkisi açıkça yazmalıdır. Konsoloslukta düzenlenebilir."
+        },
+        {
+          "baslik": "Ret, kayıtsız ve şartsız olmalıdır."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Dikkat edin:",
+      "maddeler": [
+        {
+          "baslik": "Süre, kural olarak ölümü öğrendiğiniz gün başlar."
+        },
+        {
+          "baslik": "Süreyi kaçırırsanız miras, borçlarıyla birlikte size geçer."
+        },
+        {
+          "baslik": "Mirastan mal alırsanız ret hakkınızı kaybedebilirsiniz.",
+          "aciklama": "Örneğin vefat edenin hesabındaki parayı çekmek."
+        }
+      ],
+      "kaynak": "Kaynak: Türk Medeni Kanunu m. 605, 606, 609, 610. Hollanda'daki mal varlığı için yerel bir uzmana danışın."
+    }
+  ]
+}

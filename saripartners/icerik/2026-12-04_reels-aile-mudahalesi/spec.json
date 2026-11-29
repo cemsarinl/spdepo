@@ -1,0 +1,59 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Eşinizin ailesi size hakaret ederken eşiniz susuyor mu?",
+      "buyuk": "Susmak da\n**KUSURDUR.**",
+      "sonra": "Yargıtay, ailesinin hakaretine sessiz kalan eşi kusurlu saydı."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Aynı kararda kusur sayılan davranışlar:",
+      "cevaplar": [
+        {
+          "baslik": "Ailesinin hakaretine sessiz kalmak."
+        },
+        {
+          "baslik": "Bağımsız konut sağlamamak."
+        },
+        {
+          "baslik": "Eşini evden kovmak."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Peki evi terk eden eş kusurlu mu?",
+      "cevaplar": [
+        {
+          "baslik": "Tepki olarak ayrıldıysa kusurlu sayılmaz.",
+          "aciklama": "Kararda, eşinin kusurlu davranışları yüzünden evden ayrılan kadına kusur yüklenmedi."
+        },
+        {
+          "baslik": "Tam kusurlu eşin davası reddedilir.",
+          "aciklama": "Boşanmaya yalnızca kendi kusuruyla sebep olan eşin açtığı dava kabul edilmedi."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Yaşananları tarihleriyle not edin."
+        },
+        {
+          "baslik": "Mesaj ve tanık gibi delilleri saklayın."
+        },
+        {
+          "baslik": "Şiddet varsa koruma kararı isteyebilirsiniz.",
+          "aciklama": "Acil durumda 112'yi arayın."
+        }
+      ],
+      "kaynak": "Kaynak: Yargıtay 2. HD, E. 2024/4478, K. 2025/1756, 20.02.2025; Türk Medeni Kanunu m. 166."
+    }
+  ]
+}

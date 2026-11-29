@@ -1,0 +1,22 @@
+{
+  "saat": "10:00",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "tarih": "2026-12-02",
+  "tur": "hollanda",
+  "format": "carousel",
+  "kaynaklar": [
+    "Türk Medeni Kanunu m. 605, 606, 609, 610 (ikincil kaynaklarla)"
+  ],
+  "dogrulanacak": [
+    "TMK m. 605, 606, 609, 610 metinleri UltraLaw'dan açılamadı; büroda UltraLaw açık bilgisayar yoktu. Bilinen metne göre yazıldı.",
+    "Vekille ret için özel yetki gerektiği (HMK m. 74) kanun metninden teyit edilmeli.",
+    "Gönderi, Türkiye'de yaşayan yakının terekesiyle sınırlıdır; Hollanda'da yerleşik kişinin mirasında AB Miras Tüzüğü ayrıca değerlendirilir.",
+    "Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı."
+  ],
+  "alt_text": [
+    "Krem zeminde 'Türkiye'deki yakınınızdan borçlu miras mı kaldı?' ve büyük harflerle '3 AY içinde reddetme hakkınız var.'",
+    "Mirasın reddinin yolu: sulh hukuk mahkemesi, vekil, kayıtsız şartsız beyan.",
+    "Dikkat edilecekler: sürenin başlangıcı, sürenin kaçırılması, mirastan mal almak."
+  ]
+}

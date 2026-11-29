@@ -1,0 +1,51 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Kira tespitinde\n*internet ilanı ortalaması yetmez.*",
+      "alt": "Yargıtay 3. Hukuk Dairesi, E. 2026/1265, K. 2026/3231, T. 20.05.2026.",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "Olay",
+      "baslik": "Özel okul olarak kullanılan *işyeri*",
+      "govde": "Taraflar arasında **01.01.2018** başlangıç tarihli ve üç yıl süreli kira sözleşmesi vardır. Kiraya veren, **01.01.2023 – 31.12.2023** dönemi için kira bedelinin tespitini istemiştir.\n\nDerece mahkemeleri, bilirkişi raporuna dayanarak kira bedelini belirlemiştir."
+    },
+    {
+      "tip": "metin",
+      "ust": "Değerlendirme",
+      "baslik": "Ölçüt doğru, *rapor yetersiz*",
+      "govde": "Daire'ye göre kira bedelinin **TBK m. 344/3** uyarınca hak ve nesafete göre belirlenmesi yerindedir.\n\nAncak rapor, internet sitelerindeki ilanların **ortalamasına** dayanmakta; ilanlardaki taşınmazlar **görülmeden** birim değer belirlenmektedir. Davalının itirazları da karşılanmamıştır."
+    },
+    {
+      "tip": "liste",
+      "ust": "Yapılacak inceleme",
+      "baslik": "Daire'nin aradığı *usul*",
+      "maddeler": [
+        "Emsal kira sözleşmelerinin **aslı veya onaylı örneği** dosyaya alınır.",
+        "**Üç kişilik** bilirkişi kurulu, kiralananı ve emsalleri **tek tek görür**.",
+        "Emsaller; konum, nitelik, kullanım şekli, kira başlangıcı ve süresi yönünden **karşılaştırılır**.",
+        "Kiralananın **boş olarak** yeniden kiraya verilmesi hâlinde getireceği bedel belirlenir."
+      ]
+    },
+    {
+      "tip": "liste",
+      "ust": "Sonuç ve uygulama",
+      "baslik": "Vekiller için *notlar*",
+      "maddeler": [
+        "Bölge adliye mahkemesi kararı kaldırılmış, ilk derece kararı **oy birliğiyle bozulmuştur**.",
+        "Dayanak, **18.11.1964 tarihli ve 2/4 sayılı** içtihadı birleştirme kararıdır.",
+        "İlan ortalamasına dayanan raporlara **somut gerekçeyle itiraz** edilmesi yerinde olacaktır."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Yargıtay 3. HD, E. 2026/1265, K. 2026/3231, T. 20.05.2026. Dayanak: TBK m. 344/3; YİBK, 18.11.1964, 2/4."
+    }
+  ]
+}
