@@ -1,0 +1,59 @@
+{
+  "format": "post",
+  "seri": "haklariniz",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Kıdem tazminatında tavan kalkıyor mu?",
+      "buyuk": "**HAYIR.**\nTavan sürüyor.",
+      "sonra": "Anayasa Mahkemesi, tavanın iptali istemini oy çokluğuyla reddetti."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Tavan ne demek?",
+      "cevaplar": [
+        {
+          "baslik": "Her hizmet yılı için bir üst sınır vardır.",
+          "aciklama": "Bu sınır, en yüksek devlet memurunun bir yıllık emekli ikramiyesidir."
+        },
+        {
+          "baslik": "Sözleşmeyle aşılamaz.",
+          "aciklama": "Hizmet sözleşmesi veya toplu iş sözleşmesi daha yüksek bir tutar öngörse bile tavan uygulanır."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Mahkeme ne dedi?",
+      "cevaplar": [
+        {
+          "baslik": "Sınırlamanın meşru bir amacı var.",
+          "aciklama": "Amaç, çalışma barışını ve işçi ile işveren arasındaki dengeyi korumaktır."
+        },
+        {
+          "baslik": "Kanun koyucunun takdir yetkisi geniştir.",
+          "aciklama": "Kıdem tazminatı prime dayanmayan, sosyal amaçlı bir ödemedir."
+        },
+        {
+          "baslik": "Dört üye karşı oy kullandı."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Bilmeniz gerekenler:",
+      "maddeler": [
+        {
+          "baslik": "Ücretiniz tavanın üzerindeyse hesap tavandan yapılır."
+        },
+        {
+          "baslik": "Diğer mali ve sosyal haklarınız sözleşmeyle genişletilebilir."
+        },
+        {
+          "baslik": "Karar, 30 Kasım 2026'da Resmî Gazete'de yayımlandı."
+        }
+      ],
+      "kaynak": "Kaynak: Anayasa Mahkemesi, E. 2025/149, K. 2026/159, 16.07.2026 (RG 30.11.2026, S. 33446); 1475 sayılı Kanun m. 14."
+    }
+  ]
+}

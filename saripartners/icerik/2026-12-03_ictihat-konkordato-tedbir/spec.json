@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "etiket": "İçtihat Notu · Anayasa Mahkemesi",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Konkordatoda tedbir kararlarına\n*kanun yolu açılıyor.*",
+      "alt": "Anayasa Mahkemesi, E. 2026/48, K. 2026/149, T. 25.06.2026 (RG 30.11.2026, S. 33446).",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "İtiraz konusu kural",
+      "baslik": "İİK m. 287/6'daki *yasak*",
+      "govde": "Fıkraya göre geçici mühlet talebinin kabulü, geçici komiser görevlendirilmesi, geçici mühletin uzatılması ve **tedbirlere ilişkin kararlara** karşı kanun yoluna başvurulamaz.\n\nAnkara Batı 1. Asliye Ticaret Mahkemesinin itirazı üzerine inceleme, **“tedbirlere”** ibaresiyle sınırlı yapılmıştır."
+    },
+    {
+      "tip": "metin",
+      "ust": "Değerlendirme",
+      "baslik": "Mülkiyet hakkı ve *etkili başvuru*",
+      "govde": "Mühlet içinde verilen tedbirler borçlunun **tasarruf yetkisini** sınırlar, alacaklıların **tahsil imkânını** etkiler.\n\nMahkeme'ye göre tedbirlerin gecikmeksizin uygulanması gerekebilir; ancak mülkiyet hakkına müdahale oluşturabilecek kararların **yargısal denetime** tabi olması zorunludur."
+    },
+    {
+      "tip": "metin",
+      "ust": "Sonuç",
+      "baslik": "İstisnasız yasak *Anayasa'ya aykırı*",
+      "govde": "Kanun yolunun **hiçbir istisna öngörülmeksizin** kapatılması, Anayasa'nın **35. ve 40.** maddeleriyle bağdaşmaz.\n\n“Tedbirlere” ibaresi iptal edilmiş; uygulanma imkânı kalmayan “ve” ibaresi de 6216 sayılı Kanun m. 43/4 uyarınca iptal edilmiştir. Karar **oy birliğiyle** verilmiştir."
+    },
+    {
+      "tip": "liste",
+      "ust": "Uygulama",
+      "baslik": "Vekiller için *notlar*",
+      "maddeler": [
+        "İptal hükümleri, kararın yayımından **dokuz ay sonra** yürürlüğe girecektir.",
+        "İnceleme “tedbirlere” ibaresiyle sınırlıdır; geçici mühletin kabulü, komiser görevlendirilmesi ve mühletin uzatılması **bu kararın kapsamında değildir**.",
+        "Karar, **geçici ve kesin mühlet** içinde verilen tedbirleri birlikte ele almaktadır.",
+        "Sürenin sonuna kadar yeni bir yasal düzenleme yapılıp yapılmayacağı izlenmelidir."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Anayasa Mahkemesi, E. 2026/48, K. 2026/149, T. 25.06.2026. Resmî Gazete: 30.11.2026, S. 33446. İlgili kural: 2004 sayılı İcra ve İflas Kanunu m. 287/6."
+    }
+  ]
+}

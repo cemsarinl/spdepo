@@ -1,0 +1,24 @@
+{
+  "saat": "10:00",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "tarih": "2026-12-03",
+  "tur": "ictihat",
+  "format": "carousel",
+  "kaynaklar": [
+    "Anayasa Mahkemesi, E. 2026/48, K. 2026/149, 25.06.2026; Resmî Gazete 30.11.2026, S. 33446 (resmigazete.gov.tr'deki sekiz sayfalık metnin tamamı okundu; iptal, oy birliği)"
+  ],
+  "dogrulanacak": [
+    "Karar UltraLaw deposunda henüz yok; metin Resmî Gazete'nin taranmış sayfalarından okundu.",
+    "Yürürlük günü slaytta tarih olarak yazılmadı; karar 'yayımından başlayarak dokuz ay sonra' diyor (30.11.2026 yayımına göre 30.08.2027).",
+    "'Sürenin sonuna kadar yeni düzenleme izlenmelidir.' notu karardan değil, erteleme gerekçesinden çıkarılan bir uygulama önerisidir."
+  ],
+  "alt_text": [
+    "Antrasit zeminde 'Konkordatoda tedbir kararlarına kanun yolu açılıyor.' başlığı ve karar künyesi.",
+    "İtiraz konusu kural.",
+    "Mahkemenin değerlendirmesi.",
+    "Sonuç ve iptal edilen ibareler.",
+    "Uygulama notları.",
+    "Künye."
+  ]
+}
