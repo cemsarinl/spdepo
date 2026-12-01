@@ -1,7 +1,7 @@
 {
   "saat": "10:00",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tarih": "2026-12-01",
   "tur": "haklariniz",
   "format": "carousel",
@@ -18,5 +18,6 @@
     "Tavanın ne olduğu.",
     "Mahkemenin gerekçesi ve karşı oylar.",
     "Bilinmesi gerekenler."
-  ]
+  ],
+  "onay": "Kullanıcı onayı, 01.12.2026"
 }

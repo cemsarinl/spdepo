@@ -1,7 +1,7 @@
 {
   "saat": "10:00",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tarih": "2026-12-03",
   "tur": "ictihat",
   "format": "carousel",
@@ -20,5 +20,6 @@
     "Sonuç ve iptal edilen ibareler.",
     "Uygulama notları.",
     "Künye."
-  ]
+  ],
+  "onay": "Kullanıcı onayı, 01.12.2026"
 }
