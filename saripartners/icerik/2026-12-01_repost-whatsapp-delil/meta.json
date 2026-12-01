@@ -3,7 +3,7 @@
   "saat": "10:00",
   "tur": "repost",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "kanca": "WhatsApp mesajı\\n*delil olur mu?*",
   "kaynak_medya_id": "18105548447650301",
@@ -15,5 +15,8 @@
   "dogrulanacak": [
     "Kanca metni videonun içeriğiyle örtüşüyor mu?"
   ],
-  "onay": "Kullanıcı onayı (haftalık paket), 29.11.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 29.11.2026",
+  "medya_id": "17996221482076829",
+  "permalink": "https://www.instagram.com/reel/DgZYOIIOg6b/",
+  "yayin_zamani": "2026-12-01T06:52:38+0000"
 }
