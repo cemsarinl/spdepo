@@ -3,8 +3,8 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "alt_text": [
     "Krem zeminde 'Vergi dairesine borcunuz mu var?' ve büyük harflerle 'Borcunuzu TAKSİTLE ödeyebilirsiniz.'",
     "Kapsamdaki ve kapsam dışındaki borçlar.",
@@ -18,5 +18,6 @@
     "72 taksit yalnızca likidite oranı 0,30 veya altında olan defter tutan faal mükellefler ile belediyeler ve bağlı kuruluşları içindir; kapak 'kadar' diyerek üst sınırı veriyor.",
     "'Trafik cezaları ve MTV de dâhil' ifadesi m. 3'teki 'vergi dairelerince takip edilen tüm amme alacakları' tanımına ve m. 13/4'teki açık anmaya dayanıyor.",
     "10 milyon TL'yi aşan borçlarda teminat (m. 8) ve borcu yoktur yazısı için yüzde 10 ödeme şartı (m. 13/3) gönderiye alınmadı."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (acil onay), 03.12.2026"
 }
