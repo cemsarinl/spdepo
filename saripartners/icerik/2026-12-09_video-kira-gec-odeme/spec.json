@@ -1,0 +1,63 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 6,
+      "soru": "Kirayı her ay birkaç gün geç ödemek tahliye sebebi olur mu?",
+      "buyuk": "İki ihtarda\n**OLABİLİR.**",
+      "sonra": "Bir kira yılında iki haklı yazılı ihtar, ev sahibine tahliye davası hakkı verir."
+    },
+    {
+      "tip": "cevap",
+      "sure": 8,
+      "soru": "Kanun hangi koşulları arıyor?",
+      "cevaplar": [
+        {
+          "baslik": "İhtar yazılı olmalı."
+        },
+        {
+          "baslik": "İki ihtar aynı kira yılında, ayrı aylar için olmalı."
+        },
+        {
+          "baslik": "İhtar ulaştıktan sonra ödemek ihtarı silmez.",
+          "aciklama": "Yargıtay'a göre sonradan yapılan ödeme, iki haklı ihtarın oluşmasına engel değil."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 9,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {
+          "baslik": "Her gecikme tahliye demek değil.",
+          "aciklama": "İhtar yoksa ya da kira ihtardan önce ödendiyse bu yol işlemez."
+        },
+        {
+          "baslik": "Ev sahibinin süresi kısa.",
+          "aciklama": "Dava, kira yılının bitiminden başlayarak bir ay içinde açılır. Erken açılan dava da reddedilebilir."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 8,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Kiracı: Ödeme gününü kaçırmayın, dekontu saklayın."
+        },
+        {
+          "baslik": "Ev sahibi: Geciken her ay için ayrı yazılı ihtar gerekir."
+        },
+        {
+          "baslik": "İki taraf: Tebliğ ve ödeme tarihlerini not edin."
+        }
+      ],
+      "kaynak": "Kaynak: Türk Borçlar Kanunu m. 352/2; Yargıtay 3. HD, E. 2024/2951, K. 2025/3118, 28.05.2025."
+    }
+  ]
+}

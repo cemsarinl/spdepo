@@ -1,0 +1,27 @@
+{
+  "tarih": "2026-12-09",
+  "saat": "20:30",
+  "tur": "haklariniz",
+  "format": "reel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "alt_text": [
+    "Antrasit zeminde sırayla dört slayt: 'Kirayı her ay birkaç gün geç ödemek tahliye sebebi olur mu? İki ihtarda OLABİLİR.', kanunun aradığı üç koşul, 'Her gecikme tahliye demek değil.' ve ev sahibinin bir aylık dava süresi, kiracı ve ev sahibi için yapılacaklar ile kaynak satırı."
+  ],
+  "kaynaklar": [
+    "Türk Borçlar Kanunu (6098) m. 352/2, m. 315, m. 314, m. 346, m. 347: UltraLaw mevzuat aracıyla güncel metin okundu (mevzuat.gov.tr, metin tarihi 06.10.2026; bu maddelerde değişiklik notu yok). https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
+    "Yargıtay 3. HD, E. 2024/2951, K. 2025/3118, 28.05.2025 (UltraLaw deposunda okundu; gerekçesi değiştirilerek ve düzeltilerek onama, oy birliği). Dayanılan cümle metinde aynen geçiyor: 'İhtar tebliğinden sonra yapılan ödemeler ise, iki haklı ihtarın oluşmasına engel teşkil etmez.' Ayrıca: kira yılı bitmeden açılan dava süresinde sayılmadı. https://mcp.ultralaw.ai/karar/yargitay:1159454200?i=zcG6bu8ubV04HMAtcdUNe-",
+    "Yargıtay Hukuk Genel Kurulu, E. 2017/1289, K. 2021/1314, 02.11.2021 (UltraLaw deposunda tam metin okundu; direnme uygun bulundu, diğer temyiz itirazları için dosya 3. HD'ye gönderildi, oy birliği). Paragraf 18-21: her ay için ayrı ihtar, ihtarların aynı kira yılında olması, tebliğden sonra ödemenin haklılığı kaldırmaması, m. 315 ile fark. Videoda künyesi yazılmadı; destekleyici kaynak. https://mcp.ultralaw.ai/karar/yargitay:720126200?i=3th7thGVLUonGFOsVxd2jC",
+    "Yargıtay 3. HD, E. 2023/588, K. 2023/2546, 04.10.2023 (tam metin okundu; onama, oy birliği) ve aynı dosyanın önceki bozma kararı 3. HD, E. 2021/7138, K. 2021/10994, 08.11.2021 (tam metin okundu): ihtarname ve icra takibi birlikte iki haklı ihtara dayanak kabul edildi; sözleşmedeki ödeme günü bağlayıcı. Videoda künyesi yazılmadı. https://mcp.ultralaw.ai/karar/yargitay:960683100?i=eGq45guk2g_m68YUVxZpeH"
+  ],
+  "dogrulanacak": [
+    "6325 sayılı Kanun m. 18/B metni UltraLaw mevzuat aracıyla açılamadı (büroda UltraLaw açık bilgisayar yok). Açıklamadaki arabuluculuk cümlesi, oturum klasöründe bulunan ve kaynağını kendim indirmediğim konsolide metne ve web aramasına dayanıyor. Web aramasında m. 18/B hakkında Anayasa Mahkemesi başvurusu (E. 2024/161, K. 2025/69) görüldü; sonucu okunmadı. Avukat teyit etmezse bu cümle açıklamadan çıkarılmalı.",
+    "Arabuluculuk başvurusunun bir aylık dava süresine etkisi incelenmedi; içerikte bu konuda iddia yok.",
+    "'Kira ihtardan önce ödendiyse bu yol işlemez.' cümlesi: ihtarın gönderildiği gün ile tebliğ edildiği gün arasında yapılan ödemenin ihtarın haklılığına etkisi okunan kararlarda açıkça tartışılmıyor. Kararlar yalnızca tebliğden SONRAKİ ödemenin ihtarı kaldırmadığını söylüyor. Avukat ifadeyi gözden geçirmeli.",
+    "3. HD E. 2024/2951 kararının metninde dava süresi bir yerde 'bir yıl içinde' diye geçiyor (yazım hatası görünümünde); aynı kararın sonuç kısmı ve kanun metni 'bir ay' diyor. Videoda kanun metnindeki 'bir ay' kullanıldı.",
+    "Aynı karardaki 'süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hâllerde iki haklı ihtar koşulu oluşmaz' tespiti videoya alınmadı; istenirse eklenebilir.",
+    "HGK kararında ihtarın, hangi ayın kirasının ödenmediğini ve otuz gün içinde ödenmezse tahliye davası açılacağı uyarısını içermesi gerektiği yazıyor (doktrine atıfla). İhtarın içeriğine ilişkin bu ayrıntı videoya alınmadı.",
+    "Rakip video izlenmedi ve indirilmedi; içerik yalnızca yukarıdaki kaynaklardan kuruldu."
+  ],
+  "senaryo": "Kirayı her ay birkaç gün geç ödemek tahliye sebebi olur mu? Olabilir. Türk Borçlar Kanunu'na göre kiracı, bir kira yılı içinde kirayı ödemediği için iki haklı yazılı ihtara sebep olursa, ev sahibi tahliye davası açabilir. İhtar ulaştıktan sonra ödemek ihtarı ortadan kaldırmaz. Ama her gecikme tahliye demek değildir. İhtar yoksa ya da kira ihtardan önce ödendiyse bu yol işlemez. Ev sahibinin süresi de kısadır: dava, kira yılının bitiminden başlayarak bir ay içinde açılır. Kiracıysanız dekontlarınızı saklayın. Ev sahibiyseniz tarihleri not edin. Kaydedin, ihtiyacı olan birine gönderin."
+}
