@@ -3,8 +3,8 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde sırayla dört slayt: 'Aralık'ta kira en fazla yüzde kaç artar? En fazla %31,13.', oranın dayanağı (Türk Borçlar Kanunu m. 344, on iki aylık ortalama, çatılı işyerleri), dikkat edilecek üç nokta (yalnızca bu ay yenilenen sözleşmeler, üst sınır, beş yılı dolan kiralar) ve yapılacaklar."
   ],
@@ -26,5 +26,6 @@
     "Sözleşmede kira bedeli yabancı para ise m. 344/4 uygulanır; videoda yer verilmedi."
   ],
   "senaryo": "Aralık'ta kira en fazla yüzde kaç artar? TÜİK verisine göre en fazla yüzde 31,13. Bu sınırı Türk Borçlar Kanunu'nun 344. maddesi koyuyor. Ölçü yıllık enflasyon değil, tüketici fiyat endeksinin on iki aylık ortalaması. Çatılı işyeri kiralarında da aynı sınır var. Ama dikkat. Oran yalnızca bu ay yenilenen sözleşmeler için. Bu bir üst sınır; taraflar daha düşük bir artışta anlaşabilir. Beş yılı dolan kiralarda hâkim, emsal kiralara da bakarak bedeli belirleyebilir. Sözleşmenizin yenileme ayına ve artış maddesine bakın. Kaydedin.",
-  "seri_notu": "Aylık seri. Her ay yalnızca şunlar değişir: spec.json 1. slaytta 'soru' (ay adı), 'buyuk' (oran) ve 'sonra' (ay ve yıl); 4. slaytta 'kaynak' satırının sonundaki TÜİK ayı; caption.txt ilk iki paragraftaki ay ve oran ile kaynak satırı; meta.json tarih, kaynaklar ve senaryodaki ay ve oran. 2. ve 3. slayt aya bağlı değildir."
+  "seri_notu": "Aylık seri. Her ay yalnızca şunlar değişir: spec.json 1. slaytta 'soru' (ay adı), 'buyuk' (oran) ve 'sonra' (ay ve yıl); 4. slaytta 'kaynak' satırının sonundaki TÜİK ayı; caption.txt ilk iki paragraftaki ay ve oran ile kaynak satırı; meta.json tarih, kaynaklar ve senaryodaki ay ve oran. 2. ve 3. slayt aya bağlı değildir.",
+  "onay": "Kullanıcı onayı (video paketi), 03.12.2026"
 }

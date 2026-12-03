@@ -3,8 +3,8 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde sırayla dört slayt: 'Komşunuzun duvarı arsanıza taştı' sorusu ve 'Yıkım İSTENEBİLİR.' cevabı; hukukun ne dediği (elatmanın önlenmesi ve yıkım, iyiniyet); 15 günlük itiraz süresi ve iyiniyetli komşunun bedel karşılığı isteyebileceği haklar; yapılacaklar ve kaynak satırı."
   ],
@@ -24,5 +24,6 @@
     "Künyeler depodaki karar başlıklarından aynen alındı; ictihat_kunye_dogrula aracı ayrıca çalıştırılmadı.",
     "Kanca sahnesi rakip araştırmasındaki bir videonun sahne fikrinden esinlenmiştir (ajans/01_rakip-videolar.md, 2. sıra); o videonun metni görülmedi ve kullanılmadı."
   ],
-  "senaryo": "Komşunuzun duvarı arsanıza taştı ve \"iki karış ne olacak\" mı diyor? Taşan kısım için elatmanın önlenmesi ve yıkım dava edilebilir. Yargıtay'a göre komşu iyiniyetli değilse taşan kısım yıkılır; yıkımın zararına bakılmaz. İyiniyeti kanıtlamak da kural olarak komşuya düşer. Ama dikkat. Kanun, taşmanın öğrenilmesinden itibaren on beş günlük bir itiraz süresi öngörüyor. İtiraz edilmezse, iyiniyetli komşu koşullar da haklı gösteriyorsa uygun bedelle irtifak ya da mülkiyet isteyebilir. Bu yüzden taşmayı fark ettiğiniz tarihi not edin, itirazı kanıtlanabilir biçimde yapın, tapu kaydını ve fotoğrafları saklayın. Her olay kendi koşullarına göre değerlendirilir."
+  "senaryo": "Komşunuzun duvarı arsanıza taştı ve \"iki karış ne olacak\" mı diyor? Taşan kısım için elatmanın önlenmesi ve yıkım dava edilebilir. Yargıtay'a göre komşu iyiniyetli değilse taşan kısım yıkılır; yıkımın zararına bakılmaz. İyiniyeti kanıtlamak da kural olarak komşuya düşer. Ama dikkat. Kanun, taşmanın öğrenilmesinden itibaren on beş günlük bir itiraz süresi öngörüyor. İtiraz edilmezse, iyiniyetli komşu koşullar da haklı gösteriyorsa uygun bedelle irtifak ya da mülkiyet isteyebilir. Bu yüzden taşmayı fark ettiğiniz tarihi not edin, itirazı kanıtlanabilir biçimde yapın, tapu kaydını ve fotoğrafları saklayın. Her olay kendi koşullarına göre değerlendirilir.",
+  "onay": "Kullanıcı onayı (video paketi), 03.12.2026"
 }
