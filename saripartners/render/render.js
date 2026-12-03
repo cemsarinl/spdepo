@@ -4,6 +4,7 @@
 //
 // spec alanları:
 //   format : "post" (1080x1350) | "reel" (1080x1920)
+//   Video: node render.js <spec.json> --video <çıktı.mp4>  (öğeler sırayla belirir; slayta "sure" verilebilir)
 //   seri   : marka.json > seriler anahtarı (gundem, rehber, sozluk, soru, ozel, global)
 //   etiket : rozet metni (varsayılan: seri adı), ör. "Miras Hukuku · Rehber"
 //   tema   : "krem" (varsayılan) | "koyu"; slayt bazında "tema" ile değiştirilebilir
@@ -27,7 +28,9 @@ const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..');
 const specPath = path.resolve(process.argv[2]);
-const outDir = path.resolve(process.argv[3] || path.join(path.dirname(specPath), 'gorseller'));
+const vIdx = process.argv.indexOf('--video');
+const videoOut = vIdx > 0 ? path.resolve(process.argv[vIdx + 1]) : null;
+const outDir = path.resolve((process.argv[3] && !process.argv[3].startsWith('--') ? process.argv[3] : null) || path.join(path.dirname(specPath), 'gorseller'));
 const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
 const brand = JSON.parse(fs.readFileSync(path.join(ROOT, 'marka.json'), 'utf8'));
 const C = brand.renkler;
@@ -191,6 +194,61 @@ function slide(s, i, n) {
     <div class="foot">${logo}${count}</div></body></html>`;
 }
 
+// Video kipi: her slaytın öğeleri sırayla belirir; kareler tek tek çekilip ffmpeg ile MP4'e dönüştürülür.
+const ANIM = `
+  @keyframes spIn{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+  @keyframes spFade{from{opacity:0}to{opacity:1}}
+  @keyframes spOut{from{opacity:0}to{opacity:1}}
+  @keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes spDrift{from{transform:translateY(0) scale(1)}to{transform:translateY(-26px) scale(1.05)}}
+  .sp-a{opacity:0;animation:spIn .55s cubic-bezier(.2,.7,.2,1) both}
+  .badge{animation:spFade .4s both}
+  .hc{animation:spDrift var(--dur) linear both}
+  .sp-bar{position:absolute;left:92px;right:92px;top:236px;height:6px;border-radius:3px;background:rgba(184,137,43,.22);overflow:hidden}
+  .sp-bar i{display:block;height:100%;width:100%;background:#E1B043;transform-origin:left;animation:spBar var(--dur) linear both}
+  .sp-veil{position:absolute;inset:0;background:var(--bg);opacity:0;animation:spOut .28s ease-in both;animation-delay:calc(var(--dur) - .28s);pointer-events:none}
+`;
+async function video(page, tmp) {
+  const { execFileSync } = require('child_process');
+  const fdir = path.join(tmp, 'f'); fs.mkdirSync(fdir);
+  const n = spec.slaytlar.length, FPS = 30; let k = 0, total = 0;
+  for (let i = 0; i < n; i++) {
+    const s = spec.slaytlar[i];
+    const chars = JSON.stringify(s).replace(/"(tip|soru|buyuk|sonra|cevaplar|baslik|aciklama|maddeler|kaynak|not|govde)"/g, '').length;
+    const dur = s.sure || Math.max(3.6, Math.min(8, 2.2 + chars * 0.028));
+    const htmlFile = path.join(tmp, `v${i}.html`);
+    fs.writeFileSync(htmlFile, slide(s, i, n).replace('</style>', ANIM + '</style>'));
+    await page.goto('file://' + htmlFile, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate((dur) => {
+      const dark = getComputedStyle(document.body).backgroundColor;
+      document.body.style.setProperty('--dur', dur + 's');
+      document.body.style.setProperty('--bg', dark);
+      const main = document.querySelector('main');
+      let els = [];
+      for (const c of main.children) {
+        if (c.matches('.ans,.steps,.items,.cards')) els.push(...c.children); else els.push(c);
+      }
+      const step = Math.min(0.55, (dur * 0.45) / Math.max(1, els.length));
+      els.forEach((e, j) => { e.classList.add('sp-a'); e.style.animationDelay = (0.25 + j * step) + 's'; });
+      const bar = document.createElement('div'); bar.className = 'sp-bar'; bar.innerHTML = '<i></i>'; document.body.appendChild(bar);
+      const veil = document.createElement('div'); veil.className = 'sp-veil'; document.body.appendChild(veil);
+      document.getAnimations().forEach(a => a.pause());
+    }, dur);
+    const frames = Math.round(dur * FPS);
+    for (let f = 0; f < frames; f++) {
+      await page.evaluate(t => document.getAnimations().forEach(a => { a.currentTime = t; }), (f / FPS) * 1000);
+      await page.screenshot({ path: path.join(fdir, String(k++).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 90 });
+    }
+    total += dur;
+  }
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(fdir, '%05d.jpg'),
+    '-f', 'lavfi', '-t', total.toFixed(2), '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
+    '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-b:v', '3500k', '-maxrate', '4500k', '-bufsize', '9M',
+    '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', videoOut]);
+  console.log(`${videoOut} (${total.toFixed(1)} sn)`);
+}
+
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
   for (const f of fs.readdirSync(outDir)) if (/^\d\d\.jpg$/.test(f)) fs.unlinkSync(path.join(outDir, f));
@@ -215,6 +273,7 @@ function slide(s, i, n) {
     await page.screenshot({ path: f, type: 'jpeg', quality: 93 });
     files.push(f);
   }
+  if (videoOut) await video(page, tmp);
   await browser.close();
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(files.join('\n'));
