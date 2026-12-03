@@ -34,7 +34,7 @@
       "cevaplar": [
         {
           "baslik": "Her gecikme tahliye demek değil.",
-          "aciklama": "İhtar yoksa ya da kira ihtardan önce ödendiyse bu yol işlemez."
+          "aciklama": "Yazılı ihtar yoksa bu yol işlemez."
         },
         {
           "baslik": "Ev sahibinin süresi kısa.",

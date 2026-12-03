@@ -7,7 +7,7 @@
       "tip": "vurgu",
       "sure": 6,
       "soru": "Komşunuzun duvarı arsanıza taştı. \"İki karış ne olacak\" mı diyor?",
-      "buyuk": "Yıkımı\n**İSTENEBİLİR.**",
+      "buyuk": "Yıkım\n**İSTENEBİLİR.**",
       "sonra": "Ama süre ve komşunun iyiniyeti sonucu değiştirebilir."
     },
     {
@@ -38,7 +38,7 @@
         },
         {
           "baslik": "İtiraz yoksa komşu hak isteyebilir.",
-          "aciklama": "Koşullar da haklı gösteriyorsa, uygun bedelle taşan kısım için irtifak ya da mülkiyet."
+          "aciklama": "Esaslı yapılarda, koşullar haklı gösteriyorsa uygun bedelle irtifak ya da mülkiyet."
         }
       ]
     },
