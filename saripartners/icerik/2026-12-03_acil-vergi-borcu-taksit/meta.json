@@ -1,0 +1,22 @@
+{
+  "tarih": "2026-12-03",
+  "saat": "acil",
+  "tur": "acil",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "alt_text": [
+    "Krem zeminde 'Vergi dairesine borcunuz mu var?' ve büyük harflerle 'Borcunuzu TAKSİTLE ödeyebilirsiniz.'",
+    "Kapsamdaki ve kapsam dışındaki borçlar.",
+    "Taksit sayıları ve faiz oranı.",
+    "Başvuru yolu ve dikkat edilecekler."
+  ],
+  "kaynaklar": [
+    "Tahsilat Genel Tebliği (Seri: B, Sıra No: 21), Resmî Gazete 03.12.2026, S. 33449 (resmigazete.gov.tr'den tam metin okundu): m. 3 kapsam, m. 4 başvuru, m. 5 taksit sayısı, m. 6 faiz, m. 12 ihlal, m. 13 diğer hususlar."
+  ],
+  "dogrulanacak": [
+    "72 taksit yalnızca likidite oranı 0,30 veya altında olan defter tutan faal mükellefler ile belediyeler ve bağlı kuruluşları içindir; kapak 'kadar' diyerek üst sınırı veriyor.",
+    "'Trafik cezaları ve MTV de dâhil' ifadesi m. 3'teki 'vergi dairelerince takip edilen tüm amme alacakları' tanımına ve m. 13/4'teki açık anmaya dayanıyor.",
+    "10 milyon TL'yi aşan borçlarda teminat (m. 8) ve borcu yoktur yazısı için yüzde 10 ödeme şartı (m. 13/3) gönderiye alınmadı."
+  ]
+}

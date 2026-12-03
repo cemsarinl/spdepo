@@ -1,0 +1,63 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Vergi dairesine borcunuz mu var?",
+      "buyuk": "Borcunuzu\n**TAKSİTLE**\nödeyebilirsiniz.",
+      "sonra": "72 aya kadar taksit imkânı geldi. Son başvuru günü 5 Şubat 2027."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Hangi borçlar kapsamda?",
+      "cevaplar": [
+        {
+          "baslik": "Vadesi 30 Kasım 2026'ya kadar gelenler.",
+          "aciklama": "Vergi dairelerince takip edilen ve ödenmemiş borçlar."
+        },
+        {
+          "baslik": "Trafik cezaları ve MTV dâhil."
+        },
+        {
+          "baslik": "Bazı vergiler kapsam dışında.",
+          "aciklama": "ÖTV, banka ve sigorta muameleleri vergisi ile 2026 geçici vergisi."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kaç taksit, ne kadar faiz?",
+      "cevaplar": [
+        {
+          "baslik": "Çoğu borçlu için 60 ay.",
+          "aciklama": "Defter tutan faal mükelleflerde mali duruma göre 48, 60 veya 72 ay."
+        },
+        {
+          "baslik": "KDV borçları için 36 ay."
+        },
+        {
+          "baslik": "Faiz yıllık yüzde 18.",
+          "aciklama": "İlk taksit Şubat 2027'de ödenir."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Dikkat edin:",
+      "maddeler": [
+        {
+          "baslik": "Başvuru e-Devlet, Dijital Vergi Dairesi veya vergi dairesinden yapılır."
+        },
+        {
+          "baslik": "O vergi dairesindeki tüm borçlarınız için talepte bulunmanız şarttır."
+        },
+        {
+          "baslik": "Bir takvim yılında en çok iki taksit gecikebilir.",
+          "aciklama": "Geciken taksit, bir sonraki taksitin süresi içinde ödenmelidir."
+        }
+      ],
+      "kaynak": "Kaynak: Tahsilat Genel Tebliği (Seri: B, Sıra No: 21), RG 03.12.2026, S. 33449."
+    }
+  ]
+}
