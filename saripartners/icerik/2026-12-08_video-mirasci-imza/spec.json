@@ -17,15 +17,15 @@
       "cevaplar": [
         {
           "baslik": "Miras paylaşılana kadar ev ortaktır.",
-          "aciklama": "Mirasçılar ev üzerinde birlikte tasarruf eder (TMK m. 640)."
+          "aciklama": "Mirasçılar birlikte tasarruf eder (TMK m. 640)."
         },
         {
           "baslik": "Satış için oybirliği gerekir.",
-          "aciklama": "Bir mirasçı imzalamazsa anlaşmayla satış yapılamaz (TMK m. 702)."
+          "aciklama": "Bir imza eksikse anlaşmayla satış olmaz."
         },
         {
           "baslik": "Her mirasçı paylaşma isteyebilir.",
-          "aciklama": "Bunun için diğerlerinin onayı aranmaz (TMK m. 642)."
+          "aciklama": "Diğerlerinin onayı aranmaz (TMK m. 642)."
         }
       ]
     },

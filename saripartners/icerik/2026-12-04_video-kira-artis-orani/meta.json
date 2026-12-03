@@ -1,0 +1,30 @@
+{
+  "tarih": "2026-12-04",
+  "saat": "20:30",
+  "tur": "haklariniz",
+  "format": "reel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "alt_text": [
+    "Antrasit zeminde sırayla dört slayt: 'Aralık'ta kira en fazla yüzde kaç artar? En fazla %31,13.', oranın dayanağı (Türk Borçlar Kanunu m. 344, on iki aylık ortalama, çatılı işyerleri), dikkat edilecek üç nokta (yalnızca bu ay yenilenen sözleşmeler, üst sınır, beş yılı dolan kiralar) ve yapılacaklar."
+  ],
+  "kaynaklar": [
+    "Türk Borçlar Kanunu m. 339, 343, 344, 345 (UltraLaw mevzuat aracıyla metin okundu; mevzuat.gov.tr metin tarihi 06.10.2026, son kontrol 03.12.2026): https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
+    "Türk Borçlar Kanunu geçici m. 1 ve geçici m. 2 (metin okundu): konutlarda yüzde 25 sınırı 2 Temmuz 2023 ile 1 Temmuz 2024 (dâhil) arasında yenilenen dönemler için öngörülmüştür.",
+    "Yargıtay 3. HD, E. 2026/1213, K. 2026/1751, 30.03.2026 (UltraLaw deposunda gerekçenin m. 344'e ilişkin bölümleri okundu: üst sınır, sözleşmede daha düşük oran varsa onun uygulanacağı, sınırı aşan kısmın geçersizliği, hükmün konut ve çatılı işyeri kiralarında emredici olduğu, beş yıldan sonra emsal kiralar ve hakkaniyet): https://emsal.uyap.gov.tr/karar/1219023400",
+    "Oran (%31,13) ve yıllık enflasyon (%30,08), yalnızca arama sonucu özetlerinden: Takvim, 03.12.2026: https://www.takvim.com.tr/ekonomi/2026/12/03/aralik-ayi-kira-artis-orani-belli-oldu",
+    "Milliyet Uzmanpara, 03.12.2026: https://uzmanpara.milliyet.com.tr/uzmanpara/son-dakika-aralik-ayi-kira-zammi-netlesti-ev-ve-is-yerleri-icin-yeni-artis-orani-7713169",
+    "Paratic, 'Aralık 2026 kira artış oranı belli oldu: Yüzde 31,13': https://paratic.com/aralik-2026-kira-artis-orani-belli-oldu-yuzde-31-13/",
+    "Akşam Haberleri, 'Aralık 2026 Kira Artış Oranı Yüzde 31,13 Oldu': https://www.aksamhaberleri.com.tr/haber/29270456/aralik-2026-kira-artis-orani-yuzde-3113-oldu-yeni-kira-hesaplama-tablosu"
+  ],
+  "dogrulanacak": [
+    "ÖNCELİKLİ: %31,13 oranı TÜİK'in kendi bülteninden GÖRÜLEMEDİ. data.tuik.gov.tr ve tuik.gov.tr bu oturumun ağ izin listesi dışında. Haber sayfaları da (Takvim, Milliyet Uzmanpara, Paratic) açılamadı; rakam yalnızca web araması sonuç başlıkları ve özetlerinden teyit edildi (Takvim, Milliyet Uzmanpara, Paratic, Akşam Haberleri; hepsi 31,13 diyor, çelişen kaynak çıkmadı). Yayından önce TÜİK Kasım 2026 Tüketici Fiyat Endeksi bülteninde 'on iki aylık ortalamalara göre değişim' satırı kontrol edilmeli.",
+    "Yıllık enflasyon (%30,08) aynı yoldan, yalnızca Takvim özetinden görüldü; bu yüzden videoya ve açıklamaya konmadı.",
+    "Yargıtay 3. HD, E. 2026/1213, K. 2026/1751 kararının tamamı okunmadı; yalnızca m. 344'ü anlatan gerekçe bölümleri okundu, hüküm fıkrası okunmadı. Karar bölge adliye mahkemeleri arasındaki uyuşmazlığın giderilmesine (artış şartının uyarlanması) ilişkindir; videoda yalnızca m. 344'e dair genel açıklamalarına dayanıldı, kararın sonucuna dayanılmadı.",
+    "6101 sayılı Kanun geçici m. 2 metni açılamadı (büroda UltraLaw açık bilgisayar yoktu). Tacir kiracıların işyeri kiralarında m. 344'ün ertelenmesinin 1 Temmuz 2020'de sona erdiği bilgisi kanun metninden teyit edilmedi; 'çatılı işyeri kiralarında da aynı sınır var' cümlesi m. 339 ve m. 344 metnine ve anılan Yargıtay kararına dayanıyor.",
+    "'Oran yalnızca bu ay yenilenen sözleşmeler içindir' cümlesi uygulamadaki yerleşik hesaplama biçimini yansıtır (yenileme ayında açıklanmış son on iki aylık ortalama). Kanun metni 'bir önceki kira yılında' der; hangi ayın verisinin esas alınacağı kanunda açıkça yazmaz.",
+    "Sözleşmede kira bedeli yabancı para ise m. 344/4 uygulanır; videoda yer verilmedi."
+  ],
+  "senaryo": "Aralık'ta kira en fazla yüzde kaç artar? TÜİK verisine göre en fazla yüzde 31,13. Bu sınırı Türk Borçlar Kanunu'nun 344. maddesi koyuyor. Ölçü yıllık enflasyon değil, tüketici fiyat endeksinin on iki aylık ortalaması. Çatılı işyeri kiralarında da aynı sınır var. Ama dikkat. Oran yalnızca bu ay yenilenen sözleşmeler için. Bu bir üst sınır; taraflar daha düşük bir artışta anlaşabilir. Beş yılı dolan kiralarda hâkim, emsal kiralara da bakarak bedeli belirleyebilir. Sözleşmenizin yenileme ayına ve artış maddesine bakın. Kaydedin.",
+  "seri_notu": "Aylık seri. Her ay yalnızca şunlar değişir: spec.json 1. slaytta 'soru' (ay adı), 'buyuk' (oran) ve 'sonra' (ay ve yıl); 4. slaytta 'kaynak' satırının sonundaki TÜİK ayı; caption.txt ilk iki paragraftaki ay ve oran ile kaynak satırı; meta.json tarih, kaynaklar ve senaryodaki ay ve oran. 2. ve 3. slayt aya bağlı değildir."
+}
