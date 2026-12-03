@@ -1,0 +1,71 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 6,
+      "soru": "Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı?",
+      "buyuk": "Yol\n**KAPANMAZ.**",
+      "sonra": "Anlaşmayla satış için bütün mirasçılar gerekir. Anlaşma yoksa her mirasçı paylaşma isteyebilir."
+    },
+    {
+      "tip": "cevap",
+      "sure": 8,
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Miras paylaşılana kadar ev ortaktır.",
+          "aciklama": "Mirasçılar ev üzerinde birlikte tasarruf eder (TMK m. 640)."
+        },
+        {
+          "baslik": "Satış için oybirliği gerekir.",
+          "aciklama": "Bir mirasçı imzalamazsa anlaşmayla satış yapılamaz (TMK m. 702)."
+        },
+        {
+          "baslik": "Her mirasçı paylaşma isteyebilir.",
+          "aciklama": "Bunun için diğerlerinin onayı aranmaz (TMK m. 642)."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 9,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {
+          "baslik": "Önce arabulucu.",
+          "aciklama": "Arabulucuya gitmeden açılan dava usulden reddedilir."
+        },
+        {
+          "baslik": "Ev bölünemiyorsa satılır.",
+          "aciklama": "Mahkeme açık artırmayla satışa karar verir (TMK m. 699)."
+        },
+        {
+          "baslik": "İlk artırma mirasçılar arasında.",
+          "aciklama": "Bütün malikler mirasçıysa geçerli. Kural 31 Temmuz 2026'da yürürlüğe girdi."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 9,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Mirasçılık belgesini ve tapu kaydını hazırlayın."
+        },
+        {
+          "baslik": "Arabuluculuk bürosuna başvurun.",
+          "aciklama": "Anlaşma olmazsa son tutanak dava dilekçesine eklenir."
+        },
+        {
+          "baslik": "Dava sulh hukuk mahkemesinde açılır.",
+          "aciklama": "Satış bedeli miras paylarına göre dağıtılır."
+        }
+      ],
+      "kaynak": "Kaynak: TMK m. 640, 642, 699, 702; 6325 sayılı Kanun m. 18/A, 18/B; İİK m. 114; Yargıtay 7. HD, E. 2023/5182, K. 2023/6498, 21.12.2023."
+    }
+  ]
+}

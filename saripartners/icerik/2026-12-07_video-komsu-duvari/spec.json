@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 6,
+      "soru": "Komşunuzun duvarı arsanıza taştı. \"İki karış ne olacak\" mı diyor?",
+      "buyuk": "Yıkımı\n**İSTENEBİLİR.**",
+      "sonra": "Ama süre ve komşunun iyiniyeti sonucu değiştirebilir."
+    },
+    {
+      "tip": "cevap",
+      "sure": 8,
+      "soru": "Hukuk ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Elatmanın önlenmesi ve yıkım dava edilebilir."
+        },
+        {
+          "baslik": "İyiniyet yoksa taşan kısım yıkılır.",
+          "aciklama": "Yargıtay'a göre yıkımın zararına bakılmaz."
+        },
+        {
+          "baslik": "İyiniyeti kanıtlamak komşuya düşer."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 9,
+      "soru": "Ama dikkat: Komşu iyiniyetliyse?",
+      "cevaplar": [
+        {
+          "baslik": "İtiraz süresi 15 gündür.",
+          "aciklama": "Süre, taşmanın öğrenilmesiyle başlar. Süresinde itiraz, iyiniyet savunmasını düşürür."
+        },
+        {
+          "baslik": "İtiraz yoksa komşu hak isteyebilir.",
+          "aciklama": "Koşullar da haklı gösteriyorsa, uygun bedelle taşan kısım için irtifak ya da mülkiyet."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 8,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Taşmayı fark ettiğiniz tarihi not edin."
+        },
+        {
+          "baslik": "İtirazı kanıtlanabilir biçimde yapın.",
+          "aciklama": "İtiraz şekle bağlı değildir. Yazılı olması ispatı kolaylaştırır."
+        },
+        {
+          "baslik": "Tapu kaydını ve fotoğrafları saklayın."
+        }
+      ],
+      "kaynak": "Kaynak: Türk Medeni Kanunu m. 725; Yargıtay 1. HD, E. 2013/18368, K. 2014/6432, 26.03.2014; Yargıtay 7. HD, E. 2021/4120, K. 2022/3153, 26.04.2022."
+    }
+  ]
+}

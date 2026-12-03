@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Aralık'ta kira en fazla yüzde kaç artar?",
+      "buyuk": "En fazla\n**%31,13.**",
+      "sonra": "TÜİK verisine göre, Aralık 2026'da yenilenen kiralar için üst sınır budur."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Bu oran nereden geliyor?",
+      "cevaplar": [
+        {
+          "baslik": "Sınırı kanun koyuyor.",
+          "aciklama": "Türk Borçlar Kanunu m. 344: Artış, bu oranı geçmemek koşuluyla geçerlidir."
+        },
+        {
+          "baslik": "Ölçü yıllık enflasyon değil.",
+          "aciklama": "Tüketici fiyat endeksinin on iki aylık ortalaması esas alınır."
+        },
+        {
+          "baslik": "Çatılı işyeri kiralarında da aynı sınır var."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {
+          "baslik": "Oran yalnızca bu ay yenilenen sözleşmeler içindir."
+        },
+        {
+          "baslik": "Bu bir üst sınırdır.",
+          "aciklama": "Taraflar daha düşük bir artışta anlaşabilir."
+        },
+        {
+          "baslik": "Beş yılı dolan kiralarda durum farklı.",
+          "aciklama": "Hâkim, kirayı emsal kiralara da bakarak belirleyebilir."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Sözleşmenizin yenileme ayına bakın."
+        },
+        {
+          "baslik": "Sözleşmedeki artış maddesini okuyun.",
+          "aciklama": "Daha düşük bir oran yazıyorsa o oran uygulanır."
+        },
+        {
+          "baslik": "Yeni kirayı üst sınıra göre hesaplayın."
+        }
+      ],
+      "kaynak": "Kaynak: Türk Borçlar Kanunu m. 344; Yargıtay 3. HD, E. 2026/1213, K. 2026/1751, 30.03.2026. Oran: TÜİK, Kasım 2026 tüketici fiyat endeksi."
+    }
+  ]
+}

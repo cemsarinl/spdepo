@@ -1,0 +1,34 @@
+{
+  "tarih": "2026-12-08",
+  "saat": "20:30",
+  "tur": "haklariniz",
+  "format": "reel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "alt_text": [
+    "Antrasit zeminde sırayla dört slayt: 'Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı? Yol KAPANMAZ.', kanunun üç kuralı (ortaklık, oybirliği, paylaşma isteme hakkı), dikkat edilecekler (arabuluculuk, açık artırmayla satış, ilk artırmanın mirasçılar arasında yapılması) ve yapılacaklar ile kaynak satırı."
+  ],
+  "senaryo": "Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı? Anlaşmayla satılamaz, ama yol kapanmaz. Miras paylaşılana kadar ev bütün mirasçıların ortak malıdır ve satış için oybirliği gerekir. Buna karşılık her mirasçı, diğerlerinin onayı olmadan paylaşma isteyebilir. Dikkat: önce arabulucuya başvurmak zorunludur. Anlaşma çıkmazsa sulh hukuk mahkemesinde ortaklığın giderilmesi davası açılır. Ev bölünemiyorsa açık artırmayla satılır. Bütün malikler mirasçıysa ilk artırma yalnızca mirasçılar arasında yapılır. Bedel miras paylarına göre dağıtılır. İhtiyacı olan birine gönderin.",
+  "kaynaklar": [
+    "OKUNDU (UltraLaw deposu, tam metin/öz): Yargıtay 7. HD, E. 2023/5182, K. 2023/6498, 21.12.2023 (düzelterek onama, oy birliği). Dayanılan cümle: 'ortaklığın satış suretiyle giderilmesinde satış memuru, satış bedelini tapu kaydı ve tapu maliklerinden ölen var ise mirasçılık belgesindeki payları oranında dağıtacaktır.' https://mcp.ultralaw.ai/karar/yargitay:1109645600",
+    "OKUNDU (UltraLaw deposu, tam metin): Yargıtay 14. HD, E. 2016/5307, K. 2019/3529, 17.04.2019 (miras kalan bağımsız bölüm; 'manevi değeri var' savunmasına rağmen satışla giderme düzeltilerek onandı; elbirliğinde bedel mirasçılık belgesindeki paylar oranında; satış genel açık artırmayla). https://mcp.ultralaw.ai/karar/yargitay:505815400",
+    "OKUNDU (UltraLaw deposu, tam metin): Yargıtay 14. HD, E. 2016/4668, K. 2019/1721, 26.02.2019; E. 2016/4512, K. 2019/409, 16.01.2019; E. 2019/4615, K. 2019/8414, 09.12.2019 (aynı ilke; videoda künyesi verilmedi). https://mcp.ultralaw.ai/karar/yargitay:492329200",
+    "OKUNDU (mevzuat.gov.tr konsolide metin PDF'i, 03.12.2026): 4721 sayılı TMK m. 640, 642, 644, 688, 698, 699, 701, 702, 703. https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4721.pdf",
+    "OKUNDU (mevzuat.gov.tr, 03.12.2026): 6325 sayılı Kanun m. 18/A (f. 2: arabulucuya başvurulmadan açılan dava usulden reddedilir; son tutanak dilekçeye eklenir) ve m. 18/B f. 1-b (Ek: 28/3/2023-7445/37; 'Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar'). Konsolide metinde iptal notu yok. https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6325.pdf",
+    "OKUNDU (mevzuat.gov.tr, 03.12.2026): 6100 sayılı HMK m. 4/1-b (sulh hukuk mahkemesinin görevi) ve m. 322/2 (hâkim satış için memur görevlendirir; satış İİK hükümlerine göre yapılır). https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6100.pdf",
+    "OKUNDU (mevzuat.gov.tr, 03.12.2026): 2004 sayılı İİK m. 114 f. 2'ye 16/7/2026 tarihli ve 7589 sayılı Kanunun 1. maddesiyle eklenen cümleler (tüm maliklerin miras yoluyla edindiği ve üçüncü kişinin mülkiyet hakkı bulunmayan taşınmazlarda birinci artırma sadece malik mirasçılar arasında, bir defaya mahsus); kanun sonundaki tabloda yürürlük 31/7/2026. https://www.mevzuat.gov.tr/mevzuatmetin/1.3.2004.pdf",
+    "OKUNAMADI: UltraLaw mevzuat aracı (büroda UltraLaw açık bilgisayar yok). AYM E. 2023/178, K. 2024/125 (6325 m. 18/B-1-b itirazı) karar metni: site oturum ağına kapalı."
+  ],
+  "dogrulanacak": [
+    "UltraLaw mevzuat aracı açılamadı (büroda UltraLaw açık bilgisayar yoktu). TMK 640, 642, 698, 699, 701-703, 6325 m. 18/A-18/B, HMK m. 4 ve 322, İİK m. 114 metinleri mevzuat.gov.tr konsolide PDF'lerinden 03.12.2026'da okundu; büro bilgisayarından bir kez daha teyit edilmeli.",
+    "7589 sayılı Kanunun Resmî Gazete tarih ve sayısı görülmedi. '31 Temmuz 2026' yürürlük tarihi mevzuat.gov.tr'deki İİK değişiklik tablosundan alındı. Derdest davalara ve ilanı yapılmış satışlara uygulanıp uygulanmayacağına ilişkin geçiş hükmü bulunup bulunmadığı doğrulanmadı.",
+    "İİK m. 114'teki yeni kural yalnızca 'tüm maliklerin miras yoluyla edindiği ve mirasçılar dışında üçüncü kişinin mülkiyet hakkı bulunmayan' taşınmazlar içindir; videoda 'Bütün malikler mirasçıysa geçerli.' diye kısaltıldı. Bu artırmada teklifin muhammen kıymetin yüzde yüzünü geçmesi şartı (m. 114, bent 8) videoya konmadı; avukat eklemek isteyebilir.",
+    "6325 m. 18/B-1-b hakkında AYM'ye yapılmış itirazlar var (E. 2023/178, K. 2024/125; ayrıca 2025 tarihli dosyalar). Karar metinleri okunamadı. Konsolide metinde iptal notu olmadığı için hüküm yürürlükte kabul edildi; sonuç teyit edilmeli.",
+    "Video, tapunun hâlâ elbirliği mülkiyetinde olduğunu varsayar. Elbirliği paylı mülkiyete çevrilmişse (TMK m. 644) paydaş kendi payını tek başına devredebilir (TMK m. 688/3); bu ayrım yalnızca açıklamada tek cümleyle geçiyor.",
+    "Videoda yer almayan istisnalar: ortaklığı sürdürme yükümlülüğü (TMK m. 642/1), paylaşmanın ertelenmesi (m. 642/3), uygun olmayan zamanda paylaşma istenememesi (m. 698/3), hâkimin taşınmazı bir mirasçıya vermesi yoluyla paylaştırma (m. 642/2), bütün paydaşların rızasıyla satışın yalnızca paydaşlar arasında yapılması (m. 699/3).",
+    "'Bir mirasçı imzalamazsa anlaşmayla satış yapılamaz.' cümlesi TMK m. 640/2 ve 702/2'deki birlikte tasarruf ve oybirliği kuralından çıkarılan sonuçtur; bu cümleyi aynen kuran ayrı bir Yargıtay kararı okunmadı. Temsilci atanması (m. 640/3) hâli videoda yok.",
+    "14. Hukuk Dairesi kapatılmıştır; 2019 tarihli kararlar yalnızca destek olarak listelendi, videoda 7. HD 2023 kararı künyelendi. UltraLaw deposu 18.06.2026 sonrasını içermiyor; 7589 sonrası Yargıtay uygulaması aranamadı.",
+    "Yetkili mahkeme (taşınmazın bulunduğu yer) ve mirasçılık belgesinin nereden alınacağı doğrulanmadığı için videoya konmadı.",
+    "Rakip videonun metni kullanılmadı; yalnızca soru başlığı ajans/01_rakip-videolar.md içindeki konu listesinden alındı."
+  ]
+}
