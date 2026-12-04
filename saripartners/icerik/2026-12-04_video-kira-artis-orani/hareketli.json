@@ -1,0 +1,51 @@
+{
+  "seri": "haklariniz",
+  "sahneler": [
+    {
+      "tip": "tahmin",
+      "soru": "Aralık'ta kira en fazla\nyüzde kaç **artar?**",
+      "secenekler": ["%25", "%31,13", "%45"],
+      "dogru": 1,
+      "sayi": {"deger": 31.13, "ondalik": 2, "on": "%"},
+      "alt": "TÜİK verisine göre, Aralık 2026'da yenilenen kiralar için **üst sınır budur.**"
+    },
+    {
+      "tip": "grafik",
+      "soru": "Bu oran **nereden** geliyor?",
+      "damga": "Türk Borçlar Kanunu m. 344",
+      "cubuklar": [0.92, 0.88, 0.83, 0.8, 0.74, 0.7, 0.66, 0.62, 0.6, 0.57, 0.55, 0.53],
+      "cubuk_notu": "Son on iki ayın tüketici fiyat endeksi değişimi. Şematik gösterimdir.",
+      "cizgi_notu": "On iki aylık ortalama.",
+      "yanlis": "Yıllık enflasyon.",
+      "dogru": "On iki aylık ortalama.",
+      "alt": "Çatılı işyeri kiralarında da **aynı sınır var.**"
+    },
+    {
+      "tip": "hesap",
+      "soru": "Örnek **hesap.**",
+      "etiket1": "Mevcut kira.",
+      "tutar1": 20000,
+      "rozet": "+ %31,13",
+      "etiket2": "Yeni kira en fazla.",
+      "tutar2": 26226,
+      "birim": "TL",
+      "notlar": ["Bu bir **üst sınırdır.**", "Taraflar daha düşük bir artışta anlaşabilir."]
+    },
+    {
+      "tip": "uyarilar",
+      "soru": "Ama dikkat.",
+      "kartlar": [
+        {"ikon": "takvim", "baslik": "Oran yalnızca bu ay yenilenen sözleşmeler içindir."},
+        {"ikon": "belge", "baslik": "Sözleşmede daha düşük oran yazıyorsa o oran uygulanır."},
+        {"ikon": "terazi", "baslik": "Beş yılı dolan kiralarda durum farklı.", "aciklama": "Hâkim, kirayı emsal kiralara da bakarak belirleyebilir."}
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "soru": "Ne **yapmalı?**",
+      "maddeler": ["Sözleşmenizin yenileme ayına bakın.", "Sözleşmedeki artış maddesini okuyun.", "Yeni kirayı üst sınıra göre hesaplayın."],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: Türk Borçlar Kanunu m. 344; Yargıtay 3. HD, E. 2026/1213, K. 2026/1751, 30.03.2026. Oran: TÜİK, Kasım 2026 tüketici fiyat endeksi."
+    }
+  ]
+}
