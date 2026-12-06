@@ -1,0 +1,30 @@
+{
+  "tarih": "2026-12-11",
+  "saat": "09:50",
+  "tur": "ictihat",
+  "format": "carousel",
+  "durum": "onay_bekliyor",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "Anayasa Mahkemesi, E. 2026/64, K. 2026/180, 28.07.2026; Resmî Gazete 02.12.2026, S. 33448: https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf (yedi sayfalık taranmış metnin tamamı okundu; iptal, oy birliği)",
+    "Aynı karar, UltraLaw karar deposu (künye depoda doğrulandı, hüküm bölümü metinden okundu): https://mcp.ultralaw.ai/karar/aym_norm:f6903f22-eb42-4de0-a0eb-4b9e6c68a822?i=eM-AIYC5Z3qbMeKmCMIm5z",
+    "Anayasa Mahkemesi Norm Kararları Bilgi Bankası: https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/ND/2026/180",
+    "Resmî Gazete 02.12.2026, S. 33448 dizini: https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.htm"
+  ],
+  "dogrulanacak": [
+    "Hükümde yürürlüğün ertelenmesine ilişkin karar yok; slaytta yalnızca bu yazıldı. İptalin 02.12.2026 yayım tarihinde yürürlüğe girdiği sonucu (Anayasa m. 153/3) karar metninde yazmıyor, slayta tarih olarak konmadı; avukat teyit etmeli.",
+    "'İptal kararları geriye yürümez.' cümlesi karardan değil, Anayasa m. 153/5'ten alınmıştır. 'Derdest uyuşmazlıklara etkisi ayrıca değerlendirilmelidir.' cümlesi uygulama notudur, kararın gerekçesi değildir. Anayasa m. 153 metni UltraLaw mevzuat aracıyla açılmadı.",
+    "'Meşru amaç ve ölçülülük yönünden inceleme yapılmamıştır.' cümlesi, gerekçenin kanunilik aşamasında sonuçlanmasından (§ 25–26) çıkarılmıştır; kararda bu yönde açık bir cümle yoktur.",
+    "İptal sonrası fıkranın kalan metninin (yalnızca 'kanuni temsilcilerinden') güncel hâli mevzuat metninden kontrol edilmeli; slaytta kalan metne ilişkin yorum yapılmadı.",
+    "Açıklamadaki #TMSF etiketi kısaltmadır; karar 'Tasarruf Mevduatı Sigorta Fonu (Fon)' demektedir.",
+    "Anayasa Mahkemesi sitesinde canlı arama yapılamadı (büroda UltraLaw açık bilgisayar yoktu); Lexpera, Lebib Yalkın ve Sinerji'de ayrıca arama yapılmadı."
+  ],
+  "alt_text": [
+    "Antrasit zeminde 'Tasarruf finansman tasfiyesinde şirket sahiplerinden tahsil kuralı iptal edildi.' başlığı ve karar künyesi.",
+    "İtiraz konusu kural: 6361 sayılı Kanun geçici madde 9, fıkra 3 ve itiraz yoluna başvuran Danıştay Onüçüncü Dairesi.",
+    "Mahkemenin değerlendirmesi: mülkiyet hakkı, kanunilik ve 'şirket sahipleri' kavramının belirsizliği.",
+    "Sonuç: ibarelerin Anayasa'nın 13. ve 35. maddelerine aykırı bulunarak oy birliğiyle iptali.",
+    "Uygulama notları: erteleme kararı yok, iptalin kapsamı, gerekçenin dayanağı, iptal kararlarının geriye yürümemesi.",
+    "Künye: Anayasa Mahkemesi, E. 2026/64, K. 2026/180, 28.07.2026; Resmî Gazete 02.12.2026, S. 33448."
+  ]
+}

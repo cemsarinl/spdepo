@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "etiket": "İçtihat Notu · Anayasa Mahkemesi",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Tasarruf finansman tasfiyesinde “şirket sahipleri”nden tahsil kuralı\n*iptal edildi.*",
+      "alt": "Anayasa Mahkemesi, E. 2026/64, K. 2026/180, T. 28.07.2026 (RG 02.12.2026, S. 33448).",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "İtiraz konusu kural",
+      "baslik": "6361 sayılı Kanun\n*geçici m. 9/3*",
+      "govde": "Fıkra, Tasarruf Mevduatı Sigorta Fonu tarafından ödenen tasarruf tutarlarının devreden şirketin **“sahiplerinden ve/veya”** kanuni temsilcilerinden takip ve tahsilinde, 5411 sayılı Kanun'un Fona verdiği yetkilerin kıyasen uygulanmasını öngörmektedir.\n\nDanıştay Onüçüncü Dairesi, ödemeye çağrı mektubunun iptali istemiyle açılan davada **“sahiplerinden ve/veya”** ile **“ya da sahiplerinin”** ibarelerinin iptalini istemiştir."
+    },
+    {
+      "tip": "metin",
+      "ust": "Değerlendirme",
+      "baslik": "Mülkiyet hakkı ve *kanunilik*",
+      "govde": "Mahkeme'ye göre tutarların şirket sahiplerinden tahsiline imkân tanınması **mülkiyet hakkını sınırlar**. Sınırlamanın dayanağı olan kanun **belirli ve öngörülebilir** olmalıdır.\n\n**“Şirket sahipleri”** kavramı 6361, 5411 ve 6102 sayılı Kanunlarda tanımlanmamıştır. Pay sahipleri kastedilmiş olsa bile sorumluluğun **dönemi, pay oranı ve azami tutarı** yönünden bir ölçüt bulunmamaktadır."
+    },
+    {
+      "tip": "metin",
+      "ust": "Sonuç",
+      "baslik": "Kurallar *Anayasa'nın 13. ve 35. maddelerine* aykırı",
+      "govde": "Sorumlu tutulacak kişilerin kimler olduğu ve sorumluluğun kapsamı ile sınırları belirlenmediğinden sınırlama **kanunilik şartını** taşımamaktadır.\n\n**“Sahiplerinden ve/veya”** ve **“ya da sahiplerinin”** ibareleri iptal edilmiştir. Anayasa'nın 2. maddesi yönünden ayrıca inceleme yapılmamıştır. Karar **oy birliğiyle** verilmiştir."
+    },
+    {
+      "tip": "liste",
+      "ust": "Uygulama",
+      "baslik": "Vekiller için *notlar*",
+      "maddeler": [
+        "Hükümde iptalin yürürlüğünün **ertelenmesine** ilişkin bir karar yer almamaktadır.",
+        "İptal iki ibareyle sınırlıdır. Fıkranın **kanuni temsilcilere** ilişkin bölümü itirazın ve incelemenin konusu değildir.",
+        "Gerekçe **belirlilik** ölçütüne dayanır. Mahkeme, sınırlamanın meşru amacı ve ölçülülüğü yönünden inceleme yapmamıştır.",
+        "Anayasa'nın 153. maddesi uyarınca iptal kararları **geriye yürümez**. Kararın derdest uyuşmazlıklara etkisi her dosyada ayrıca değerlendirilmelidir."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Anayasa Mahkemesi, E. 2026/64, K. 2026/180, T. 28.07.2026. Resmî Gazete: 02.12.2026, S. 33448. İlgili kural: 6361 sayılı Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu geçici m. 9/3."
+    }
+  ]
+}
