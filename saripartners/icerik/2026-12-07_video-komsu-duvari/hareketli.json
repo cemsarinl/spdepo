@@ -1,0 +1,68 @@
+{
+  "seri": "haklariniz",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 8.3,
+      "ust": "\"İki karış ne olacak\" mı diyor?",
+      "soru": "Komşunuzun duvarı arsanıza taştı. Yıkım **istenebilir** mi?",
+      "secenekler": ["Evet.", "Hayır."],
+      "dogru": 0,
+      "damga": "Yıkım\n**İSTENEBİLİR.**",
+      "alt": "Ama süre ve komşunun iyiniyeti **sonucu değiştirebilir.**"
+    },
+    {
+      "tip": "sema",
+      "sure": 9.8,
+      "aralik": 1.5,
+      "soru": "Hukuk ne **diyor?**",
+      "cizim": "parsel",
+      "sol": "Sizin arsanız.",
+      "sag": "Komşu arsası.",
+      "sinir": "Sınır.",
+      "tasma": "Taşan kısım.",
+      "notlar": [
+        "Elatmanın önlenmesi ve yıkım dava edilebilir.",
+        {"baslik": "İyiniyet yoksa taşan kısım yıkılır.", "aciklama": "Yargıtay'a göre yıkımın zararına bakılmaz."},
+        "İyiniyeti kanıtlamak komşuya düşer."
+      ]
+    },
+    {
+      "tip": "zaman",
+      "sure": 8.4,
+      "aralik": 1.3,
+      "soru": "Ama dikkat: Komşu **iyiniyetliyse?**",
+      "hucreler": 15,
+      "satir": 5,
+      "sayac": {"deger": 15, "birim": "gün.", "etiket": "İtiraz süresi."},
+      "dolum": {"sure": 2.4},
+      "notlar": [
+        "Süre, taşmanın öğrenilmesiyle başlar.",
+        "Süresinde itiraz, iyiniyet savunmasını **düşürür.**"
+      ]
+    },
+    {
+      "tip": "akis",
+      "sure": 6.7,
+      "aralik": 1.6,
+      "soru": "İtiraz **yoksa?**",
+      "adimlar": [
+        {"ikon": "takvim", "baslik": "Süresinde itiraz edilmedi."},
+        {"ikon": "kisiler", "baslik": "İyiniyetli komşu hak isteyebilir.", "aciklama": "Esaslı yapılarda, koşullar haklı gösteriyorsa."},
+        {"ikon": "belge", "baslik": "Uygun bedelle irtifak ya da mülkiyet."}
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 8.4,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        "Taşmayı fark ettiğiniz tarihi not edin.",
+        {"baslik": "İtirazı kanıtlanabilir biçimde yapın.", "aciklama": "İtiraz şekle bağlı değildir. Yazılı olması ispatı kolaylaştırır."},
+        "Tapu kaydını ve fotoğrafları saklayın."
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: Türk Medeni Kanunu m. 725; Yargıtay 1. HD, E. 2013/18368, K. 2014/6432, 26.03.2014; Yargıtay 7. HD, E. 2021/4120, K. 2022/3153, 26.04.2022."
+    }
+  ]
+}

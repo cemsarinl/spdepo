@@ -1,0 +1,61 @@
+{
+  "seri": "haklariniz",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 8.3,
+      "punto": 60,
+      "soru": "Diğer mirasçılar imza vermiyorsa miras kalan ev **satılamaz** mı?",
+      "secenekler": ["Evet, satılamaz.", "Hayır, yol var.", "Duruma göre."],
+      "dogru": 1,
+      "damga": "Yol\n**KAPANMAZ.**",
+      "alt": "Anlaşmayla satış için bütün mirasçılar gerekir. Anlaşma yoksa her mirasçı **paylaşma isteyebilir.**"
+    },
+    {
+      "tip": "sema",
+      "sure": 10.4,
+      "aralik": 1.5,
+      "soru": "Kanun ne **diyor?**",
+      "cizim": "mirascilar",
+      "ust": "Miras kalan ev.",
+      "kisiler": [true, true, true, false],
+      "yok": "İmza yok.",
+      "notlar": [
+        {"baslik": "Miras paylaşılana kadar ev ortaktır.", "aciklama": "Mirasçılar birlikte tasarruf eder (TMK m. 640)."},
+        {"baslik": "Satış için oybirliği gerekir.", "aciklama": "Bir imza eksikse anlaşmayla satış olmaz."},
+        {"baslik": "Her mirasçı paylaşma isteyebilir.", "aciklama": "Diğerlerinin onayı aranmaz (TMK m. 642)."}
+      ]
+    },
+    {
+      "tip": "akis",
+      "sure": 8.3,
+      "soru": "Ama **dikkat.**",
+      "adimlar": [
+        {"ikon": "kisiler", "baslik": "Önce arabulucu.", "aciklama": "Arabulucuya gitmeden açılan dava usulden reddedilir."},
+        {"ikon": "terazi", "baslik": "Dava sulh hukuk mahkemesinde açılır."},
+        {"ikon": "cekic", "baslik": "Ev bölünemiyorsa satılır.", "aciklama": "Mahkeme açık artırmayla satışa karar verir (TMK m. 699)."}
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.4,
+      "soru": "Açık artırmada.",
+      "kartlar": [
+        {"ikon": "takvim", "baslik": "İlk artırma mirasçılar arasında.", "aciklama": "Bütün malikler mirasçıysa geçerli. Kural 31 Temmuz 2026'da yürürlüğe girdi."},
+        {"ikon": "terazi", "baslik": "Satış bedeli miras paylarına göre dağıtılır."}
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 7.5,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        "Mirasçılık belgesini ve tapu kaydını hazırlayın.",
+        {"baslik": "Arabuluculuk bürosuna başvurun.", "aciklama": "Anlaşma olmazsa son tutanak dava dilekçesine eklenir."},
+        "Dava sulh hukuk mahkemesinde açılır."
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: TMK m. 640, 642, 699, 702; 6325 sayılı Kanun m. 18/A, 18/B; İİK m. 114; Yargıtay 7. HD, E. 2023/5182, K. 2023/6498, 21.12.2023."
+    }
+  ]
+}

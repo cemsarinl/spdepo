@@ -81,10 +81,10 @@ const CIZIM = {
       <text ${A('fade', 1.3, 0.4)} x="34" y="112" font-size="34">${esc(s.sol)}</text>
       <text ${A('fade', 1.5, 0.4)} x="862" y="112" font-size="34" text-anchor="end">${esc(s.sag)}</text>
       <line pathLength="1" ${A('draw', 1.9, 0.6)} x1="448" y1="10" x2="448" y2="368" stroke="${G}" stroke-width="5"/>
-      <g ${A('pop', 2.1, 0.4)}><rect x="462" y="0" width="${s.sinir.length * 17 + 30}" height="42" rx="10" fill="${G}"/><text x="477" y="30" font-size="26" style="fill:${C.antrasit}">${esc(s.sinir)}</text></g>
-      <polygon class="gt" ${A('growy', 2.6, 0.7)} points="458,62 490,62 412,356 380,356" fill="${K}" fill-opacity=".85"/>
-      <polygon ${A('fade', 3.4, 0.4)} points="448,99 448,220 412,356 380,356" fill="#D9534F"/>
-      <g ${A('pop', 3.5, 0.45)}><path d="M356 296H300" stroke="#E9A29F" stroke-width="4" fill="none"/><rect x="${290 - (s.tasma.length * 17 + 30)}" y="272" width="${s.tasma.length * 17 + 30}" height="48" rx="10" fill="${C.antrasit}" stroke="#E9A29F" stroke-width="3"/><text x="${275 - s.tasma.length * 17}" y="306" font-size="28" style="fill:#F1B9B6">${esc(s.tasma)}</text></g>
+      <g ${A('pop', 2.1, 0.4)}><rect x="462" y="0" width="${s.sinir.length * 13 + 32}" height="42" rx="10" fill="${G}"/><text x="477" y="30" font-size="26" style="fill:${C.antrasit}">${esc(s.sinir)}</text></g>
+      <polygon class="gt" ${A('growy', 2.6, 0.7)} points="452,62 500,62 420,356 372,356" fill="${K}" fill-opacity=".9"/>
+      <polygon ${A('fade', 3.4, 0.4)} points="448,77 448,253 420,356 372,356" fill="#D9534F"/>
+      <g ${A('pop', 3.5, 0.45)}><path d="M384 296H300" stroke="#E9A29F" stroke-width="4" fill="none"/><rect x="${300 - (s.tasma.length * 14 + 34)}" y="272" width="${s.tasma.length * 14 + 34}" height="48" rx="10" fill="${C.antrasit}" stroke="#E9A29F" stroke-width="3"/><text x="${283 - s.tasma.length * 14}" y="306" font-size="28" style="fill:#F1B9B6">${esc(s.tasma)}</text></g>
     </svg>` };
   },
   // Ortak bir ev ve mirasçılar; kisiler[] içinde true = imza var, false = imza yok. {ust, kisiler[], yok}
@@ -178,7 +178,7 @@ const SCENES = {
     snd(rev, 'ding'); snd(rev + 0.15, 'damga');
     const harf = ['A', 'B', 'C'];
     return { sure: s.sure || rev + 3.8, html: `
-      <div class="kick" ${A('fade', 0.1, 0.4)}>${esc(s.ust || 'Tahmin edin.')}</div>
+      <div class="kick" lang="tr" ${A('fade', 0.1, 0.4)}>${esc(s.ust || 'Tahmin edin.')}</div>
       <h2${s.punto ? ` style="font-size:${+s.punto}px"` : ''}>${words(s.soru, 0.25, 0.07)}</h2>
       <div class="opts${n === 2 ? ' duo' : ''}">${s.secenekler.map((o, i) => `
         <div class="opt" ${A('pop', (1.3 + i * 0.22).toFixed(2), 0.5)} data-on="${i === s.dogru ? 'ok' : 'no'}@${rev}">
@@ -195,9 +195,9 @@ const SCENES = {
     const cAt = 0.9, cStep = serit ? 0.05 : 0.04, fAt = +(cAt + N * cStep + 0.4).toFixed(2);
     const dol = s.dolum ? (s.dolum.sure || 2.6) : 0, fStep = dol / N;
     let t = fAt + dol + (dol ? 0.35 : 0);
+    const ekAt = +t.toFixed(2); if (ek) t += 0.9;
     const marks = (s.isaretler || []).map((m, i) => ({ ...m, at: +(t + i * 1.0).toFixed(2) }));
     t += marks.length * 1.0;
-    const ekAt = +t.toFixed(2); if (ek) t += 0.9;
     const nAt = t + 0.1, nGap = s.aralik || 1.4, notlar = s.notlar || [];
     snd(cAt, 'vis');
     if (dol) { for (let i = 0; i < N; i++) snd(fAt + i * fStep, 'tik'); snd(fAt + dol, 'ding'); }
@@ -212,7 +212,7 @@ const SCENES = {
     const cols = serit ? `repeat(${N},1fr)${ek ? ` ${ek.birim || 3}fr` : ''}` : `repeat(${per},1fr)`;
     return { sure: s.sure || nAt + notlar.length * nGap + 1.6, html: `
       <h2>${words(s.soru, 0.2)}</h2>
-      ${s.sayac ? `<div class="zc" ${A('up', 0.7, 0.5)}><b><span data-count="0,${s.sayac.deger},0,${fAt},${dol || 1}"></span></b><div><strong>${esc(s.sayac.birim)}</strong>${s.sayac.etiket ? `<small>${esc(s.sayac.etiket)}</small>` : ''}</div></div>` : ''}
+      ${s.sayac ? `<div class="zc" ${A('up', 0.7, 0.5)}><b><span data-count="0,${s.sayac.deger},0,${dol ? (fAt + fStep / 2).toFixed(2) : fAt},${dol || 1}${dol ? ',,,1' : ''}"></span></b><div><strong>${esc(s.sayac.birim)}</strong>${s.sayac.etiket ? `<small>${esc(s.sayac.etiket)}</small>` : ''}</div></div>` : ''}
       <div class="zg${serit ? ' serit' : ''}" style="grid-template-columns:${cols}">${cells}${ek ? `<i class="z ek" ${serit ? '' : `style="grid-column:span ${ek.birim || 1}"`} ${A('pop', ekAt, 0.5)}>${esc(ek.etiket)}</i>` : ''}</div>
       ${s.alt_sol || s.alt_sag ? `<div class="zl" ${A('fade', fAt, 0.5)}><span>${esc(s.alt_sol || '')}</span><span>${esc(s.alt_sag || '')}</span></div>` : ''}
       <div class="notes nb">${notlar.map((x, i) => `<p ${A('up', (nAt + i * nGap).toFixed(2), 0.5)}>${fmt(x)}</p>`).join('')}</div>` };
@@ -225,7 +225,7 @@ const SCENES = {
       <h2>${words(s.soru, 0.2)}</h2>
       <div class="flow">${s.adimlar.map((a, i) => { const at = 0.9 + i * gap; return `
         <div class="st${i === n - 1 ? ' end' : ''}">
-          <div class="rail"><div class="no" ${A('pop', at.toFixed(2), 0.5)} data-on="on@${(at + 0.3).toFixed(2)}">${a.ikon ? ikon(a.ikon, (at + 0.2).toFixed(2)) : i + 1}</div>${i < n - 1 ? `<u ${A('growy', (at + 0.9).toFixed(2), gap - 0.9)}></u>` : ''}</div>
+          <div class="rail"><div class="nd" ${A('pop', at.toFixed(2), 0.5)} data-on="on@${(at + 0.3).toFixed(2)}">${a.ikon ? ikon(a.ikon, (at + 0.2).toFixed(2)) : i + 1}</div>${i < n - 1 ? `<u ${A('growy', (at + 0.9).toFixed(2), gap - 0.9)}></u>` : ''}</div>
           <div class="tx" ${A('up', (at + 0.15).toFixed(2), 0.5)}><h3>${fmt(a.baslik)}</h3>${a.aciklama ? `<p>${fmt(a.aciklama)}</p>` : ''}</div>
         </div>`; }).join('')}
       </div>
@@ -368,7 +368,7 @@ function build() {
   .zg{display:grid;gap:14px}
   .z{position:relative;font-style:normal;height:104px;border-radius:18px;border:2px solid rgba(244,239,228,.22);background:rgba(255,255,255,.04);display:grid;place-items:center;font-size:40px;font-weight:700;color:#B9BCBE}
   .z.dolu{background:rgba(225,176,67,.22);border-color:${C.altin_acik};color:${C.krem}}
-  .z.mk,.z.ek,.z.son.dolu{background:${C.altin_acik};border-color:${C.altin_acik};color:${C.antrasit}}
+  .z.mk,.z.ek,.zg:not(.serit) .z.son.dolu{background:${C.altin_acik};border-color:${C.altin_acik};color:${C.antrasit}}
   .z em{display:none;font-style:normal;font-size:28px;font-weight:800}.z.mk em{display:block}.z.mk span{display:none}
   .z.ek{font-size:34px;font-weight:800}
   .zg.serit{gap:6px;margin-top:84px}.zg.serit .z{height:120px;border-radius:10px}
@@ -379,12 +379,12 @@ function build() {
   /* akis */
   .flow{display:flex;flex-direction:column}
   .st{display:flex;gap:30px;align-items:stretch}
-  .rail{width:96px;flex:none;display:flex;flex-direction:column;align-items:center}
-  .no{width:96px;height:96px;flex:none;border-radius:50%;border:4px solid ${C.altin_acik};display:grid;place-items:center;font-size:44px;font-weight:800;color:${C.altin_acik}}
-  .no.on{background:rgba(225,176,67,.16)}.no .ic{width:56px;height:56px;stroke-width:4.5}
+  .rail{width:104px;flex:none;display:flex;flex-direction:column;align-items:center}
+  .nd{width:104px;height:104px;flex:none;border-radius:50%;border:4px solid ${C.altin_acik};display:grid;place-items:center;font-size:44px;font-weight:800;color:${C.altin_acik}}
+  .nd.on{background:rgba(225,176,67,.16)}.nd .ic{width:62px;height:62px;stroke-width:4.5}
   .rail u{flex:1;width:6px;min-height:28px;background:${C.altin_acik};border-radius:3px;margin:8px 0;transform-origin:top}
-  .tx{padding:8px 0 38px;align-self:center}.st.end .tx{padding-bottom:8px}
-  .tx h3{font-size:44px;line-height:1.22;font-weight:800}.tx p{font-size:32px;line-height:1.38;color:#C9CCCE;margin-top:8px}
+  .tx{padding:10px 0 50px;align-self:center}.st.end .tx{padding-bottom:8px}
+  .tx h3{font-size:46px;line-height:1.22;font-weight:800}.tx p{font-size:32px;line-height:1.38;color:#C9CCCE;margin-top:8px}
   /* sema */
   .sv{display:block;width:100%;margin-bottom:28px;overflow:visible}
   .sv [data-a]{transform-box:fill-box;transform-origin:center}.sv .gt{transform-origin:top}
@@ -408,7 +408,7 @@ function build() {
   const secs=[...document.querySelectorAll('.sc')].map(sc=>({el:sc,
     an:[...sc.querySelectorAll('[data-a]')].map(e=>{const [fx,at,d]=e.dataset.a.split(',');return{e,fx,at:+at,d:+d}}),
     on:[...sc.querySelectorAll('[data-on]')].map(e=>{const [c,t]=e.dataset.on.split('@');return{e,c,t:+t}}),
-    cnt:[...sc.querySelectorAll('[data-count]')].map(e=>{const [a,b,d,at,du,pre,suf]=e.dataset.count.split(',');return{e,a:+a,b:+b,d:+d,at:+at,du:+du,pre:pre||'',suf:suf||''}}),
+    cnt:[...sc.querySelectorAll('[data-count]')].map(e=>{const [a,b,d,at,du,pre,suf,lin]=e.dataset.count.split(',');return{e,a:+a,b:+b,d:+d,at:+at,du:+du,pre:pre||'',suf:suf||'',lin:!!lin}}),
     cd:[...sc.querySelectorAll('[data-cd]')].map(e=>{const [at,n,each]=e.dataset.cd.split(',');return{e,at:+at,n:+n,each:+each}})}));
   const bars=[...document.querySelectorAll('.prog i')], sweep=document.querySelector('.sweep'), hc=document.querySelector('.hc'), fh=[...document.querySelectorAll('.fh')];
   window.seek=function(t){
@@ -430,7 +430,7 @@ function build() {
         e.style.transform=a.fx==='up'?'translateY('+(1-p)*46+'px)':a.fx==='left'?'translateX('+(-(1-p)*260)+'px)':a.fx==='right'?'translateX('+((1-p)*260)+'px)'
           :a.fx==='pop'?'scale('+(raw>0?eb(raw):0)+')':a.fx==='stamp'?'rotate(-5deg) scale('+(1+(1-p)*1.6)+')':a.fx==='growy'?'scaleY('+p+')':a.fx==='growx'?'scaleX('+p+')':'none'});
       S.on.forEach(o=>o.e.classList.toggle(o.c,lt>=o.t));
-      S.cnt.forEach(c=>{const p=eo(cl((lt-c.at)/c.du));c.e.textContent=c.pre+nf(c.a+(c.b-c.a)*p,c.d)+c.suf});
+      S.cnt.forEach(c=>{const r=cl((lt-c.at)/c.du),p=c.lin?r:eo(r);c.e.textContent=c.pre+nf(c.a+(c.b-c.a)*p,c.d)+c.suf});
       S.cd.forEach(c=>{const x=lt-c.at, k=Math.floor(x/c.each);
         if(x<-0.3||k>=c.n){c.e.style.opacity=x<0?0:cl(1-(x-c.n*c.each)/0.12);if(k>=c.n)return}
         if(x<0){c.e.style.opacity=cl((x+0.3)/0.3);c.e.querySelector('b').textContent=c.n;c.e.querySelector('.fg').style.strokeDashoffset=0;return}
