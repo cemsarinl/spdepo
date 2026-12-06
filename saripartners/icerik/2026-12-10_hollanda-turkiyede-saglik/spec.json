@@ -1,0 +1,49 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Hollanda'da sigortalıyım. Tatilde Türkiye'de sağlık hizmeti alabilir miyim?",
+      "buyuk": "Durumunuz\n**ACİL**\nise evet.",
+      "sonra": "Sözleşme, derhal yardım gerektiren durumu kapsar. Hastane tedavisi buna dâhildir."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Sözleşme ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Yardımı Türkiye'de SGK sağlar.",
+          "aciklama": "Kapsam ve usul, SGK'nın uyguladığı mevzuata göre belirlenir."
+        },
+        {
+          "baslik": "Aile fertleriniz de yararlanır.",
+          "aciklama": "Sizinle birlikte geçici olarak Türkiye'de bulunuyorlarsa aynı kural geçerlidir."
+        },
+        {
+          "baslik": "Protez ve önemli tedaviler izne bağlıdır.",
+          "aciklama": "Çok acil hâller dışında Hollanda'daki sigorta kurumunuzun izni gerekir."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Yola çıkmadan önce:",
+      "maddeler": [
+        {
+          "baslik": "Sigortanıza sorun.",
+          "aciklama": "Türkiye için hangi sözleşme belgesi gerekir, nasıl alınır?"
+        },
+        {
+          "baslik": "Belgeyi yanınıza alın.",
+          "aciklama": "Türkiye'de SGK'ya nasıl sunulacağını önceden öğrenin."
+        },
+        {
+          "baslik": "Türkiye'deki genel sağlık sigortasına güvenmeyin.",
+          "aciklama": "Bu sigorta, kural olarak ikametgâhı Türkiye'de olanlar içindir."
+        }
+      ],
+      "kaynak": "Kaynak: Türkiye–Hollanda Sosyal Güvenlik Sözleşmesi m. 13 (Resmî Gazete 16.12.1967, sayı 12778). 5510 sayılı Kanun m. 60. Hollanda tarafı için sigortanıza danışın."
+    }
+  ]
+}

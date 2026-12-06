@@ -1,0 +1,28 @@
+{
+  "tarih": "2026-12-10",
+  "saat": "09:50",
+  "durum": "onay_bekliyor",
+  "hukukcu_onayi": false,
+  "tur": "hollanda",
+  "format": "carousel",
+  "kaynaklar": [
+    "Türkiye Cumhuriyeti ile Hollanda Krallığı arasında Sosyal Güvenlik Sözleşmesi m. 13 (5.4.1966; Resmî Gazete 16.12.1967, sayı 12778; resmigazete.gov.tr arşiv metninden okundu)",
+    "Sözleşmenin Tadilini Amaçlayan Sözleşme (4.9.1980; Resmî Gazete 2.4.1981, sayı 17298): m. 13'ü değiştirmediği metinden görüldü",
+    "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 60 (mevzuat.gov.tr konsolide metin, 6.12.2026'da indirildi)"
+  ],
+  "dogrulanacak": [
+    "UltraLaw mevzuat aracı çalışmadı (büroda UltraLaw açık bilgisayar yoktu). 5510 m. 60 mevzuat.gov.tr konsolide metninden, Sözleşme m. 13 Resmî Gazete arşiv PDF'inden doğrudan okundu. Avukat UltraLaw'dan teyit etmeli.",
+    "Sözleşme m. 13'ün 1981'den sonra değişip değişmediği kontrol edilemedi. Ayrıca SGK genelgesine (2020/26) ilişkin ikincil kaynaklar, Sözleşmenin bazı kısımlarının yerini Avrupa Sosyal Güvenlik Sözleşmesi hükümlerinin aldığını belirtiyor; sağlık yardımlarında m. 13'ün hâlen uygulanan hüküm olduğu SGK'nın 2020/26 ve 2025/10 sayılı genelgelerinden teyit edilmeli.",
+    "sgk.gov.tr, csgb.gov.tr, rijksoverheid.nl, hetcak.nl, zorginstituutnederland.nl ve svb.nl bu çalışma ortamından açılmadı. Bu yüzden belgenin adı ve numarası, hangi kurumdan alındığı ve SGK'daki başvuru usulü gönderiye YAZILMADI. Arama sonuçlarına göre belge N/TUR 111 formüleridir, Hollanda'daki sağlık sigortacısından istenir ve Türkiye'de sağlık kuruluşuna gitmeden önce sosyal güvenlik il müdürlüğüne veya merkezine teslim edilir; ancak bu bilgiler birincil kaynaktan açılıp okunamadı. Avukat SGK'nın Hollanda sayfasından teyit ederse açıklamaya eklenebilir.",
+    "Kapakta 'ACİL' sözcüğü, Sözleşmedeki 'durumu derhal yardım yapılmasını gerektirirse' ifadesinin kısaltmasıdır. SGK uygulamasındaki 'acil hâl' tanımıyla birebir örtüşüp örtüşmediği avukatça değerlendirilmeli.",
+    "Sözleşme m. 13 'işçi veya benzeri' ve aile fertlerinden söz eder; gönderide 'Hollanda'da sigortalı' denmiştir. Aylık sahipleri (emekliler) için ayrı hüküm bulunabilir (1980 tadili m. 14 bis); gönderi bunu ayrıca ele almıyor.",
+    "'İzin' kuralı m. 13/4'e dayanır: protezler, büyük cihazlar ve önemli sağlık yardımları, mutlak olarak müstacel hâller dışında yetkili kurumun iznine bağlıdır. Gönderide 'yetkili kurum' yerine 'Hollanda'daki sigorta kurumunuz' yazıldı.",
+    "5510 m. 60: 'İkametgâhı Türkiye'de olan kişilerden' ifadesi ve (g) bendi (başka bir ülkede sağlık sigortasından yararlanma hakkı bulunmayan vatandaşlar) esas alındı. Türkiye'den gelir veya aylık alanlar gibi istisnalar gönderide 'kural olarak' kaydıyla karşılandı.",
+    "Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı."
+  ],
+  "alt_text": [
+    "Krem zeminde 'Hollanda'da sigortalıyım. Tatilde Türkiye'de sağlık hizmeti alabilir miyim?' sorusu ve büyük harflerle 'Durumunuz ACİL ise evet.'",
+    "Sözleşmenin kuralları: yardımı Türkiye'de SGK sağlar, aile fertleri de yararlanır, protez ve önemli tedaviler izne bağlıdır.",
+    "Yola çıkmadan önce yapılacaklar: sigortanıza sorun, belgeyi yanınıza alın, Türkiye'deki genel sağlık sigortasına güvenmeyin."
+  ]
+}
