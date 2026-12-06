@@ -21,9 +21,9 @@
       "kisiler": [true, true, true, false],
       "yok": "İmza yok.",
       "notlar": [
-        {"baslik": "Miras paylaşılana kadar ev ortaktır.", "aciklama": "Mirasçılar birlikte tasarruf eder (TMK m. 640)."},
+        {"baslik": "Miras paylaşılana kadar ev ortaktır.", "aciklama": "Mirasçılar birlikte tasarruf eder (TMK m. 640)."},
         {"baslik": "Satış için oybirliği gerekir.", "aciklama": "Bir imza eksikse anlaşmayla satış olmaz."},
-        {"baslik": "Her mirasçı paylaşma isteyebilir.", "aciklama": "Diğerlerinin onayı aranmaz (TMK m. 642)."}
+        {"baslik": "Her mirasçı paylaşma isteyebilir.", "aciklama": "Diğerlerinin onayı aranmaz (TMK m. 642)."}
       ]
     },
     {
@@ -33,7 +33,7 @@
       "adimlar": [
         {"ikon": "kisiler", "baslik": "Önce arabulucu.", "aciklama": "Arabulucuya gitmeden açılan dava usulden reddedilir."},
         {"ikon": "terazi", "baslik": "Dava sulh hukuk mahkemesinde açılır."},
-        {"ikon": "cekic", "baslik": "Ev bölünemiyorsa satılır.", "aciklama": "Mahkeme açık artırmayla satışa karar verir (TMK m. 699)."}
+        {"ikon": "cekic", "baslik": "Ev bölünemiyorsa satılır.", "aciklama": "Mahkeme açık artırmayla satışa karar verir (TMK m. 699)."}
       ]
     },
     {
@@ -41,7 +41,7 @@
       "sure": 6.4,
       "soru": "Açık artırmada.",
       "kartlar": [
-        {"ikon": "takvim", "baslik": "İlk artırma mirasçılar arasında.", "aciklama": "Bütün malikler mirasçıysa geçerli. Kural 31 Temmuz 2026'da yürürlüğe girdi."},
+        {"ikon": "takvim", "baslik": "İlk artırma mirasçılar arasında.", "aciklama": "Bütün malikler mirasçıysa geçerli. Kural 31 Temmuz 2026'da yürürlüğe girdi."},
         {"ikon": "terazi", "baslik": "Satış bedeli miras paylarına göre dağıtılır."}
       ]
     },

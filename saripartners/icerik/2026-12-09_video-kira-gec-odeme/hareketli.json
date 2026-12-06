@@ -3,24 +3,34 @@
   "sahneler": [
     {
       "tip": "karar",
-      "sure": 8.3,
+      "sure": 8.2,
       "punto": 62,
       "soru": "Kirayı her ay birkaç gün geç ödemek tahliye sebebi **olur** mu?",
-      "secenekler": ["Evet.", "Hayır.", "Duruma göre."],
+      "secenekler": [
+        "Evet.",
+        "Hayır.",
+        "Duruma göre."
+      ],
       "dogru": 2,
       "damga": "İki ihtarda\n**OLABİLİR.**",
       "alt": "Bir kira yılında iki haklı yazılı ihtar, ev sahibine **tahliye davası hakkı** verir."
     },
     {
       "tip": "zaman",
-      "sure": 9.6,
+      "sure": 10.0,
       "aralik": 1.8,
       "soru": "Kanun hangi koşulları **arıyor?**",
       "hucreler": 12,
       "satir": 6,
       "isaretler": [
-        {"no": 4, "etiket": "1. ihtar"},
-        {"no": 9, "etiket": "2. ihtar"}
+        {
+          "no": 4,
+          "etiket": "1. ihtar"
+        },
+        {
+          "no": 9,
+          "etiket": "2. ihtar"
+        }
       ],
       "alt_sol": "Bir kira yılı. Şematik gösterimdir.",
       "notlar": [
@@ -30,25 +40,42 @@
     },
     {
       "tip": "uyarilar",
-      "sure": 7.8,
+      "sure": 7.9,
       "aralik": 2.4,
       "soru": "Ama dikkat.",
       "kartlar": [
-        {"ikon": "belge", "baslik": "İhtar ulaştıktan sonra ödemek ihtarı silmez.", "aciklama": "Yargıtay'a göre sonradan yapılan ödeme, iki haklı ihtarın oluşmasına engel değil."},
-        {"ikon": "kalkan", "baslik": "Her gecikme tahliye demek değil.", "aciklama": "Yazılı ihtar yoksa bu yol işlemez."}
+        {
+          "ikon": "belge",
+          "baslik": "İhtar ulaştıktan sonra ödemek ihtarı silmez.",
+          "aciklama": "Yargıtay'a göre sonradan yapılan ödeme, iki haklı ihtarın oluşmasına engel değil."
+        },
+        {
+          "ikon": "kalkan",
+          "baslik": "Her gecikme tahliye demek değil.",
+          "aciklama": "Yazılı ihtar yoksa bu yol işlemez."
+        }
       ]
     },
     {
       "tip": "zaman",
-      "sure": 8.5,
+      "sure": 8.4,
       "aralik": 1.4,
       "soru": "Ev sahibinin süresi **kısa.**",
       "duzen": "serit",
       "hucreler": 12,
-      "dolum": {"sure": 1.0},
-      "ek": {"etiket": "Bir ay.", "birim": 4},
+      "dolum": {
+        "sure": 1.0
+      },
+      "ek": {
+        "etiket": "Bir ay.",
+        "birim": 4
+      },
       "isaretler": [
-        {"no": 9, "etiket": "Erken dava.", "tur": "no"}
+        {
+          "no": 9,
+          "etiket": "Erken dava.",
+          "tur": "no"
+        }
       ],
       "alt_sol": "Kira yılı.",
       "alt_sag": "Dava süresi.",
@@ -59,7 +86,7 @@
     },
     {
       "tip": "kontrol",
-      "sure": 7.6,
+      "sure": 7.3,
       "soru": "Ne **yapmalı?**",
       "maddeler": [
         "Kiracı: Ödeme gününü kaçırmayın, dekontu saklayın.",

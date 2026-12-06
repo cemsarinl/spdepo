@@ -269,7 +269,7 @@ function build() {
     return `<section class="sc sc-${s.tip}" data-i="${i}">${r.html}</section>`;
   });
   const r = 120, w = r * Math.sqrt(3);
-  const html = `<!doctype html><html><head><meta charset="utf-8"><style>
+  const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>
   @import url('${FONTS}');
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:${W}px;height:${H}px}

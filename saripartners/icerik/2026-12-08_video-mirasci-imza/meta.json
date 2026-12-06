@@ -3,12 +3,12 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "onaylandi",
-  "hukukcu_onayi": true,
+  "durum": "onay_bekliyor",
+  "hukukcu_onayi": false,
   "alt_text": [
-    "Antrasit zeminde sırayla dört slayt: 'Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı? Yol KAPANMAZ.', kanunun üç kuralı (ortaklık, oybirliği, paylaşma isteme hakkı), dikkat edilecekler (arabuluculuk, açık artırmayla satış, ilk artırmanın mirasçılar arasında yapılması) ve yapılacaklar ile kaynak satırı."
+    "Antrasit zeminde altın vurgulu, beş sahneli hareketli video. Birinci sahne: 'Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı?' sorusu, üç şık, üçten geriye sayım ve damga gibi inen 'Yol KAPANMAZ.' cevabı. İkinci sahne: miras kalan ev ile dört mirasçı simgesi; üçünde onay işareti, birinde çarpı ve 'İmza yok.' yazısı; yanında ortaklık, oybirliği ve paylaşma isteme kuralları. Üçüncü sahne: arabulucu, sulh hukuk mahkemesinde dava ve açık artırmayla satış adımlarını gösteren akış şeması. Dördüncü sahne: ilk artırmanın mirasçılar arasında yapılması ve bedelin miras paylarına göre dağıtılması kartları. Beşinci sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
   ],
-  "senaryo": "Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı? Anlaşmayla satılamaz, ama yol kapanmaz. Miras paylaşılana kadar ev bütün mirasçıların ortak malıdır ve satış için oybirliği gerekir. Buna karşılık her mirasçı, diğerlerinin onayı olmadan paylaşma isteyebilir. Dikkat: önce arabulucuya başvurmak zorunludur. Anlaşma çıkmazsa sulh hukuk mahkemesinde ortaklığın giderilmesi davası açılır. Ev bölünemiyorsa açık artırmayla satılır. Bütün malikler mirasçıysa ilk artırma yalnızca mirasçılar arasında yapılır. Bedel miras paylarına göre dağıtılır. İhtiyacı olan birine gönderin.",
+  "senaryo": "Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı? Anlaşmayla satılamaz, ama yol kapanmaz. Miras paylaşılana kadar ev bütün mirasçıların ortak malıdır ve satış için oybirliği gerekir. Buna karşılık her mirasçı, diğerlerinin onayı olmadan paylaşma isteyebilir. Dikkat: önce arabulucuya başvurmak zorunludur. Anlaşma çıkmazsa sulh hukuk mahkemesinde ortaklığın giderilmesi davası açılır. Ev bölünemiyorsa açık artırmayla satılır. Bütün malikler mirasçıysa ilk artırma yalnızca mirasçılar arasında yapılır. Bedel miras paylarına göre dağıtılır. Mirasçılık belgesini ve tapu kaydını hazırlayın, arabuluculuk bürosuna başvurun. İhtiyacı olan birine gönderin.",
   "kaynaklar": [
     "OKUNDU (UltraLaw deposu, tam metin/öz): Yargıtay 7. HD, E. 2023/5182, K. 2023/6498, 21.12.2023 (düzelterek onama, oy birliği). Dayanılan cümle: 'ortaklığın satış suretiyle giderilmesinde satış memuru, satış bedelini tapu kaydı ve tapu maliklerinden ölen var ise mirasçılık belgesindeki payları oranında dağıtacaktır.' https://mcp.ultralaw.ai/karar/yargitay:1109645600",
     "OKUNDU (UltraLaw deposu, tam metin): Yargıtay 14. HD, E. 2016/5307, K. 2019/3529, 17.04.2019 (miras kalan bağımsız bölüm; 'manevi değeri var' savunmasına rağmen satışla giderme düzeltilerek onandı; elbirliğinde bedel mirasçılık belgesindeki paylar oranında; satış genel açık artırmayla). https://mcp.ultralaw.ai/karar/yargitay:505815400",
@@ -21,7 +21,7 @@
   ],
   "dogrulanacak": [
     "UltraLaw mevzuat aracı açılamadı (büroda UltraLaw açık bilgisayar yoktu). TMK 640, 642, 698, 699, 701-703, 6325 m. 18/A-18/B, HMK m. 4 ve 322, İİK m. 114 metinleri mevzuat.gov.tr konsolide PDF'lerinden 03.12.2026'da okundu; büro bilgisayarından bir kez daha teyit edilmeli.",
-    "7589 sayılı Kanunun Resmî Gazete tarih ve sayısı görülmedi. '31 Temmuz 2026' yürürlük tarihi mevzuat.gov.tr'deki İİK değişiklik tablosundan alındı. Derdest davalara ve ilanı yapılmış satışlara uygulanıp uygulanmayacağına ilişkin geçiş hükmü bulunup bulunmadığı doğrulanmadı.",
+    "7589 sayılı Kanun DOĞRULANDI (06.12.2026): Resmî Gazete 31.07.2026, sayı 33326 metni okundu. m. 1 İİK m. 114/2'ye mirasçılar arasında ilk artırma kuralını ekliyor; m. 26/1-c uyarınca yayımı tarihinde yürürlükte; geçici madde uyarınca yürürlükten önce ilanı yapılmış artırmalara uygulanmaz. https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-1.htm",
     "İİK m. 114'teki yeni kural yalnızca 'tüm maliklerin miras yoluyla edindiği ve mirasçılar dışında üçüncü kişinin mülkiyet hakkı bulunmayan' taşınmazlar içindir; videoda 'Bütün malikler mirasçıysa geçerli.' diye kısaltıldı. Bu artırmada teklifin muhammen kıymetin yüzde yüzünü geçmesi şartı (m. 114, bent 8) videoya konmadı; avukat eklemek isteyebilir.",
     "6325 m. 18/B-1-b hakkında AYM'ye yapılmış itirazlar var (E. 2023/178, K. 2024/125; ayrıca 2025 tarihli dosyalar). Karar metinleri okunamadı. Konsolide metinde iptal notu olmadığı için hüküm yürürlükte kabul edildi; sonuç teyit edilmeli.",
     "Video, tapunun hâlâ elbirliği mülkiyetinde olduğunu varsayar. Elbirliği paylı mülkiyete çevrilmişse (TMK m. 644) paydaş kendi payını tek başına devredebilir (TMK m. 688/3); bu ayrım yalnızca açıklamada tek cümleyle geçiyor.",
@@ -31,5 +31,5 @@
     "Yetkili mahkeme (taşınmazın bulunduğu yer) ve mirasçılık belgesinin nereden alınacağı doğrulanmadığı için videoya konmadı.",
     "Rakip videonun metni kullanılmadı; yalnızca soru başlığı ajans/01_rakip-videolar.md içindeki konu listesinden alındı."
   ],
-  "onay": "Kullanıcı onayı (video paketi), 03.12.2026"
+  "not": "Hareketli sürüm; içerik değişmedi, biçim değişti."
 }
