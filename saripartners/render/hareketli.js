@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Sarı Avukatlık Ortaklığı: hareketli grafik (motion graphics) Reels üreticisi.
-// Kullanım: node render/hareketli.js <hareketli.json> <çıktı.mp4> [--kapak <saniye>] [--kare <saniye,saniye,...>]
+// Kullanım: node render/hareketli.js <hareketli.json> <çıktı.mp4> [--kapak <saniye>] [--kare <saniye,saniye,...>] [--bv <bit hızı, örn. 3400k>]
 //
 // Tek sayfada kesintisiz bir zaman çizelgesi kurulur; her kare için seek(t) çağrılır (deterministik).
 // spec: { etiket?, sahneler: [ {tip, sure?, ...} ] }
@@ -9,7 +9,17 @@
 //   grafik   {soru, damga, cubuklar[12] (0-1, şematik), cubuk_notu, cizgi_notu, yanlis, dogru, alt?}
 //   hesap    {soru, etiket1, tutar1, rozet, etiket2, tutar2, birim, notlar[]}
 //   uyarilar {soru, kartlar:[{ikon: takvim|belge|terazi|saat|kalkan|ev, baslik, aciklama?}]}
-//   kontrol  {soru, maddeler[], kapanis, kaynak}
+//   kontrol  {soru, maddeler[] (metin ya da {baslik, aciklama}), kapanis, kaynak, aralik?}
+//   karar    {soru, secenekler[2-3], dogru, ust?, punto?, damga ("satır\n**VURGU.**", damga gibi iner), alt}
+//   zaman    {soru, hucreler (kutu sayısı), duzen?: "izgara"|"serit", satir? (ızgarada satır başına kutu),
+//             sayac?: {deger, birim, etiket?}, dolum?: {sure} (kutular sırayla dolar, sayaç birlikte sayar),
+//             isaretler?: [{no, etiket, tur?: "no"}], ek?: {etiket, birim?} (dizinin sonuna eklenen vurgulu pencere),
+//             alt_sol?, alt_sag?, notlar[], aralik?}
+//   akis     {soru, adimlar:[{baslik, aciklama?, ikon?}], alt?, aralik?}   ikon yoksa adım numarası yazılır
+//   sema     {soru, cizim: "parsel"|"mirascilar", notlar:[metin ya da {baslik, aciklama}], aralik?}
+//             parsel     {sol, sag, sinir, tasma}: iki parsel, sınır çizgisi ve sınırı aşan duvar
+//             mirascilar {ust, kisiler[] (true = imza var), yok}: ortak ev ve mirasçı simgeleri
+// İkonlar: takvim, belge, terazi, saat, kalkan, ev, kisiler, cekic.
 // Metin biçimi: **altın kalın**, \n satır sonu.
 const fs = require('fs');
 const os = require('os');
@@ -49,10 +59,53 @@ const IKON = {
   terazi: '<path d="M32 8v48M18 56h28M10 18h44"/><path d="M10 18l-7 18a8 8 0 0 0 14 0zM54 18l-7 18a8 8 0 0 0 14 0z"/>',
   saat: '<circle cx="32" cy="32" r="24"/><path d="M32 16v16l11 7"/>',
   kalkan: '<path d="M32 6l22 8v16c0 14-9 23-22 28C19 53 10 44 10 30V14z"/><path d="M22 31l7 7 13-14"/>',
-  ev: '<path d="M6 30L32 8l26 22"/><path d="M14 26v30h36V26M26 56V38h12v18"/>'
+  ev: '<path d="M6 30L32 8l26 22"/><path d="M14 26v30h36V26M26 56V38h12v18"/>',
+  kisiler: '<circle cx="20" cy="20" r="9"/><circle cx="44" cy="20" r="9"/><path d="M5 54c0-12 6-18 15-18s15 6 15 18M29 54c0-12 6-18 15-18s15 6 15 18"/>',
+  cekic: '<path d="M33 7l15 15-11 11-15-15z"/><path d="M32 28L10 50"/><path d="M30 57h26"/>'
 };
 const ikon = (ad, at) => `<svg class="ic" viewBox="0 0 64 64">${(IKON[ad] || IKON.belge).replace(/<(rect|path|circle) /g, `<$1 pathLength="1" ${A('draw', at, 0.9)} `)}</svg>`;
 const tik = at => `<svg class="tk" viewBox="0 0 64 64"><path pathLength="1" ${A('draw', at, 0.35)} d="M14 33l12 12 24-27"/></svg>`;
+
+// "sema" sahnesinin hazır çizimleri. Her biri {svg, son} döndürür; son = çizimin bittiği saniye.
+const drawAttr = (svg, at, d = 0.9) => svg.replace(/<(rect|path|circle|line|polygon) /g, `<$1 pathLength="1" ${A('draw', at, d)} `);
+const ikonG = (ad, at, x, y, k, renk) => `<g transform="translate(${x},${y}) scale(${k})" fill="none" stroke="${renk}" stroke-width="${(4.5 / k + 1.2).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round">${drawAttr(IKON[ad], at)}</g>`;
+const CIZIM = {
+  // İki komşu parsel, ortak sınır ve sınırı aşan duvar (kuşbakışı). {sol, sag, sinir, tasma}
+  parsel(s) {
+    const K = C.krem, G = C.altin_acik;
+    snd(0.8, 'vis'); snd(1.9, 'pop'); snd(2.6, 'vis'); snd(3.4, 'damga');
+    return { son: 4.3, svg: `<svg class="sv" viewBox="0 0 896 372" height="372">
+      <rect pathLength="1" ${A('draw', 0.8, 0.9)} x="3" y="50" width="445" height="318" rx="16" fill="rgba(255,255,255,.04)" stroke="${K}" stroke-opacity=".45" stroke-width="3"/>
+      <rect pathLength="1" ${A('draw', 1.0, 0.9)} x="448" y="50" width="445" height="318" rx="16" fill="rgba(255,255,255,.04)" stroke="${K}" stroke-opacity=".45" stroke-width="3"/>
+      ${ikonG('ev', 1.2, 44, 150, 1.5, K)}${ikonG('ev', 1.4, 720, 150, 1.5, K)}
+      <text ${A('fade', 1.3, 0.4)} x="34" y="112" font-size="34">${esc(s.sol)}</text>
+      <text ${A('fade', 1.5, 0.4)} x="862" y="112" font-size="34" text-anchor="end">${esc(s.sag)}</text>
+      <line pathLength="1" ${A('draw', 1.9, 0.6)} x1="448" y1="10" x2="448" y2="368" stroke="${G}" stroke-width="5"/>
+      <g ${A('pop', 2.1, 0.4)}><rect x="462" y="0" width="${s.sinir.length * 17 + 30}" height="42" rx="10" fill="${G}"/><text x="477" y="30" font-size="26" style="fill:${C.antrasit}">${esc(s.sinir)}</text></g>
+      <polygon class="gt" ${A('growy', 2.6, 0.7)} points="458,62 490,62 412,356 380,356" fill="${K}" fill-opacity=".85"/>
+      <polygon ${A('fade', 3.4, 0.4)} points="448,99 448,220 412,356 380,356" fill="#D9534F"/>
+      <g ${A('pop', 3.5, 0.45)}><path d="M356 296H300" stroke="#E9A29F" stroke-width="4" fill="none"/><rect x="${290 - (s.tasma.length * 17 + 30)}" y="272" width="${s.tasma.length * 17 + 30}" height="48" rx="10" fill="${C.antrasit}" stroke="#E9A29F" stroke-width="3"/><text x="${275 - s.tasma.length * 17}" y="306" font-size="28" style="fill:#F1B9B6">${esc(s.tasma)}</text></g>
+    </svg>` };
+  },
+  // Ortak bir ev ve mirasçılar; kisiler[] içinde true = imza var, false = imza yok. {ust, kisiler[], yok}
+  mirascilar(s) {
+    const K = C.krem, G = C.altin_acik, R = '#D9534F', ks = s.kisiler, n = ks.length;
+    const xs = ks.map((_, i) => 112 + i * (672 / (n - 1)));
+    snd(0.8, 'vis');
+    ks.forEach((v, i) => snd(2.8 + i * 0.4, v ? 'tik' : 'damga'));
+    const son = 2.8 + n * 0.4 + 0.5;
+    return { son, svg: `<svg class="sv" viewBox="0 0 896 372" height="372">
+      ${ikonG('ev', 0.8, 394, 0, 1.7, G)}
+      <text ${A('fade', 1.1, 0.4)} x="524" y="70" font-size="30">${esc(s.ust)}</text>
+      <path pathLength="1" ${A('draw', 1.4, 0.7)} d="M448 116v34M${xs[0]} 182v-32H${xs[n - 1]}v32${xs.slice(1, -1).map(x => `M${x} 150v32`).join('')}" fill="none" stroke="${K}" stroke-opacity=".5" stroke-width="3"/>
+      ${ks.map((v, i) => { const x = xs[i], at = 1.8 + i * 0.15, bt = 2.8 + i * 0.4; return `
+        <g fill="none" stroke="${v ? G : K}" stroke-opacity="${v ? 1 : .5}" stroke-width="5" stroke-linecap="round">
+          <circle pathLength="1" ${A('draw', at, 0.6)} cx="${x}" cy="222" r="28"/><path pathLength="1" ${A('draw', at + 0.1, 0.6)} d="M${x - 54} 322c0-34 22-56 54-56s54 22 54 56"/></g>
+        <g ${A('pop', bt, 0.4)}><circle cx="${x + 44}" cy="300" r="26" fill="${v ? G : R}"/><path d="${v ? `M${x + 32} 301l9 9 16-18` : `M${x + 34} 290l20 20M${x + 54} 290l-20 20`}" fill="none" stroke="${v ? C.antrasit : '#fff'}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        ${v ? '' : `<text ${A('fade', bt + 0.2, 0.4)} x="${Math.min(x, 896 - s.yok.length * 8.5)}" y="364" font-size="30" text-anchor="middle" style="fill:#F1B9B6">${esc(s.yok)}</text>`}`; }).join('')}
+    </svg>` };
+  }
+};
 
 const SCENES = {
   tahmin(s) {
@@ -118,14 +171,82 @@ const SCENES = {
           <div><h3>${fmt(k.baslik)}</h3>${k.aciklama ? `<p>${fmt(k.aciklama)}</p>` : ''}</div></div>`; }).join('')}
       </div>` };
   },
+  karar(s) {
+    const n = s.secenekler.length, cdAt = 2.4, k = 3, each = 0.7, rev = +(cdAt + k * each).toFixed(2);
+    for (let i = 0; i < n; i++) snd(1.3 + i * 0.22, 'pop');
+    for (let i = 0; i < k; i++) snd(cdAt + i * each, 'tik');
+    snd(rev, 'ding'); snd(rev + 0.15, 'damga');
+    const harf = ['A', 'B', 'C'];
+    return { sure: s.sure || rev + 3.8, html: `
+      <div class="kick" ${A('fade', 0.1, 0.4)}>${esc(s.ust || 'Tahmin edin.')}</div>
+      <h2${s.punto ? ` style="font-size:${+s.punto}px"` : ''}>${words(s.soru, 0.25, 0.07)}</h2>
+      <div class="opts${n === 2 ? ' duo' : ''}">${s.secenekler.map((o, i) => `
+        <div class="opt" ${A('pop', (1.3 + i * 0.22).toFixed(2), 0.5)} data-on="${i === s.dogru ? 'ok' : 'no'}@${rev}">
+          <i>${harf[i]}</i><span>${esc(o)}</span>${i === s.dogru ? tik(rev + 0.05) : ''}</div>`).join('')}
+      </div>
+      <div class="slot vslot">
+        <div class="cd" data-cd="${cdAt},${k},${each}"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="86"/><circle class="fg" cx="100" cy="100" r="86" pathLength="1"/></svg><b></b></div>
+        <div class="verdict" ${A('stamp', rev + 0.15, 0.35)}>${String(s.damga).split('\n').map(l => /\*\*/.test(l) ? `<b>${esc(l.replace(/\*\*/g, ''))}</b>` : `<span>${esc(l)}</span>`).join('')}</div>
+      </div>
+      <p class="sub" ${A('up', rev + 1.3, 0.5)}>${fmt(s.alt)}</p>` };
+  },
+  zaman(s) {
+    const N = s.hucreler, serit = s.duzen === 'serit', per = s.satir || 6, ek = s.ek;
+    const cAt = 0.9, cStep = serit ? 0.05 : 0.04, fAt = +(cAt + N * cStep + 0.4).toFixed(2);
+    const dol = s.dolum ? (s.dolum.sure || 2.6) : 0, fStep = dol / N;
+    let t = fAt + dol + (dol ? 0.35 : 0);
+    const marks = (s.isaretler || []).map((m, i) => ({ ...m, at: +(t + i * 1.0).toFixed(2) }));
+    t += marks.length * 1.0;
+    const ekAt = +t.toFixed(2); if (ek) t += 0.9;
+    const nAt = t + 0.1, nGap = s.aralik || 1.4, notlar = s.notlar || [];
+    snd(cAt, 'vis');
+    if (dol) { for (let i = 0; i < N; i++) snd(fAt + i * fStep, 'tik'); snd(fAt + dol, 'ding'); }
+    marks.forEach(m => snd(m.at, m.tur === 'no' ? 'damga' : 'pop'));
+    if (ek) snd(ekAt, 'ding');
+    notlar.forEach((_, i) => snd(nAt + i * nGap, 'pop'));
+    const cells = [...Array(N)].map((_, i) => {
+      const m = marks.find(x => x.no === i + 1);
+      const on = m ? `data-on="mk@${m.at}"` : dol ? `data-on="dolu@${(fAt + (i + 1) * fStep).toFixed(2)}"` : '';
+      return `<i class="z${i === N - 1 ? ' son' : ''}${m && m.tur === 'no' ? ' neg' : ''}" ${A('pop', (cAt + i * cStep).toFixed(2), 0.35)} ${on}>${serit ? '' : `<span>${i + 1}</span>`}${m ? `<em>${esc(m.etiket)}</em>` : ''}</i>`;
+    }).join('');
+    const cols = serit ? `repeat(${N},1fr)${ek ? ` ${ek.birim || 3}fr` : ''}` : `repeat(${per},1fr)`;
+    return { sure: s.sure || nAt + notlar.length * nGap + 1.6, html: `
+      <h2>${words(s.soru, 0.2)}</h2>
+      ${s.sayac ? `<div class="zc" ${A('up', 0.7, 0.5)}><b><span data-count="0,${s.sayac.deger},0,${fAt},${dol || 1}"></span></b><div><strong>${esc(s.sayac.birim)}</strong>${s.sayac.etiket ? `<small>${esc(s.sayac.etiket)}</small>` : ''}</div></div>` : ''}
+      <div class="zg${serit ? ' serit' : ''}" style="grid-template-columns:${cols}">${cells}${ek ? `<i class="z ek" ${serit ? '' : `style="grid-column:span ${ek.birim || 1}"`} ${A('pop', ekAt, 0.5)}>${esc(ek.etiket)}</i>` : ''}</div>
+      ${s.alt_sol || s.alt_sag ? `<div class="zl" ${A('fade', fAt, 0.5)}><span>${esc(s.alt_sol || '')}</span><span>${esc(s.alt_sag || '')}</span></div>` : ''}
+      <div class="notes nb">${notlar.map((x, i) => `<p ${A('up', (nAt + i * nGap).toFixed(2), 0.5)}>${fmt(x)}</p>`).join('')}</div>` };
+  },
+  akis(s) {
+    const gap = s.aralik || 1.9, n = s.adimlar.length;
+    s.adimlar.forEach((_, i) => { snd(0.9 + i * gap, 'pop'); if (i < n - 1) snd(0.9 + i * gap + 0.9, 'vis'); });
+    snd(0.9 + (n - 1) * gap + 0.4, 'ding');
+    return { sure: s.sure || 0.9 + n * gap + 1.2, html: `
+      <h2>${words(s.soru, 0.2)}</h2>
+      <div class="flow">${s.adimlar.map((a, i) => { const at = 0.9 + i * gap; return `
+        <div class="st${i === n - 1 ? ' end' : ''}">
+          <div class="rail"><div class="no" ${A('pop', at.toFixed(2), 0.5)} data-on="on@${(at + 0.3).toFixed(2)}">${a.ikon ? ikon(a.ikon, (at + 0.2).toFixed(2)) : i + 1}</div>${i < n - 1 ? `<u ${A('growy', (at + 0.9).toFixed(2), gap - 0.9)}></u>` : ''}</div>
+          <div class="tx" ${A('up', (at + 0.15).toFixed(2), 0.5)}><h3>${fmt(a.baslik)}</h3>${a.aciklama ? `<p>${fmt(a.aciklama)}</p>` : ''}</div>
+        </div>`; }).join('')}
+      </div>
+      ${s.alt ? `<p class="sub" ${A('up', (0.9 + n * gap - 0.4).toFixed(2), 0.5)}>${fmt(s.alt)}</p>` : ''}` };
+  },
+  sema(s) {
+    const d = CIZIM[s.cizim](s), gap = s.aralik || 1.6, notlar = s.notlar || [];
+    notlar.forEach((_, i) => snd(d.son + i * gap, 'pop'));
+    return { sure: s.sure || d.son + notlar.length * gap + 1.4, html: `
+      <h2>${words(s.soru, 0.2)}</h2>
+      ${d.svg}
+      <div class="pts">${notlar.map((x, i) => `<div class="pt" ${A('up', (d.son + i * gap).toFixed(2), 0.5)}><h3>${fmt(x.baslik || x)}</h3>${x.aciklama ? `<p>${fmt(x.aciklama)}</p>` : ''}</div>`).join('')}</div>` };
+  },
   kontrol(s) {
-    const gap = 1.25, end = 0.9 + s.maddeler.length * gap + 0.3;
+    const gap = s.aralik || 1.25, end = 0.9 + s.maddeler.length * gap + 0.3;
     s.maddeler.forEach((_, i) => { snd(0.9 + i * gap, 'pop'); snd(0.9 + i * gap + 0.45, 'tik'); });
     snd(end, 'ding');
     return { sure: s.sure || end + 2.6, html: `
       <h2>${words(s.soru, 0.2)}</h2>
       <div class="list">${s.maddeler.map((m, i) => { const at = 0.9 + i * gap; return `
-        <div class="li" ${A('up', at.toFixed(2), 0.45)} data-on="done@${(at + 0.45).toFixed(2)}"><div class="box">${tik((at + 0.45).toFixed(2))}</div><span>${fmt(m)}</span></div>`; }).join('')}
+        <div class="li" ${A('up', at.toFixed(2), 0.45)} data-on="done@${(at + 0.45).toFixed(2)}"><div class="box">${tik((at + 0.45).toFixed(2))}</div><span>${typeof m === 'string' ? fmt(m) : `${fmt(m.baslik)}${m.aciklama ? `<small>${fmt(m.aciklama)}</small>` : ''}`}</span></div>`; }).join('')}
       </div>
       <div class="save" ${A('pop', end, 0.6)}><svg viewBox="0 0 64 64"><path pathLength="1" ${A('draw', end + 0.1, 0.7)} d="M16 6h32v52L32 44 16 58z"/></svg><span>${esc(s.kapanis)}</span></div>
       <p class="src" ${A('fade', end + 0.6, 0.5)}>${esc(s.kaynak)}</p>` };
@@ -233,6 +354,44 @@ function build() {
   .save{display:flex;align-items:center;gap:22px;margin-top:60px;align-self:flex-start;background:${C.altin_acik};color:${C.antrasit};font-size:56px;font-weight:800;padding:20px 40px;border-radius:24px;transform-origin:left center}
   .save svg{width:60px;height:60px;stroke:${C.antrasit};stroke-width:6}
   .src{font-size:22px;line-height:1.45;color:#9EA3A6;margin-top:34px}
+  .li small{display:block;font-size:30px;line-height:1.35;font-weight:500;color:#C9CCCE;margin-top:6px}
+  /* karar */
+  .opts.duo{flex-direction:row}.opts.duo .opt{flex:1;padding:36px 28px}
+  .vslot{height:250px}
+  .verdict{position:absolute;left:10px;top:16px;display:flex;flex-direction:column;border:6px solid ${C.altin_acik};border-radius:20px;padding:12px 36px 18px;background:rgba(30,36,39,.6)}
+  .verdict span{font-size:54px;line-height:1.15;font-weight:700;color:${C.krem}}
+  .verdict b{font-size:92px;line-height:1.1;letter-spacing:-.02em}
+  /* zaman */
+  .zc{display:flex;align-items:center;gap:28px;margin-bottom:30px}
+  .zc b{font-size:150px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;min-width:190px}
+  .zc strong{display:block;font-size:60px;line-height:1.1;font-weight:800}.zc small{display:block;font-size:34px;font-weight:600;color:#C9CCCE;margin-top:6px}
+  .zg{display:grid;gap:14px}
+  .z{position:relative;font-style:normal;height:104px;border-radius:18px;border:2px solid rgba(244,239,228,.22);background:rgba(255,255,255,.04);display:grid;place-items:center;font-size:40px;font-weight:700;color:#B9BCBE}
+  .z.dolu{background:rgba(225,176,67,.22);border-color:${C.altin_acik};color:${C.krem}}
+  .z.mk,.z.ek,.z.son.dolu{background:${C.altin_acik};border-color:${C.altin_acik};color:${C.antrasit}}
+  .z em{display:none;font-style:normal;font-size:28px;font-weight:800}.z.mk em{display:block}.z.mk span{display:none}
+  .z.ek{font-size:34px;font-weight:800}
+  .zg.serit{gap:6px;margin-top:84px}.zg.serit .z{height:120px;border-radius:10px}
+  .zg.serit .z em{position:absolute;left:50%;bottom:calc(100% + 16px);transform:translateX(-50%);white-space:nowrap;background:${C.altin_acik};color:${C.antrasit};padding:8px 18px;border-radius:10px}
+  .z.neg.mk{background:rgba(217,83,79,.35);border-color:#D9534F}.zg.serit .z.neg em{background:${C.antrasit};border:3px solid #E9A29F;color:#F1B9B6}
+  .zl{display:flex;justify-content:space-between;gap:20px;margin-top:16px;font-size:28px;font-weight:600;color:#9EA3A6}
+  .notes.nb p{border-left:6px solid ${C.altin_acik};padding-left:26px;margin-bottom:22px}
+  /* akis */
+  .flow{display:flex;flex-direction:column}
+  .st{display:flex;gap:30px;align-items:stretch}
+  .rail{width:96px;flex:none;display:flex;flex-direction:column;align-items:center}
+  .no{width:96px;height:96px;flex:none;border-radius:50%;border:4px solid ${C.altin_acik};display:grid;place-items:center;font-size:44px;font-weight:800;color:${C.altin_acik}}
+  .no.on{background:rgba(225,176,67,.16)}.no .ic{width:56px;height:56px;stroke-width:4.5}
+  .rail u{flex:1;width:6px;min-height:28px;background:${C.altin_acik};border-radius:3px;margin:8px 0;transform-origin:top}
+  .tx{padding:8px 0 38px;align-self:center}.st.end .tx{padding-bottom:8px}
+  .tx h3{font-size:44px;line-height:1.22;font-weight:800}.tx p{font-size:32px;line-height:1.38;color:#C9CCCE;margin-top:8px}
+  /* sema */
+  .sv{display:block;width:100%;margin-bottom:28px;overflow:visible}
+  .sv [data-a]{transform-box:fill-box;transform-origin:center}.sv .gt{transform-origin:top}
+  .sv text{font-family:'Manrope',sans-serif;font-weight:700;fill:${C.krem}}
+  .pts{display:flex;flex-direction:column;gap:20px}
+  .pt{border-left:6px solid ${C.altin_acik};padding:4px 0 4px 26px}
+  .pt h3{font-size:40px;line-height:1.25;font-weight:800}.pt p{font-size:30px;line-height:1.4;color:#C9CCCE;margin-top:4px}
   </style></head><body>
     <svg class="hc" width="420" height="480" viewBox="0 0 420 480">${hex(300, 130, r, .22)}${hex(300 - w / 2, 130 + r * 1.5, r, .16)}${hex(300 + w / 2, 130 + r * 1.5, r, .1)}${hex(300, 130, r * .42, .5, C.altin_acik)}</svg>
     <svg class="fl" width="${W}" height="${H}">${[[120, 1500, 46], [930, 1180, 30], [200, 620, 22], [860, 1560, 58], [60, 1050, 34]].map(([x, y, rr], i) => `<g class="fh" data-i="${i}">${hex(x, y, rr, .14)}</g>`).join('')}</svg>
@@ -337,8 +496,9 @@ function wav(total, file) {
   }
   await browser.close();
   const wf = path.join(tmp, 'a.wav'); wav(total, wf);
+  const bv = arg('--bv') || '4000k';
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(fdir, '%05d.jpg'), '-i', wf,
-    '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-b:v', '4000k', '-maxrate', '5000k', '-bufsize', '10M',
+    '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-b:v', bv, '-maxrate', Math.round(parseInt(bv) * 1.25) + 'k', '-bufsize', '10M',
     '-c:a', 'aac', '-b:a', '128k', '-ac', '2', '-ar', '44100', '-shortest', '-movflags', '+faststart', out]);
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`${out} (${total.toFixed(1)} sn)`);
