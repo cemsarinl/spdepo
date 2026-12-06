@@ -1,0 +1,35 @@
+{
+  "tarih": "2026-12-10",
+  "saat": "09:50",
+  "durum": "onay_bekliyor",
+  "hukukcu_onayi": false,
+  "tur": "hollanda",
+  "format": "carousel",
+  "kaynaklar": [
+    "5490 sayılı Nüfus Hizmetleri Kanunu m. 27/A (mevzuat.gov.tr konsolide metni, 6.12.2026'da okundu; 7226 sayılı Kanunla eklenen 'tek başına başvuru' ibaresi dahil): https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5490.pdf",
+    "Yabancı Ülke Adlî veya İdarî Makamlarınca Verilen Kararların Nüfus Kütüğüne Tescili Hakkında Yönetmelik m. 5, 6, 7, 9, 10, 11 (RG 7.2.2018, 30325; ilk hâli okundu): https://www.resmigazete.gov.tr/eskiler/2018/02/20180207-4.htm",
+    "Aynı Yönetmelikte değişiklik (RG 30.8.2020, 31229; m. 6'ya tek başına başvuru fıkrası, m. 7'ye ölüm belgesi bendi; okundu): https://www.resmigazete.gov.tr/eskiler/2020/08/20200830-3.htm",
+    "5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun m. 50-59 (mevzuat.gov.tr konsolide metni, okundu): https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5718.pdf",
+    "4721 sayılı Türk Medeni Kanunu m. 130, 145, 181, 499 (mevzuat.gov.tr konsolide metni, okundu): https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4721.pdf",
+    "Yargıtay 2. Hukuk Dairesi, 2022/5479 E., 2022/6321 K., 27.06.2022 (UltraLaw deposunda metni okundu; idari yol seçimliktir, dava şartı değildir; gönderide künye verilmedi): https://emsal.uyap.gov.tr/karar/813415200",
+    "Yargıtay 2. Hukuk Dairesi, 2023/6460 E., 2023/6458 K., 25.12.2023 (UltraLaw deposunda metni okundu; iki eş de Türk vatandaşı ve hayattaysa birlikte başvuru gerekir; gönderide künye verilmedi): https://emsal.uyap.gov.tr/karar/985636000",
+    "Yargıtay 2. Hukuk Dairesi, 2019/4848 E., 2019/9388 K., 30.09.2019 (UltraLaw deposunda metni okundu; tanıma, yabancı kararın kesinleştiği andan itibaren hüküm doğurur, MÖHUK m. 59; gönderide kullanılmadı): https://emsal.uyap.gov.tr/karar/543579200"
+  ],
+  "dogrulanacak": [
+    "UltraLaw mevzuat araçları çalışmadı (büroda UltraLaw açık bilgisayar yoktu). Kanun metinleri mevzuat.gov.tr konsolide PDF'lerinden, Yönetmelik Resmî Gazete'den doğrudan okundu.",
+    "Yönetmeliğin konsolide metni açılamadı. 2018 ilk hâli ile 30.8.2020 değişikliği okundu; 2020'den sonra başka değişiklik olup olmadığı (özellikle m. 6'daki 90 günlük süre ve m. 7'deki belge listesi) kontrol edilmeli.",
+    "'Eski eş nüfusta eş olarak görünür; bu kayıt miras işlemlerinde sorun çıkarabilir.' cümlesi doğrudan bir maddeden değil, MÖHUK m. 58 ve TMK m. 181, 499 birlikte okunarak çıkarılan bir sonuçtur. Tanıma hâlinde etkinin kesinleşme tarihine geri gittiği (MÖHUK m. 59) dikkate alınarak ifade avukatça gözden geçirilmeli.",
+    "'Türkiye'de yeniden evlenemezsiniz.' ifadesi TMK m. 130'a ve nüfus kaydının evli görünmesine dayanır. Yurt dışında yapılan yeni evliliğin durumu gönderide ele alınmadı.",
+    "Tanıma davasında görevli mahkemenin aile mahkemesi olduğu gönderiye yazılmadı (Yönetmelik m. 11 'aile mahkemeleri' der; MÖHUK m. 51 'asliye mahkemesi' der; 4787 sayılı Kanun metni okunmadı).",
+    "Hollanda'daki dış temsilciliklerin (Lahey, Rotterdam, Amsterdam, Deventer) randevu ve harç uygulaması ile başvuru formu doğrulanamadı (konsolosluk.gov.tr ve nvi.gov.tr bu ortamdan açılmadı); gönderiye yazılmadı.",
+    "Hollanda hukukunda boşanmanın kesinleşmesi (nüfus siciline kayıt) ve hangi belgenin kesinleşme belgesi sayılacağı doğrulanmadı; gönderiye yazılmadı.",
+    "İçerik planında bu hafta için sağlık hizmeti (GSS) konusu, 16-22 Kasım haftası için de benzer başlıklı bir boşanma gönderisi görünüyor. Tekrar olup olmadığı kontrol edilmeli.",
+    "Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı."
+  ],
+  "alt_text": [
+    "Krem zeminde 'Hollanda'da boşandınız. Peki Türkiye'de?' sorusu ve büyük harflerle 'Tescil yoksa nüfusta hâlâ evlisiniz.'",
+    "Kararı Türkiye'de geçerli kılmanın iki yolu: nüfusa tescil ve mahkemede tanıma davası. Nafaka ve velayet için mahkeme gerekir.",
+    "Hollanda'dan tescil başvurusu: Türk konsolosluğu, kesinleşmiş karar ve onaylı Türkçe çevirisi, ayrı başvuruda 90 günlük süre.",
+    "Dikkat edilecekler: tescil yoksa Türkiye'de yeniden evlenilemez, eski eş nüfusta eş görünür, Türkiye'de dava varsa tescil başvurusu reddedilir. Altta kaynak ve yasal not."
+  ]
+}

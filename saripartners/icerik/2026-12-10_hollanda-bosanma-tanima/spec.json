@@ -1,0 +1,66 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Hollanda'da boşandınız. Peki Türkiye'de?",
+      "buyuk": "Tescil yoksa\nnüfusta hâlâ\n**EVLİSİNİZ.**",
+      "sonra": "Hollanda kararı Türkiye'de kendiliğinden geçerli olmaz."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kararı geçerli kılmanın iki yolu var.",
+      "cevaplar": [
+        {
+          "baslik": "Nüfusa tescil. Dava gerekmez.",
+          "aciklama": "Eşler birlikte başvurur. Eşi yabancı ya da ölmüş olan Türk vatandaşı tek başına başvurabilir."
+        },
+        {
+          "baslik": "Mahkemede tanıma davası.",
+          "aciklama": "Önce idareye başvurmak zorunlu değildir. Tescil reddedilirse de bu yol açıktır."
+        },
+        {
+          "baslik": "Nafaka ve velayet için mahkeme gerekir.",
+          "aciklama": "Nüfusa tescil yalnızca boşanmayı kapsar."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Tescil için Hollanda'dan nasıl başvurulur?",
+      "cevaplar": [
+        {
+          "baslik": "Hollanda'daki Türk konsolosluğuna.",
+          "aciklama": "Bizzat ya da vekille. Türkiye'de başvuru il nüfus müdürlüğüne yapılır."
+        },
+        {
+          "baslik": "Kesinleşmiş karar ve Türkçe çevirisi.",
+          "aciklama": "Kararın onaylı aslı, onaylı çevirisi, kesinleşme belgesi ve kimlik ya da pasaport."
+        },
+        {
+          "baslik": "Ayrı başvuruda süre 90 gündür.",
+          "aciklama": "Eşler ayrı zamanlarda başvurursa iki başvuru arası 90 günü geçemez."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Dikkat edin:",
+      "maddeler": [
+        {
+          "baslik": "Tescil yoksa Türkiye'de yeniden evlenemezsiniz.",
+          "aciklama": "Önceki evliliğin sona erdiğini ispat etmeniz gerekir."
+        },
+        {
+          "baslik": "Eski eşiniz nüfusta eşiniz olarak görünür.",
+          "aciklama": "Bu kayıt miras işlemlerinde sorun çıkarabilir."
+        },
+        {
+          "baslik": "Aynı karar için Türkiye'de dava varsa tescil başvurusu reddedilir."
+        }
+      ],
+      "kaynak": "Kaynak: 5490 sayılı Kanun m. 27/A ve ilgili Yönetmelik (RG 7.2.2018, 30325). 5718 sayılı Kanun m. 50-59. TMK m. 130."
+    }
+  ]
+}
