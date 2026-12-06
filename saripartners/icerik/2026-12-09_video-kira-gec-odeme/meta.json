@@ -3,8 +3,8 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "onay_bekliyor",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, beş sahneli hareketli video. Birinci sahne: 'Kirayı her ay birkaç gün geç ödemek tahliye sebebi olur mu?' sorusu, 'Evet.', 'Hayır.' ve 'Duruma göre.' şıkları, üçten geriye sayım ve damga gibi inen 'İki ihtarda OLABİLİR.' cevabı. İkinci sahne: on iki kutuluk şematik kira yılı takvimi; iki ayrı ayın üzerinde '1. ihtar' ve '2. ihtar' işaretleri; altında yazılı ihtar ve aynı kira yılı koşulları. Üçüncü sahne: ihtar ulaştıktan sonra ödemenin ihtarı silmediğini ve her gecikmenin tahliye demek olmadığını anlatan iki kart. Dördüncü sahne: kira yılını gösteren şerit, yıl içinde 'Erken dava.' işareti ve yılın bitiminden sonra 'Bir ay.' yazan dava süresi kutusu. Beşinci sahne: kiracı ve ev sahibi için yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
   ],
@@ -24,5 +24,6 @@
     "Rakip video izlenmedi ve indirilmedi; içerik yalnızca yukarıdaki kaynaklardan kuruldu."
   ],
   "senaryo": "Kirayı her ay birkaç gün geç ödemek tahliye sebebi olur mu? Olabilir. Türk Borçlar Kanunu'na göre kiracı, bir kira yılı içinde kirayı ödemediği için iki haklı yazılı ihtara sebep olursa, ev sahibi tahliye davası açabilir. İhtar ulaştıktan sonra ödemek ihtarı ortadan kaldırmaz. Her gecikme tahliye demek değildir. Yazılı ihtar yoksa bu yol işlemez. Ev sahibinin süresi de kısadır: dava, kira yılının bitiminden başlayarak bir ay içinde açılır. Erken açılan dava da reddedilebilir. Kiracıysanız dekontlarınızı saklayın. Ev sahibiyseniz tarihleri not edin. Kaydedin, ihtiyacı olan birine gönderin.",
-  "not": "Hareketli sürüm; içerik değişmedi, biçim değişti."
+  "not": "Hareketli sürüm; içerik değişmedi, biçim değişti.",
+  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026"
 }

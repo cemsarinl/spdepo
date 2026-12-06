@@ -1,8 +1,8 @@
 {
   "tarih": "2026-12-10",
   "saat": "09:50",
-  "durum": "onay_bekliyor",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tur": "hollanda",
   "format": "carousel",
   "kaynaklar": [
@@ -24,5 +24,6 @@
     "Krem zeminde 'Hollanda'da sigortalıyım. Tatilde Türkiye'de sağlık hizmeti alabilir miyim?' sorusu ve büyük harflerle 'Durumunuz ACİL ise evet.'",
     "Sözleşmenin kuralları: yardımı Türkiye'de SGK sağlar, aile fertleri de yararlanır, protez ve önemli tedaviler izne bağlıdır.",
     "Yola çıkmadan önce yapılacaklar: sigortanıza sorun, belgeyi yanınıza alın, Türkiye'deki genel sağlık sigortasına güvenmeyin."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026"
 }

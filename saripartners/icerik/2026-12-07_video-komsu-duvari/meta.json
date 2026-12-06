@@ -3,8 +3,8 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "onay_bekliyor",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, beş sahneli hareketli video. Birinci sahne: 'Komşunuzun duvarı arsanıza taştı. Yıkım istenebilir mi?' sorusu, 'Evet.' ve 'Hayır.' şıkları, üçten geriye sayım ve damga gibi inen 'Yıkım İSTENEBİLİR.' cevabı. İkinci sahne: iki komşu parsel, sınır çizgisi ve sınırı aşan duvarın çizildiği şema; yanında elatmanın önlenmesi, yıkım ve iyiniyet kuralları. Üçüncü sahne: kutuları sırayla dolan 15 günlük itiraz süresi takvimi. Dördüncü sahne: itiraz edilmezse iyiniyetli komşunun uygun bedelle irtifak ya da mülkiyet isteyebileceğini gösteren üç adımlı akış. Beşinci sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
   ],
@@ -25,5 +25,6 @@
     "Kanca sahnesi rakip araştırmasındaki bir videonun sahne fikrinden esinlenmiştir (ajans/01_rakip-videolar.md, 2. sıra); o videonun metni görülmedi ve kullanılmadı."
   ],
   "senaryo": "Komşunuzun duvarı arsanıza taştı ve \"iki karış ne olacak\" mı diyor? Yıkım istenebilir. Ama süre ve iyiniyet sonucu değiştirebilir. Elatmanın önlenmesi ve yıkım dava edilebilir. Yargıtay'a göre komşu iyiniyetli değilse taşan kısım yıkılır; yıkımın zararına bakılmaz. İyiniyeti kanıtlamak kural olarak komşuya düşer. Ama dikkat. Kanun, taşmanın öğrenilmesinden itibaren on beş günlük bir itiraz süresi öngörüyor. İtiraz edilmezse, iyiniyetli komşu koşullar da haklı gösteriyorsa uygun bedelle irtifak ya da mülkiyet isteyebilir. Taşmayı fark ettiğiniz tarihi not edin, itirazı kanıtlanabilir biçimde yapın, tapu kaydını ve fotoğrafları saklayın. Her olay kendi koşullarına göre değerlendirilir.",
-  "not": "Hareketli sürüm; içerik değişmedi, biçim değişti."
+  "not": "Hareketli sürüm; içerik değişmedi, biçim değişti.",
+  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026"
 }

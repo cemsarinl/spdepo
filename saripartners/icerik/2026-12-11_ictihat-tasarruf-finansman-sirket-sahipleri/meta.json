@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "ictihat",
   "format": "carousel",
-  "durum": "onay_bekliyor",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "Anayasa Mahkemesi, E. 2026/64, K. 2026/180, 28.07.2026; Resmî Gazete 02.12.2026, S. 33448: https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf (yedi sayfalık taranmış metnin tamamı okundu; iptal, oy birliği)",
     "Aynı karar, UltraLaw karar deposu (künye depoda doğrulandı, hüküm bölümü metinden okundu): https://mcp.ultralaw.ai/karar/aym_norm:f6903f22-eb42-4de0-a0eb-4b9e6c68a822?i=eM-AIYC5Z3qbMeKmCMIm5z",
@@ -26,5 +26,6 @@
     "Sonuç: ibarelerin Anayasa'nın 13. ve 35. maddelerine aykırı bulunarak oy birliğiyle iptali.",
     "Uygulama notları: erteleme kararı yok, iptalin kapsamı, gerekçenin dayanağı, iptal kararlarının geriye yürümemesi.",
     "Künye: Anayasa Mahkemesi, E. 2026/64, K. 2026/180, 28.07.2026; Resmî Gazete 02.12.2026, S. 33448."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026"
 }
