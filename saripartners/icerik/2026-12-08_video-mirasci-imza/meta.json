@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, beş sahneli hareketli video. Birinci sahne: 'Diğer mirasçılar imza vermiyorsa miras kalan ev satılamaz mı?' sorusu, üç şık, üçten geriye sayım ve damga gibi inen 'Yol KAPANMAZ.' cevabı. İkinci sahne: miras kalan ev ile dört mirasçı simgesi; üçünde onay işareti, birinde çarpı ve 'İmza yok.' yazısı; yanında ortaklık, oybirliği ve paylaşma isteme kuralları. Üçüncü sahne: arabulucu, sulh hukuk mahkemesinde dava ve açık artırmayla satış adımlarını gösteren akış şeması. Dördüncü sahne: ilk artırmanın mirasçılar arasında yapılması ve bedelin miras paylarına göre dağıtılması kartları. Beşinci sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
@@ -32,5 +32,8 @@
     "Rakip videonun metni kullanılmadı; yalnızca soru başlığı ajans/01_rakip-videolar.md içindeki konu listesinden alındı."
   ],
   "not": "Hareketli sürüm; içerik değişmedi, biçim değişti.",
-  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 06.12.2026",
+  "medya_id": "18104425448541258",
+  "permalink": "https://www.instagram.com/reel/DgsiipqBBjg/",
+  "yayin_zamani": "2026-12-08T17:28:14+0000"
 }
