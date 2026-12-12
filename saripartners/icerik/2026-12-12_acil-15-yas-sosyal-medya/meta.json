@@ -3,8 +3,8 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "2026/15 sayılı Cumhurbaşkanlığı Genelgesi (Eğitim Süreçlerinin Güvenliği), Resmî Gazete 12.12.2026, S. 33458. METİN OKUNAMADI: resmigazete.gov.tr zaman aşımına uğradı, UltraLaw Resmî Gazete aracı büroda açık bilgisayar olmadığı için çalışmadı.",
     "İkincil kaynaklar: https://www.dunya.com/egitim/cumhurbaskanligi-genelgesi-yayimlandi-okullardan-sosyal-medyaya-23-maddelik-tedbir-haberi-850730 ; https://www.gazetevatan.com/galeri/cocuklari-ve-anne-babalari-ilgilendiriyor-15-yas-alti-sosyal-medya-duzenlemesinde-yeni-adim-2475789 ; https://www.bloomberght.com/resmi-gazete-de-bugun-12122026-3797525"
@@ -19,5 +19,6 @@
     "Kapak: '15 yaş altına sosyal medya denetimi başlıyor.' yazısı ve genelgeye ilişkin kısa açıklama.",
     "Genelge ne diyor: 15 yaş altına hizmet sunulmaması, yaş doğrulama takibi, uymayan platformlara yaptırım.",
     "Aileler ne bilmeli: yükümlülük platformlara yönelik, 15 yaş üstüne ayrıştırılmış hizmet, okullarda dijital okuryazarlık eğitimleri."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (acil onay), 12.12.2026"
 }
