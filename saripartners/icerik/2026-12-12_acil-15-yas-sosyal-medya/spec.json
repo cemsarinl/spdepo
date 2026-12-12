@@ -1,0 +1,46 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Çocuğunuz sosyal medya kullanıyor mu?",
+      "buyuk": "15 yaş altına\nsosyal medya\n**DENETİMİ**\nbaşlıyor.",
+      "sonra": "Bugün yayımlanan Cumhurbaşkanlığı Genelgesi, yaş sınırına uymayan platformlara yaptırım uygulanmasını istiyor."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Genelge ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "15 yaş altına sosyal ağ hizmeti sunulmayacak.",
+          "aciklama": "Kural, 10 Ekim 2026 tarihli yönetmelikle getirilmişti."
+        },
+        {
+          "baslik": "Yaş doğrulama takip edilecek."
+        },
+        {
+          "baslik": "Uymayan platformlara yaptırım uygulanacak."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Aileler ne bilmeli?",
+      "maddeler": [
+        {
+          "baslik": "Yükümlülük platformlara yöneliktir.",
+          "aciklama": "Genelge, kurumlara ve sosyal ağ sağlayıcılarına ilişkin tedbirler içerir."
+        },
+        {
+          "baslik": "15 yaşını dolduranlara yaşa uygun, ayrıştırılmış hizmet öngörülüyor."
+        },
+        {
+          "baslik": "Okullarda siber zorbalık ve dijital okuryazarlık eğitimleri yaygınlaştırılacak.",
+          "aciklama": "Eğitimler öğrencileri, öğretmenleri ve velileri kapsıyor."
+        }
+      ],
+      "kaynak": "Kaynak: 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, RG 12.12.2026, S. 33458."
+    }
+  ]
+}
