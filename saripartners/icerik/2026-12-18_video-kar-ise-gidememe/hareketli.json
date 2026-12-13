@@ -1,0 +1,76 @@
+{
+  "seri": "haklariniz",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 7.8,
+      "ust": "Yoğun kar. Yollar kapalı.",
+      "soru": "Kar yüzünden işe gidemedim. Ücretim **kesilir** mi?",
+      "secenekler": [
+        "Tamamı kesilir.",
+        "Yarısı ödenir.",
+        "Tamamı ödenir."
+      ],
+      "dogru": 1,
+      "damga": "Bir haftaya kadar\n**YARIM ÜCRET.**",
+      "alt": "Koşul: Kar ulaşımı kesmiş olmalı. **İş Kanunu m. 40.**"
+    },
+    {
+      "tip": "zaman",
+      "sure": 6.8,
+      "soru": "Engel bir haftayı **aşarsa?**",
+      "duzen": "serit",
+      "hucreler": 7,
+      "sayac": {
+        "deger": 7,
+        "birim": "gün.",
+        "etiket": "Her gün için yarım ücret."
+      },
+      "dolum": {
+        "sure": 1.6
+      },
+      "ek": {
+        "etiket": "Fesih hakkı.",
+        "birim": 4
+      },
+      "alt_sol": "Bir hafta.",
+      "alt_sag": "Sonrası.",
+      "notlar": [
+        "İşveren sözleşmeyi **derhal feshedebilir.** İş Kanunu m. 25/III."
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.2,
+      "aralik": 2.0,
+      "soru": "Ama dikkat.",
+      "kartlar": [
+        {
+          "ikon": "kalkan",
+          "baslik": "Bu fesihte kıdem tazminatı ödenir.",
+          "aciklama": "Yargıtay'a göre ihbar tazminatı ödenmez."
+        },
+        {
+          "ikon": "terazi",
+          "baslik": "Her kar yağışı zorlayıcı neden değildir.",
+          "aciklama": "Yargıtay'ın örneği: ulaşımın kesilmesi."
+        }
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 6.8,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        "İşvereninize hemen haber verin.",
+        "Kapalı yolu, iptal edilen seferi belgeleyin.",
+        {
+          "baslik": "Telafi çalışması istenebilir.",
+          "aciklama": "Dört ay içinde, günde en çok üç saat."
+        }
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: 4857 sayılı İş Kanunu m. 25/III, 40 ve 64. Yargıtay 22. HD, E. 2013/2499, K. 2014/1389, 04.02.2014."
+    }
+  ]
+}

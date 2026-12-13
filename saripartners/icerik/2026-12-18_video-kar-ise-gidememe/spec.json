@@ -1,0 +1,58 @@
+{
+  "format": "reel",
+  "seri": "haklariniz",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 7,
+      "soru": "Kar yüzünden işe gidemedim. Ücretim kesilir mi?",
+      "buyuk": "Bir haftaya kadar\n**YARIM**\nücret ödenir.",
+      "sonra": "Koşul: Kar ulaşımı kesmiş olmalı. İş Kanunu m. 40."
+    },
+    {
+      "tip": "cevap",
+      "sure": 7,
+      "soru": "Engel bir haftayı aşarsa?",
+      "cevaplar": [
+        {
+          "baslik": "İşveren sözleşmeyi derhal feshedebilir.",
+          "aciklama": "İş Kanunu m. 25/III."
+        },
+        {
+          "baslik": "Bu fesihte kıdem tazminatı ödenir.",
+          "aciklama": "Yargıtay'a göre ihbar tazminatı ödenmez."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 6,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {
+          "baslik": "Her kar yağışı zorlayıcı neden değildir.",
+          "aciklama": "Yargıtay'ın örneği: ulaşımın kesilmesi."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 7,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "İşvereninize hemen haber verin."
+        },
+        {
+          "baslik": "Kapalı yolu, iptal edilen seferi belgeleyin."
+        },
+        {
+          "baslik": "Telafi çalışması istenebilir.",
+          "aciklama": "Dört ay içinde, günde en çok üç saat."
+        }
+      ],
+      "kaynak": "Kaynak: 4857 sayılı İş Kanunu m. 25/III, 40 ve 64. Yargıtay 22. HD, E. 2013/2499, K. 2014/1389, 04.02.2014."
+    }
+  ]
+}

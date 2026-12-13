@@ -1,6 +1,6 @@
-# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 6 Aralık 2026)
+# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 13 Aralık 2026)
 
-Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında (bu hafta `view_count` alanı eklendi).
+Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında. Bu dosya 13 Aralık 2026'da yenilendi (45 gönderi); aşağıdaki ilk üç tablo ve çıkarımlar 6 Aralık çekimine göredir, değişenler "13 Aralık 2026 güncellemesi" bölümündedir.
 
 **Sınır:** Yorum **metinleri** bu hafta da okunamadı. Hesap henüz sisteme bağlı değil; mevcut erişim yalnızca @saripartners hesabına ait. Bu yüzden "insanlar ne soruyor" sorusu doğrudan cevaplanamıyor. Analiz; izlenme, beğeni ve yorum **sayılarına** ve gönderilerin **açıklama metinlerine** dayanıyor. Yorum metinleri için @buseninhakkin hesabının aynı sistem kullanıcısına varlık olarak eklenmesi ve anahtarın `instagram_manage_comments` izniyle yenilenmesi gerekir.
 
@@ -57,7 +57,7 @@ Gruplama açıklama metnindeki kelimelere göre yapıldı; videoların içeriği
 
 ## Bu analize göre konu havuzu
 
-Durum sütunu 6 Aralık 2026 itibarıyladır.
+Durum sütunu 13 Aralık 2026 itibarıyladır.
 
 | # | Konu | Dayandığı veri | Durum |
 |---|---|---|---|
@@ -67,14 +67,39 @@ Durum sütunu 6 Aralık 2026 itibarıyladır.
 | 4 | Kardeşlerden biri imza vermiyor: miras kalan ev satılamaz mı? | Miras yorum yoğunluğu; rakip raporunda başlık 3 | 6 Aralık'ta yazıldı |
 | 5 | Kirayı geç ödemek tahliye sebebi olur mu? | Arama talebi sıra 7; rakip raporunda başlık 8 | 6 Aralık'ta yazıldı |
 | 6 | Eşine miras kalan ev boşanmada paylaşılır mı? | Aile ve mirası birleştiriyor | Bekliyor |
-| 7 | Maaşın ne kadarı haczedilir? Emekli maaşına haciz gelir mi? | Kendi videosu 606 bin izlenme; arama talebi sıra 11 | Bekliyor (yeni) |
-| 8 | İstifa eden kıdem tazminatı alabilir mi? | İş videoları medyanı 196 bin; arama talebi sıra 1 ve 15 | Bekliyor (yeni) |
+| 7 | Maaşın ne kadarı haczedilir? Emekli maaşına haciz gelir mi? | Kendi videosu 606 bin izlenme; arama talebi sıra 11 | 10 Aralık'ta yazıldı |
+| 8 | İstifa eden kıdem tazminatı alabilir mi? | İş videoları medyanı 196 bin; arama talebi sıra 1 ve 15 | 10 Aralık'ta yazıldı |
 | 9 | Mirası reddetmek için süre ne kadar? | Arama talebi sıra 9; 29 Eylül videosu 2.566 izlenmede kaldı, yeni açılışla denenebilir | Bekliyor |
 | 10 | Kardeşim miras kalan evde oturuyor: ecrimisil | Miras | Bekliyor |
 | 11 | Eşim maaşıma el koyuyor: ekonomik şiddet ve koruma kararı | 1.000 izlenmede en çok yorum (1,30) | Bekliyor |
 | 12 | Boşandıktan sonra ev kimde kalır: mal rejimi tasfiyesi ve 10 yıl | 406 bin izlenme, 28 yorum | Bekliyor |
 | 13 | Araç değer kaybı nasıl istenir? | 2026'nın tek çıkış yapan videosu; arama talebi sıra 5 | Bekliyor (başvuru usulü güncel mevzuattan doğrulanmalı) |
 | 14 | Sokak hayvanına zarar verene ne olur? | 913 bin izlenme, 35 yorum | Bekliyor |
+
+## 13 Aralık 2026 güncellemesi
+
+Veri: Business Discovery, 13 Aralık 2026 akşam çekimi. `gonderiler.json` aynı alanlarla yenilendi (`id`, `caption`, `comments_count`, `like_count`, `view_count`, `media_product_type`, `media_type`, `permalink`, `timestamp`). Çağrı @saripartners hesabı üzerinden yapılır: `GET /{ig-user-id}?fields=business_discovery.username(...){followers_count,media_count,media{...}}`. Depoda bu dosyayı yazan ayrı bir betik yoktur; `repost.py` ve `rakip_analizi.py` aynı ucu kullanır ama `view_count` alanını istemez.
+
+- **Yorum metinleri hâlâ okunamıyor.** Hesap sisteme bağlı değil; Business Discovery yalnızca yorum sayısını veriyor. Aşağıdaki 271 yorumun soru mu, etiketleme mi olduğu bu yüzden bilinmiyor.
+- **Takipçi: 16.466'dan 18.581'e çıktı (+2.115, bir haftada yaklaşık %13).**
+- **6 Aralık'tan beri bir yeni video var: 7 Aralık, "Size sosyal medyada hakaret mi edildi?"** Açıklaması, ekran görüntüsüyle yetinmeyip paylaşım ve mesajların e-Tespit yoluyla kayıt altına alınmasını anlatıyor. Altı günde 231.458 izlenme, 5.211 beğeni ve 271 yorum aldı.
+- **Bu video yorumda ve beğenide hesabın birincisi oldu.** Yorumda önceki birinci kayınvalide videosuydu (129). Beğenide önceki birinci araç hasarı videosuydu (2.011). 1.000 izlenmede yorum 1,17'dir; bu oranda yalnızca ekonomik şiddet videosu (1,30) öndedir.
+- **İzlenme sıralamasında ilk 10 değişmedi.** Yeni video izlenmede 45 video içinde 17. sıradadır. İlk 10'un eşiği 545.747 izlenmedir; video henüz altı günlüktür.
+- **Toplamlar:** 45 gönderi, 12.822.622 izlenme (+238.468), 19.568 beğeni (+5.378), 877 yorum (+274). Yorum artışının 271'i yeni videodan, 3'ü Kasım videolarından geliyor (WhatsApp delil, "iade yoktur" ve akran zorbalığı videolarına birer yorum).
+- **2026 dönüşü tablosu değişti.** Eylül 2026'dan beri paylaşılan 9 videonun medyan izlenmesi 3.617'dir (6 Aralık'ta 8 video için 3.127). İki video bu düzeyin çok üstüne çıktı: sosyal medyada hakaret (231.458) ve araç hasarı (79.584). Kalan yedi video 2.582–3.908 arasındadır.
+- **Araç hasarı videosu yavaşlayarak büyüyor.** İzlenme 77.367'den 79.584'e (+2.217), beğeni 1.925'ten 2.011'e (+86) çıktı; yorum 28'de kaldı.
+- **Diğer 2026 videoları haftada 300–700 izlenme aldı.** Örnek: WhatsApp delil 2.312'den 3.014'e, akran zorbalığı 3.378'den 3.854'e çıktı. Yeni videonun getirdiği izleyicinin bir kısmı profildeki diğer videolara da bakmış olabilir; bu bir varsayımdır.
+- **Konu sıralaması:** İzlenmeye göre aile ve boşanma yine açık ara birincidir; ilk 10'da değişiklik yok. Yoruma göre sıralamanın başına aile ya da miras dışından bir konu geçti (hakaret ve dijital delil). Yeni video açıklamasına göre "Diğer" grubuna girer. Konu grubu tablosu yeniden hesaplanmadı; çünkü 6 Aralık'taki video–grup eşlemesi kaydedilmemiş.
+- **Ortak örüntü:** 2026'da çıkış yapan iki video da aile konusu değil. İkisi de izleyicinin başına gelen somut bir olayla açılıyor ve "önce şunu yapın" diye uygulanabilir tek bir adım veriyor (araç hasarında izlenecek yol; hakarette e-Tespit).
+- **Konu havuzu:** 10 Aralık'ta beş metin yazıldı (istifa ve kıdem tazminatı, kira zammı sınırı, nafaka oranı, anlaşmalı boşanmadan dönme, maaş haczi). Havuzdaki 7 ve 8 numaralı konular "10 Aralık'ta yazıldı" olarak işaretlendi. Kira zammı sınırı, nafaka oranı ve anlaşmalı boşanmadan dönme havuz tablosunda yoktu; arama talebine göre seçilmişti. Bekleyen konular: 6, 9, 10, 11, 12, 13 ve 14.
+
+### Bu hafta yazılması önerilen üç konu
+
+1. **13 numara: Araç değer kaybı nasıl istenir?** Dayandığı araç hasarı videosu 2026'nın ikinci büyük videosudur (79.584 izlenme, 2.011 beğeni, 28 yorum) ve bir haftada 2.217 izlenme daha aldı. Hesaba bu hafta 2.115 yeni takipçi geldi; aynı hafta büyüyen tek video 2026 tarihlidir, yani yeni kitle güncel videolarla gelmiş görünüyor (varsayım). Uyarı: başvuru usulü güncel mevzuattan doğrulanmadan yazılmamalı.
+2. **11 numara: Eşim maaşıma el koyuyor: ekonomik şiddet ve koruma kararı.** Ekonomik şiddet videosu 1.000 izlenmede 1,30 yorumla hesabın en yüksek yorum oranına sahip (12.351 izlenme, 16 yorum). Bu haftanın rekor videosu da yüksek yorum oranıyla (1,17) büyüdü. Konu, en çok izlenen grup olan aile başlığının içindedir.
+3. **12 numara: Boşandıktan sonra ev kimde kalır: mal rejimi tasfiyesi ve 10 yıl.** Kendi videosu 405.968 izlenme ve 28 yorum aldı; bekleyen konular içinde hem izlenmesi hem yorumu yüksek olan iki konudan biridir (diğeri 14 numara: 913.622 izlenme, 35 yorum). Aile ve boşanma izlenmede birinci gruptur (6 Aralık tablosunda medyan 533 bin).
+
+Öne alınmayanlar: 14 numara (sokak hayvanı) sayıca güçlüdür ama dördüncü sıraya bırakıldı; çünkü 2024 videosunun açıklamasından hangi sorunun ilgi çektiği anlaşılmıyor. 9 numaranın (mirasın reddi) 2026 videosu 2.582 izlenmede kaldı. 6 ve 10 numaralı konuların dayandığı kendi videosu yok.
 
 ## 6 Aralık 2026 güncellemesi
 

@@ -1,0 +1,35 @@
+{
+  "tarih": "2026-12-14",
+  "saat": "09:50",
+  "tur": "haklariniz",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "alt_text": [
+    "Krem zeminde 'Kar yüzünden işe gidemedim. Ücretim kesilir mi?' sorusu ve büyük harflerle 'Bir haftaya kadar YARIM ücret ödenir.'",
+    "Kanunun kuralları: kar ulaşımı kestiyse zorlayıcı nedendir, her gün için yarım ücret ödenir, mazeretsiz devamsızlık fesih sebebidir.",
+    "Engel bir haftayı aşarsa: işveren sözleşmeyi derhal feshedebilir, ihbar tazminatı ödenmez, kıdem tazminatı ödenir; işyerinde iş durduysa fesih hakkı işçidedir.",
+    "Yapılacaklar: işverene hemen haber verin, engeli belgeleyin, telafi çalışması istenebilir. Altında kaynak satırı ve yasal not."
+  ],
+  "kaynaklar": [
+    "4857 sayılı İş Kanunu m. 24/III, m. 25/II-g, m. 25/III, m. 40 ve m. 64: UltraLaw mevzuat aracıyla güncel metin okundu (mevzuat.gov.tr; metin tarihi 09.10.2026, siteyle son karşılaştırma 13.12.2026). m. 40 ve m. 24'te değişiklik notu yok; m. 64'te 7226 sayılı Kanun m. 43 ile 'iki ay' ibaresi 'dört ay' olmuş (26.03.2020). https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5",
+    "Yargıtay 22. HD, E. 2013/2499, K. 2014/1389, 04.02.2014 (UltraLaw deposunda TAM METİN okundu; bozma, oy birliği; künye ictihat_kunye_dogrula ile doğrulandı, alıntı cümle 'aynen geçiyor'). Dayanılan cümleler: 'İşçiyi çalışmaktan alıkoyan sebepler, işçinin çevresinde meydana gelmelidir.'; 'sel, kar, deprem gibi doğal olaylar nedeniyle ulaşımın kesilmesi, salgın hastalık sebebiyle karantina uygulaması gibi durumlar zorlayıcı nedenlerdir.'; m. 40 uyarınca 25/III kapsamındaki çalışılmayan süreler için yarım ücret ödenir; 25/III feshinde 'işverenin bildirim şartına uyma ya da ihbar tazminatı yükümlülükleri bulunmamaktadır. Ancak, 1475 sayılı Kanun'un 14. maddesi uyarınca kıdem tazminatının ödenmesi gerekir.' https://emsal.uyap.gov.tr/karar/107796200",
+    "Destekleyici olarak tam metni okundu, içerikte künyesi yok: Yargıtay 9. HD, E. 2016/9116, K. 2019/16141, 18.09.2019 ve Yargıtay 9. HD, E. 2017/15395, K. 2020/3401, 02.03.2020 (ikisi de bozma, oy birliği). Aynı ilke paragrafını aynen tekrar ediyor. https://emsal.uyap.gov.tr/karar/530644800 ve https://emsal.uyap.gov.tr/karar/582966400"
+  ],
+  "dogrulanacak": [
+    "Okunan üç Yargıtay kararının hiçbiri kar olayına ilişkin değil (ikisi özel güvenlik kartının iptali, biri maden kazası). 'Kar nedeniyle ulaşımın kesilmesi' kararların ilke paragrafında ÖRNEK olarak geçiyor. Kar nedeniyle işe gidememe olayını doğrudan çözen bir karar depoda bulunamadı (üç ayrı arama).",
+    "Valiliğin idari izin kararının özel sektör çalışanını kendiliğinden kapsamadığı bilgisi DOĞRULANAMADI (içtihat deposunda iki arama sonuç vermedi; valilik kararları ve ilgili mevzuat açılmadı). Bu nedenle içeriğe YAZILMADI. Avukat güvenilir kaynak gösterirse eklenebilir.",
+    "Güncel olay (Ankara ve birçok ilde okulların tatil edilmesi, 30 il için sarı kodlu uyarı) görev notundan alındı; haber kaynağından ayrıca teyit edilmedi. Bu yüzden içerikte il adı, sayı ve tarih yok; videoda yalnız 'Yoğun kar. Yollar kapalı.' üst yazısı var. Yayın gününde gündemle uyumu kontrol edilmeli.",
+    "'Her kar yağışı zorlayıcı neden değildir.' cümlesi (video 3. sahne ve açıklama) kararda bu sözlerle geçmiyor; Yargıtay'ın 'ulaşımın kesilmesi' ölçüsünden çıkarılan sonuçtur. Yolun fiilen kapalı olup olmadığı, toplu taşımanın durması, işyeri servisi gibi hâllerde değerlendirme avukata aittir.",
+    "'Mazeretsiz devamsızlık fesih sebebidir. Haklı bir sebep varsa bu yol işlemez.' (kaydırmalı 2. slayt) yalnız m. 25/II-g metnine dayanıyor ('izin almaksızın veya haklı bir sebebe dayanmaksızın'). Kar nedeniyle ulaşımın kesilmesinin bu bent bakımından haklı sebep sayıldığını söyleyen bir karar okunmadı; içerikte de bu ayrıca iddia edilmedi.",
+    "Kıdem tazminatı: içerikte Yargıtay'ın ifadesiyle 'ödenir' denildi. 1475 sayılı Kanun m. 14 metni açılmadı; en az bir yıllık çalışma koşulu içerikte belirtilmedi. Avukat 'koşulları varsa' kaydı eklenmesini isteyebilir.",
+    "'Bir haftaya kadar' süresi videoda yedi kutu ve '7 gün' sayacıyla gösterildi. Kanun metni 'bir hafta' der; gösterim şematiktir.",
+    "Bir haftadan sonraki süre için ücret ödenip ödenmeyeceği ve sözleşmenin askıda kalması konusu okunan kararlarda ele alınmıyor; içerikte bu konuda iddia yok.",
+    "m. 24/III ile m. 25/III ayrımı: kaydırmalının 3. slaytında 'İşyerinde iş durduysa fesih hakkı işçidedir.' diye sadeleştirildi (kanun: 'işyerinde bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler'). m. 40 her iki bendi de kapsar; videoda yalnız m. 25/III anlatıldı.",
+    "Telafi çalışması (m. 64): kanun 'zorunlu nedenlerle işin durması', işyerinin tatil edilmesi veya işçinin talebiyle izin verilmesi hâllerini sayar. Yarım ücret ödenen günler için ayrıca telafi çalışması yaptırılıp yaptırılamayacağı incelenmedi. Videoda koşul cümlesi yer darlığından yok ('Telafi çalışması istenebilir.'); kaydırmalıda 'İşyeri tatil edildiyse ya da izin aldıysanız.' kaydı var. Tatil günlerinde telafi çalışması yaptırılamayacağı içeriğe alınmadı.",
+    "İçerik 4857 sayılı İş Kanunu'na tabi işçiler içindir; memurlar, Deniz İş ve Basın İş Kanunu kapsamındakiler ile toplu iş sözleşmesi ya da iş sözleşmesindeki daha lehe hükümler ele alınmadı.",
+    "'İşvereninize hemen haber verin.' ve 'Engeli belgeleyin.' maddeleri kanun hükmü değil, ispata yönelik genel pratik bilgidir.",
+    "Okunan temel karar 2014, destekleyiciler 2019 ve 2020 tarihli. Depoda en yeni karar 17.09.2026 tarihli; daha yeni tarihli aykırı bir karar görülmedi, ancak ayrıca taranmadı. 22. Hukuk Dairesi sonradan kapatıldı; künye kararın verildiği daireyle yazıldı."
+  ],
+  "not": "Spec 'format: post' ile çizildi (1080×1350, 4 slayt). render.js ilk denemede 2. slayt için 'sığmıyor' uyarısı verdi; metin kısaltıldı, son üretimde uyarı yok. Aynı konunun hareketli Reels'i: icerik/2026-12-18_video-kar-ise-gidememe."
+}

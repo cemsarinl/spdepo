@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "etiket": "İçtihat Notu · Anayasa Mahkemesi",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Yoksulluk nafakasında “süresiz olarak” ibaresi\n*iptal edildi.*",
+      "alt": "Anayasa Mahkemesi, E. 2025/156, K. 2026/131, T. 04.06.2026 (RG 30.09.2026, S. 33386).",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "İtiraz konusu kural",
+      "baslik": "Türk Medenî Kanunu\n*m. 175/1*",
+      "govde": "Fıkraya göre boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla diğer taraftan malî gücü oranında **“süresiz olarak”** nafaka isteyebilir.\n\nAntalya 12. Aile Mahkemesi, bakmakta olduğu boşanma davasında bu ibarenin iptalini istemiştir. Başvuruda, yükümlülüğün **hayat boyu** sürebilmesinin ölçüsüz olduğu ileri sürülmüştür."
+    },
+    {
+      "tip": "metin",
+      "ust": "Değerlendirme",
+      "baslik": "Belirlilik ve *pozitif yükümlülük*",
+      "govde": "Kuralın lafzı süresiz nafakayı her durumda zorunlu kılmamaktadır. Yerleşik uygulama ise ibareyi **emredici** saymakta, hâkime süre yönünden takdir yetkisi tanımamaktadır. Mahkeme bu nedenle kuralı yeterince **açık ve belirli** görmemiştir.\n\nYükümlülüğün hiçbir ölçüt belirlenmeksizin **kategorik olarak süresiz** öngörülmesi, kusuru dahi aranmayan nafaka borçlusuna ağır bir külfet yüklemekte ve çatışan haklar arasındaki **makul dengeyi** ortadan kaldırmaktadır."
+    },
+    {
+      "tip": "metin",
+      "ust": "Hüküm",
+      "baslik": "Anayasa'nın *2., 5. ve 17. maddelerine* aykırı",
+      "govde": "İbare **oy çokluğuyla** iptal edilmiştir. Üç üye karşıoy kullanmış, bir üye sonuca farklı gerekçeyle katılmıştır.\n\nİptal hükmü, kararın Resmî Gazete'de yayımlanmasından başlayarak **dokuz ay sonra** yürürlüğe girecektir. Erteleme oy birliğiyle kararlaştırılmıştır.\n\nAnayasa'nın 20. ve 41. maddeleri yönünden ayrıca inceleme yapılmamış, 10. ve 35. maddelerle ilgi görülmemiştir."
+    },
+    {
+      "tip": "liste",
+      "ust": "Uygulama",
+      "baslik": "Vekiller için *notlar*",
+      "maddeler": [
+        "Mevzuat metnindeki dipnota göre iptal hükmü **30.06.2027** tarihinde yürürlüğe girecektir. İbare o tarihe kadar yürürlüktedir.",
+        "Gerekçeye göre hâkime süreyi **somut olaya göre** belirleme yetkisi tanınmalı, süresiz nafakayı gerektiren hâllerin ölçütleri **kanunda** yer almalıdır (§ 31).",
+        "Aynı ibare **17.05.2012** tarihli, E. 2011/136, K. 2012/72 sayılı kararda Anayasa'ya aykırı bulunmamıştı.",
+        "Anayasa m. 153 uyarınca iptal kararları **geriye yürümez**. Kesinleşmiş hükümlere ve derdest davalara etki kararda ele alınmamıştır."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Anayasa Mahkemesi, E. 2025/156, K. 2026/131, T. 04.06.2026. Resmî Gazete: 30.09.2026, S. 33386. İlgili kural: 4721 sayılı Türk Medenî Kanunu m. 175/1."
+    }
+  ]
+}

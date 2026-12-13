@@ -1,0 +1,67 @@
+{
+  "format": "post",
+  "seri": "haklariniz",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Kar yüzünden işe gidemedim. Ücretim kesilir mi?",
+      "buyuk": "Bir haftaya kadar\n**YARIM**\nücret ödenir.",
+      "sonra": "Koşul: Kar, ulaşımı kesen bir zorlayıcı neden olmalı. İş Kanunu m. 40."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Kar ulaşımı kestiyse zorlayıcı nedendir.",
+          "aciklama": "Yargıtay'ın örneği: sel, kar, deprem nedeniyle ulaşımın kesilmesi."
+        },
+        {
+          "baslik": "Her gün için yarım ücret ödenir.",
+          "aciklama": "Süre en çok bir haftadır. İş Kanunu m. 40."
+        },
+        {
+          "baslik": "Mazeretsiz devamsızlık fesih sebebidir.",
+          "aciklama": "Haklı bir sebep varsa bu yol işlemez. İş Kanunu m. 25/II-g."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Engel bir haftayı aşarsa?",
+      "cevaplar": [
+        {
+          "baslik": "İşveren sözleşmeyi derhal feshedebilir.",
+          "aciklama": "İş Kanunu m. 25/III."
+        },
+        {
+          "baslik": "Bu fesihte ihbar tazminatı ödenmez.",
+          "aciklama": "Yargıtay'a göre kıdem tazminatı ise ödenir."
+        },
+        {
+          "baslik": "İşyerinde iş durduysa fesih hakkı işçidedir.",
+          "aciklama": "İş bir haftadan fazla durmuş olmalı. İş Kanunu m. 24/III."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "İşvereninize hemen haber verin.",
+          "aciklama": "Yazılı bildirim ispatı kolaylaştırır."
+        },
+        {
+          "baslik": "Engeli belgeleyin.",
+          "aciklama": "Kapalı yol duyurusu, iptal edilen sefer, fotoğraf."
+        },
+        {
+          "baslik": "Telafi çalışması istenebilir.",
+          "aciklama": "İşyeri tatil edildiyse ya da izin aldıysanız. Dört ay içinde, günde en çok üç saat."
+        }
+      ],
+      "kaynak": "Kaynak: 4857 sayılı İş Kanunu m. 24/III, 25/II-g, 25/III, 40 ve 64. Yargıtay 22. HD, E. 2013/2499, K. 2014/1389, 04.02.2014."
+    }
+  ]
+}

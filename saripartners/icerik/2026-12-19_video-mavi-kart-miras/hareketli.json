@@ -1,0 +1,49 @@
+{
+  "seri": "hollanda",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 7.6,
+      "punto": 62,
+      "ust": "Hollanda vatandaşı oldum.",
+      "soru": "Türk vatandaşlığından izinle çıktım. Türkiye'deki mirasım ve tapum **gider** mi?",
+      "secenekler": ["Evet, gider.", "Hayır, sürer."],
+      "dogru": 1,
+      "damga": "Haklarınız\n**DEVAM EDER.**",
+      "alt": "Şart: doğumla Türk vatandaşı olmak ve **izinle çıkmak.**"
+    },
+    {
+      "tip": "akis",
+      "sure": 7.4,
+      "aralik": 1.7,
+      "soru": "Kanun ne **diyor?**",
+      "adimlar": [
+        {"ikon": "terazi", "baslik": "Türk vatandaşlarına tanınan haklar sürer."},
+        {"ikon": "ev", "baslik": "Miras ve taşınmaz edinme buna dâhildir."},
+        {"ikon": "kisiler", "baslik": "Altsoyunuz da yararlanır.", "aciklama": "Üçüncü dereceye kadar."}
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.2,
+      "aralik": 1.35,
+      "soru": "Ama **dikkat.**",
+      "kartlar": [
+        {"ikon": "belge", "baslik": "Seçme ve seçilme hakkı yok."},
+        {"ikon": "terazi", "baslik": "Memuriyet yok.", "aciklama": "İşçi ya da sözleşmeli personel olunabilir."},
+        {"ikon": "kalkan", "baslik": "Askerlik yükümlülüğü de yok."}
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 7.4,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        {"baslik": "Mavi Kart isteyin.", "aciklama": "Hollanda'da Türk başkonsolosluğu, Türkiye'de nüfus müdürlüğü."},
+        {"baslik": "İşlemlerde Mavi Kart'ı gösterin.", "aciklama": "Kanuna göre kartın ibrazı yeterlidir."}
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 28. Yargıtay 6. HD, E. 2010/5806, K. 2010/8810, 08.07.2010. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

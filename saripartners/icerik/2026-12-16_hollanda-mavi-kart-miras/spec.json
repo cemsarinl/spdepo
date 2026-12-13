@@ -1,0 +1,65 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Hollanda vatandaşı oldum ve Türk vatandaşlığından izinle çıktım. Türkiye'deki mirasım ve tapum ne olur?",
+      "buyuk": "Haklarınız\n**DEVAM**\neder.",
+      "sonra": "Şart: doğumla Türk vatandaşı olmak ve izinle çıkmak. Bunun belgesi Mavi Kart'tır."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Türk vatandaşlarına tanınan haklar sürer.",
+          "aciklama": "Miras ve taşınmaz edinme de bunlar arasındadır. Millî güvenlik ve kamu düzeni hükümleri saklıdır."
+        },
+        {
+          "baslik": "Altsoyunuz da yararlanır.",
+          "aciklama": "Üçüncü dereceye kadar. Soy bağı belgelenmelidir."
+        },
+        {
+          "baslik": "Sosyal güvenlikte kazanılmış haklar saklıdır."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Hangi haklar yok?",
+      "cevaplar": [
+        {
+          "baslik": "Seçme ve seçilme hakkı yoktur."
+        },
+        {
+          "baslik": "Memur olunamaz.",
+          "aciklama": "Kadroya dayalı, asli ve sürekli kamu görevi kapalıdır. İşçi ya da sözleşmeli personel olarak çalışılabilir."
+        },
+        {
+          "baslik": "Askerlik yükümlülüğü de yoktur.",
+          "aciklama": "Muaf olarak araç ve ev eşyası getirme hakkı da tanınmaz."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Hollanda'dan adım adım:",
+      "maddeler": [
+        {
+          "baslik": "Mavi Kart isteyin.",
+          "aciklama": "Kart, talep üzerine düzenlenir. Hollanda'da Türk başkonsolosluğuna, Türkiye'de nüfus müdürlüğüne başvurulur."
+        },
+        {
+          "baslik": "İşlemlerde Mavi Kart'ı gösterin.",
+          "aciklama": "Kanuna göre hakların kullanılmasında kartın ibrazı yeterlidir."
+        },
+        {
+          "baslik": "Size verilen kimlik numarasını kullanın.",
+          "aciklama": "T.C. kimlik numarası aranan yerlerde bu numara geçerlidir."
+        }
+      ],
+      "kaynak": "Kaynak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 28. Yargıtay 6. HD, E. 2010/5806, K. 2010/8810, 08.07.2010. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

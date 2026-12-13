@@ -1,0 +1,44 @@
+{
+  "format": "reel",
+  "seri": "hollanda",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 7,
+      "soru": "Hollanda vatandaşı oldum ve Türk vatandaşlığından izinle çıktım. Türkiye'deki mirasım ve tapum gider mi?",
+      "buyuk": "Haklarınız\n**DEVAM**\neder.",
+      "sonra": "Şart: doğumla Türk vatandaşı olmak ve izinle çıkmak."
+    },
+    {
+      "tip": "cevap",
+      "sure": 7,
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {"baslik": "Türk vatandaşlarına tanınan haklar sürer."},
+        {"baslik": "Miras ve taşınmaz edinme buna dâhildir."},
+        {"baslik": "Altsoyunuz da yararlanır.", "aciklama": "Üçüncü dereceye kadar."}
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 6,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {"baslik": "Seçme ve seçilme hakkı yok."},
+        {"baslik": "Memuriyet yok.", "aciklama": "İşçi ya da sözleşmeli personel olunabilir."},
+        {"baslik": "Askerlik yükümlülüğü de yok."}
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 7,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {"baslik": "Mavi Kart isteyin.", "aciklama": "Hollanda'da Türk başkonsolosluğu, Türkiye'de nüfus müdürlüğü."},
+        {"baslik": "İşlemlerde Mavi Kart'ı gösterin.", "aciklama": "Kanuna göre kartın ibrazı yeterlidir."}
+      ],
+      "kaynak": "Kaynak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 28. Yargıtay 6. HD, E. 2010/5806, K. 2010/8810, 08.07.2010. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}
