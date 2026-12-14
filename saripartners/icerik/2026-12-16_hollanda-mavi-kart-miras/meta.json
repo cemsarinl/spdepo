@@ -1,8 +1,8 @@
 {
   "tarih": "2026-12-16",
   "saat": "09:50",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tur": "hollanda",
   "format": "carousel",
   "kaynaklar": [
@@ -31,5 +31,6 @@
     "Kanunun kuralı: Türk vatandaşlarına tanınan haklar sürer, altsoy da yararlanır, sosyal güvenlikte kazanılmış haklar saklıdır.",
     "Bulunmayan haklar: seçme ve seçilme hakkı, memuriyet, askerlik yükümlülüğü.",
     "Hollanda'dan adımlar: Mavi Kart isteyin, işlemlerde Mavi Kart'ı gösterin, size verilen kimlik numarasını kullanın. Altta kaynak ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
 }

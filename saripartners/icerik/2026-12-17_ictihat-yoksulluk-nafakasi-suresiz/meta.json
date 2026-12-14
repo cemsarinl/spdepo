@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "ictihat",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "Anayasa Mahkemesi, E. 2025/156, K. 2026/131, 04.06.2026; Resmî Gazete 30.09.2026, S. 33386. UltraLaw karar deposu: https://mcp.ultralaw.ai/karar/aym_norm:65a0dd4e-8336-032f-72ed-050eecae6782?i=P2m1tfFxFRkUMxQL5_lC-_ (künye depoda doğrulandı; 40.014 karakterlik metnin tamamı okundu: başlık, anlam ve kapsam § 3-14, itirazın gerekçesi § 15, esas § 16-33, yürürlük § 34-35, hüküm, karşıoy gerekçesi ve farklı gerekçe)",
     "Anayasa Mahkemesi Norm Kararları Bilgi Bankası: https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/ND/2026/131 (canlı aramada künye ve 'Esas - İptal' sonucu görüldü; sayfanın kendisi açılmadı)",
@@ -31,5 +31,6 @@
     "Hüküm: ibarenin Anayasa'nın 2., 5. ve 17. maddelerine aykırı bulunarak oy çokluğuyla iptali ve iptal hükmünün dokuz ay sonra yürürlüğe girmesi.",
     "Uygulama notları: yürürlük tarihi, gerekçenin aradığı ölçütler, 2012 tarihli önceki karar ve iptal kararlarının geriye yürümemesi.",
     "Künye: Anayasa Mahkemesi, E. 2025/156, K. 2026/131, 04.06.2026; Resmî Gazete 30.09.2026, S. 33386."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
 }
