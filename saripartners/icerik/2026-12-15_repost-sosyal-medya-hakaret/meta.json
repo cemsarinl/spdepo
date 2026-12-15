@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "repost",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "kanca": "Sosyal medyada hakaret\\n*suç mu?*",
   "kaynak_medya_id": "17993845596085318",
@@ -15,5 +15,8 @@
   "dogrulanacak": [
     "Kanca metni videonun içeriğiyle örtüşüyor mu?"
   ],
-  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026",
+  "medya_id": "17876605152648755",
+  "permalink": "https://www.instagram.com/reel/Dg-kH6oBB-Y/",
+  "yayin_zamani": "2026-12-15T17:28:20+0000"
 }
