@@ -3,7 +3,7 @@
   "saat": "09:50",
   "tur": "haklariniz",
   "format": "carousel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Krem zeminde 'Kar yüzünden işe gidemedim. Ücretim kesilir mi?' sorusu ve büyük harflerle 'Bir haftaya kadar YARIM ücret ödenir.'",
@@ -32,5 +32,8 @@
     "Okunan temel karar 2014, destekleyiciler 2019 ve 2020 tarihli. Depoda en yeni karar 17.09.2026 tarihli; daha yeni tarihli aykırı bir karar görülmedi, ancak ayrıca taranmadı. 22. Hukuk Dairesi sonradan kapatıldı; künye kararın verildiği daireyle yazıldı."
   ],
   "not": "Spec 'format: post' ile çizildi (1080×1350, 4 slayt). render.js ilk denemede 2. slayt için 'sığmıyor' uyarısı verdi; metin kısaltıldı, son üretimde uyarı yok. Aynı konunun hareketli Reels'i: icerik/2026-12-18_video-kar-ise-gidememe.",
-  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026",
+  "medya_id": "18660712870054050",
+  "permalink": "https://www.instagram.com/p/Dg9bQ7pjCd7/",
+  "yayin_zamani": "2026-12-15T06:51:18+0000"
 }
