@@ -1,0 +1,49 @@
+{
+  "format": "post",
+  "seri": "haklariniz",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Evinizi su bastı. Sigortanız var. İlk iş ne?",
+      "buyuk": "Hasarı hemen\n**BİLDİRİN.**",
+      "sonra": "Geç bildirim tazminatı azaltabilir. Türk Ticaret Kanunu m. 1446."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Hasarı öğrenince gecikmeden bildirin.",
+          "aciklama": "Gecikme zararı artırdıysa tazminattan indirim yapılır."
+        },
+        {
+          "baslik": "Ödeme borcu en geç 45 günde doğar.",
+          "aciklama": "Süre bildirimle başlar. Sizden kaynaklanmayan gecikme sayılmaz."
+        },
+        {
+          "baslik": "İnceleme üç ayda bitmezse avans ödenir.",
+          "aciklama": "Tespit edilen hasarın en az yüzde ellisi."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Hasarı belgeleyin.",
+          "aciklama": "Sigortacı, gerekli bilgi ve belgeyi isteyebilir."
+        },
+        {
+          "baslik": "Poliçenize bakın.",
+          "aciklama": "Her su hasarı her poliçede teminat altında değildir."
+        },
+        {
+          "baslik": "Süreyi kaçırmayın.",
+          "aciklama": "Zamanaşımı iki yıl; her hâlde altı yıl."
+        }
+      ],
+      "kaynak": "Kaynak: 6102 sayılı Türk Ticaret Kanunu m. 1420, 1427, 1446 ve 1447."
+    }
+  ]
+}

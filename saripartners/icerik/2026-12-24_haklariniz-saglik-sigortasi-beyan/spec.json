@@ -1,0 +1,49 @@
+{
+  "format": "post",
+  "seri": "haklariniz",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Sigorta yaptırırken bir hastalığınızı söylemediniz. Ne olur?",
+      "buyuk": "Tazminat\n**AZALABİLİR**\nya da hiç ödenmeyebilir.",
+      "sonra": "Sonuç, kusurun derecesine bağlı. Türk Ticaret Kanunu m. 1439."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Önemli her şeyi bildirmek zorundasınız.",
+          "aciklama": "Sigortacının sorduğu konular önemli sayılır."
+        },
+        {
+          "baslik": "İhmal varsa tazminattan indirim yapılır.",
+          "aciklama": "İndirim, ihmalin derecesine göre belirlenir."
+        },
+        {
+          "baslik": "Kasıt varsa ödeme tümüyle düşebilir.",
+          "aciklama": "Koşul: gizlenen konu ile hasar arasında bağlantı olması."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Soru formunu eksiksiz doldurun.",
+          "aciklama": "Yazılı liste verildiyse sorumluluk o sorularla sınırlıdır."
+        },
+        {
+          "baslik": "Formun bir örneğini saklayın.",
+          "aciklama": "Neyi bildirdiğinizi sonradan gösterebilirsiniz."
+        },
+        {
+          "baslik": "Emin değilseniz yazın.",
+          "aciklama": "Önemsiz sanmanız sonucu değiştirmez."
+        }
+      ],
+      "kaynak": "Kaynak: 6102 sayılı Türk Ticaret Kanunu m. 1435, 1436 ve 1439."
+    }
+  ]
+}

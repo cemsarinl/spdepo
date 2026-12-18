@@ -27,6 +27,8 @@ Görsel dil ve uyum kuralları değişmez (`seri-plani.md` §1, `uyum-kurallari.
 
 **Reklam yasağı değişmez:** ilgi, bilgiyle toplanır; iletişim çağrısı, ücret, sonuç vaadi ve müvekkil örneği yoktur.
 
+**Sigorta hukuku dizisi (18.12.2026):** @spglobalsigorta'da işlenen konuların hukuk tarafı ayda iki gönderiyle anlatılır; ürün, şirket adı ve fiyat yazılmaz. Ayrıntı ve konu havuzu: `spglobalsigorta/analiz.md`.
+
 **Konu havuzu (18.12.2026 taraması):**
 - Vergi: Türkiye'deki banka hesabı Hollanda'ya bildiriliyor mu? (otomatik bilgi değişimi; ölçüt vatandaşlık değil vergi mukimliği) · Türkiye'ye kesin dönüşte yurt dışı gelirine 20 yıl gelir vergisi istisnası (7582 sayılı Kanun, GVK mük. 20/D) · Yurt dışındaki varlıkların bildirimi (süre haberlerde 31.07.2027) · Türkiye'deki kira gelirinin vergisi · Türkiye'deki miras için veraset ve intikal vergisi beyanı
 - Emeklilik: yurt dışı borçlanma (tutar asgari ücrete bağlı; 2027 asgari ücreti açıklanınca artar) · Hollanda'da çalışırken Türkiye'den emekli aylığı · kesin dönüş ve aylık
