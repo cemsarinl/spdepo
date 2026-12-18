@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "haklariniz",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Kar yüzünden işe gidemedim. Ücretim kesilir mi?' sorusu, 'Tamamı kesilir.', 'Yarısı ödenir.' ve 'Tamamı ödenir.' şıkları, üçten geriye sayım ve damga gibi inen 'Bir haftaya kadar YARIM ÜCRET.' cevabı. İkinci sahne: sırayla dolan yedi kutuluk bir haftalık şerit, yediye kadar sayan sayaç ve şeridin sonunda 'Fesih hakkı.' kutusu; altında işverenin sözleşmeyi derhal feshedebileceği notu. Üçüncü sahne: bu fesihte kıdem tazminatının ödendiğini, ihbar tazminatının ödenmediğini ve her kar yağışının zorlayıcı neden olmadığını anlatan iki kart. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
@@ -32,5 +32,8 @@
   ],
   "senaryo": "Kar yüzünden işe gidemediniz. Ücretiniz kesilir mi? Kar ulaşımı kestiyse bir haftaya kadar yarım ücret ödenir. Engel bir haftayı aşarsa işveren, İş Kanunu'na göre sözleşmeyi derhal feshedebilir. Bu fesihte kıdem tazminatı ödenir, ihbar tazminatı ödenmez. Her kar yağışı zorlayıcı neden değildir. İşvereninize hemen haber verin, engeli belgeleyin. Telafi çalışması istenebilir. Her olay kendi koşullarına göre değerlendirilir.",
   "not": "Hareketli grafik (render/hareketli.js; sahneler: karar, zaman, uyarilar, kontrol). Komut: node render/hareketli.js icerik/2026-12-18_video-kar-ise-gidememe/hareketli.json icerik/2026-12-18_video-kar-ise-gidememe/reel.mp4 --kapak 6.6 --bv 3400k. Süre 27,6 sn, 1080×1920, 10,6 MB. Kapak: gorseller/01.jpg (6,6. saniye karesi). Sığmama uyarısı yok.",
-  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026",
+  "medya_id": "18103742366449174",
+  "permalink": "https://www.instagram.com/reel/DhGSgPFBiNc/",
+  "yayin_zamani": "2026-12-18T17:28:22+0000"
 }
