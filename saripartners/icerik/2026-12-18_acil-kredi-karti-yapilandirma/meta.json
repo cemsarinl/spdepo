@@ -3,8 +3,8 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "TCMB, Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)'de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14), RG 18.12.2026, S. 33464. Metin resmigazete.gov.tr'den okundu (https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm): geçici 5. maddeye eklenen fıkra, BDDK'nın 17.12.2026 tarihli ve 11619 sayılı Kurul Kararı'na atıfla yapılandırmada aylık akdi faizin 1–31.12.2026 için geçerli aylık referans oranı aşamayacağını söylüyor; yayım tarihinde yürürlükte.",
     "BDDK Kurul Kararı, 17.12.2026, No. 11619: METNİ OKUNAMADI. Kapsam, 48 ay ve üç aylık başvuru süresi haberlere dayanıyor.",
@@ -21,5 +21,6 @@
     "Kapak: 'Kredi kartı borcunuzu ödeyemiyor musunuz? 48 aya kadar yapılandırma yolu açıldı.' yazısı ve BDDK kararının tarihi.",
     "Hangi borçlar: dönem borcu ödenmemiş bireysel kredi kartları, gecikmiş ihtiyaç kredileri ve kredili mevduat hesapları, kart borcunda faiz üst sınırı.",
     "Ne yapmalı: bankaya başvuru, ödeme planını yazılı isteme, toplam tutara bakma; altta kaynak."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (\"Acil onay\"), 18.12.2026"
 }
