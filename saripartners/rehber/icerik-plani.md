@@ -1,8 +1,37 @@
-# @saripartners içerik planı (v3, Kasım 2026)
+# @saripartners içerik planı (v4, 18 Aralık 2026)
 
 **Amaç:** İnsanların gündemde karşılaştığı somut durumlarda **hangi yasal haklara sahip olduklarını** sade, kaynaklı ve uygulanabilir biçimde anlatmak. Ayrıca Hollanda'da yaşayan Türklerin **Türk kimliklerinden ve Türkiye'yle bağlarından doğan** hukuki sorunlarına çözüm yolları göstermek.
 
 Görsel dil ve uyum kuralları değişmez (`seri-plani.md` §1, `uyum-kurallari.md`).
+
+---
+
+## 0. Yön güncellemesi (18 Aralık 2026, kullanıcı talimatı)
+
+**Talimat (özet):** Hollanda ve Türkiye'deki trendler taranacak. Hollanda'da yaşayan Türklerin Türkiye'deki **miras, vergi, emeklilik ve boşanma** gibi hukuki sorunlarına çözüm gösteren gönderilere **ağırlık** verilecek; amaç Hollanda'da ilgi toplamak. Türkiye tarafındaki gönderiler saripartners.com'daki faaliyet alanlarına uygun seçilecek. Sonuç: kaliteli, ilgi çeken, trendleri izleyen bir karma.
+
+**Yeni haftalık karma (5–6 içerik):**
+
+| Pay | Hat | İçerik |
+|---|---|---|
+| Yaklaşık yarısı (haftada 2 konu, her biri kaydırmalı ve video) | **B. Hollanda'daki Türkler** | Öncelik sırası: miras · vergi · emeklilik ve sosyal güvenlik · boşanma, tanıma ve tenfiz. Sonra: mal varlığı, vatandaşlık, askerlik |
+| Haftada 1–2 konu | **A. Haklarınız (faaliyet alanlarına göre)** | Konu, sitedeki sekiz alandan birine oturmalı (aşağıdaki liste) ve o haftanın trendine dayanmalı |
+| Yaklaşık üç gönderide bir | İçtihat Notu | Tercihen faaliyet alanlarından |
+| Olay oldukça | C. Acil Gündem, D. Bu Senin Hakkın | Değişmedi |
+
+**Faaliyet alanları (saripartners.com, 18.12.2026'da okundu):** Aile ve Miras · Gayrimenkul · Sigorta · Yabancı Mahkeme Kararlarının Tanıma ve Tenfizi · Bankacılık ve Finansal Süreçler · İş · Sözleşme, Uyuşmazlık ve Alacak (icra, borç yapılandırma) · Şirketler. A hattı konuları dönüşümlü olarak bu alanlardan seçilir; alan dışı konular (ceza, trafik cezası vb.) yalnızca acil gündemde işlenir.
+
+**Trend taraması (her Pazar ve Perşembe):** Hollanda'daki Türk medyası (Turkinfo, Doğuş, Sonhaber, Hollanda Postası, Platform), Hollanda resmi kaynakları (Belastingdienst, SVB, Rijksoverheid) yalnızca Türkiye bağlantılı konular için, Türkiye'de Resmî Gazete, SGK, GİB ve haber gündemi.
+
+**Vergi konularında sınır:** Türk vergi mevzuatı (veraset ve intikal, kira geliri, değer artışı, 7582 sayılı Kanun) birincil kaynaktan anlatılır. Hollanda vergisi (box 3, erfbelasting) yalnızca resmi Hollanda kaynağıyla, tek cümleyle ve "Hollanda tarafı için yerel uzmana danışın." notuyla geçer. Vergi sitedeki ayrı bir faaliyet alanı değildir; gönderiler bilgilendirme düzeyinde kalır.
+
+**Reklam yasağı değişmez:** ilgi, bilgiyle toplanır; iletişim çağrısı, ücret, sonuç vaadi ve müvekkil örneği yoktur.
+
+**Konu havuzu (18.12.2026 taraması):**
+- Vergi: Türkiye'deki banka hesabı Hollanda'ya bildiriliyor mu? (otomatik bilgi değişimi; ölçüt vatandaşlık değil vergi mukimliği) · Türkiye'ye kesin dönüşte yurt dışı gelirine 20 yıl gelir vergisi istisnası (7582 sayılı Kanun, GVK mük. 20/D) · Yurt dışındaki varlıkların bildirimi (süre haberlerde 31.07.2027) · Türkiye'deki kira gelirinin vergisi · Türkiye'deki miras için veraset ve intikal vergisi beyanı
+- Emeklilik: yurt dışı borçlanma (tutar asgari ücrete bağlı; 2027 asgari ücreti açıklanınca artar) · Hollanda'da çalışırken Türkiye'den emekli aylığı · kesin dönüş ve aylık
+- Miras: mirasçılık belgesi Hollanda'dan nasıl alınır · Hollanda mirasçılık belgesi Türkiye'de yeter mi · saklı pay ve tenkis · bankadaki para ve mirasçılar
+- Boşanma: Hollanda boşanma kararının tanınması (işlendi, 18 Kas) · nafaka ve velayet kararlarının tenfizi · mal rejimi tasfiyesi ve Türkiye'deki taşınmaz · Türkiye'de boşanma davasını Hollanda'dan yürütmek
 
 ---
 
@@ -11,7 +40,7 @@ Görsel dil ve uyum kuralları değişmez (`seri-plani.md` §1, `uyum-kurallari.
 | Hat | Ne? | Sıklık | Format |
 |---|---|---|---|
 | **A. Haftanın Gündemi: Haklarınız** | Gündemde insanların karşılaştığı bir durum ve o durumda **sahip oldukları haklar** | Her hafta 1 (gerekirse 2) | Kaydırmalı, 5–7 slayt, krem |
-| **B. Hollanda'daki Türkler** | Türkiye'deki mal varlığı, aile, miras, sağlık ve sosyal güvenlik, vatandaşlık ve kimlik işlemleri: **Türkiye'yle bağdan doğan** sorunlara çözüm | Her hafta 1 | Kaydırmalı, krem; Türkçe açıklama ve kısa Felemenkçe özet |
+| **B. Hollanda'daki Türkler** | Türkiye'deki mal varlığı, aile, miras, sağlık ve sosyal güvenlik, vatandaşlık ve kimlik işlemleri: **Türkiye'yle bağdan doğan** sorunlara çözüm | Her hafta 2 (§0) | Kaydırmalı, krem; Türkçe açıklama ve kısa Felemenkçe özet |
 | **C. Acil Gündem** | Sel, deprem, büyük kaza, toplu mağduriyet gibi ani olaylarda zarar görenlerin hakları | Olay oldukça | Önce tek görsel veya kısa Reels, sonra gerekirse kaydırmalı |
 | **D. Bu Senin Hakkın** | @buseninhakkin'de **yeni video bulunursa**, ekran görüntüsü tarzında kart olarak Reels | Yalnızca yeni video oldukça | Reels, 8 sn |
 
@@ -26,7 +55,7 @@ Görsel dil ve uyum kuralları değişmez (`seri-plani.md` §1, `uyum-kurallari.
 |---|---|---|
 | **Pazartesi** | 10:00 | A · Haftanın Gündemi: Haklarınız |
 | **Çarşamba** | 10:00 | B · Hollanda'daki Türkler |
-| **Cuma** | 10:00 | A · İkinci gündem konusu **veya** yedek içerik (isteğe bağlı) |
+| **Cuma** | 10:00 | B · Hollanda'daki Türkler, ikinci konu (§0) |
 | Takvime göre | 09:30–10:00 | Özel Günler |
 | Boş bir gün | 10:00 | D · Bu Senin Hakkın (yeni video varsa) |
 | **Her an** | Onaydan hemen sonra | C · Acil Gündem |

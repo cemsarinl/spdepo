@@ -11,7 +11,7 @@ Bu dosya, zamanlanmış görevler tetiklendiğinde Claude'un izleyeceği adımla
    - Yargıtay İBK, Danıştay İDDK ve AYM kararları (özellikle bireysel başvuru ve iptal kararları)
    - KVKK, Rekabet Kurumu, SPK ve BDDK gibi kurumların duyuruları
    Geniş kitleyi ilgilendiren, somut ve doğrulanabilir **bir** konu seç. Her iddia için birincil kaynak (RG sayısı, karar künyesi) bul. Yalnızca haber sitesinde geçen bilgiyi `dogrulanacak` listesine yaz.
-3. `icerik-plani.md` §4'e göre gelecek haftanın **Hollanda'daki Türkler** gönderisini (Çarşamba) hazırla. Konu, Türkiye'yle bağdan doğan bir hak olmalı: mal varlığı, evlilik ve boşanma, miras, sağlık ve sosyal güvenlik, vatandaşlık, askerlik. Hollanda'nın iç meselelerini işleme. Gerekirse isteğe bağlı Cuma gönderisini de hazırla. Önümüzdeki 10 günde `takvim/ozel-gunler.md`'de bir özel gün varsa onun içeriğini de hazırla.
+3. `icerik-plani.md` §0 ve §4'e göre gelecek haftanın **iki Hollanda'daki Türkler** gönderisini (Çarşamba ve Cuma) hazırla; öncelik miras, vergi, emeklilik, boşanma. A hattı konusunu §0'daki faaliyet alanlarından seç. Konu, Türkiye'yle bağdan doğan bir hak olmalı: mal varlığı, evlilik ve boşanma, miras, sağlık ve sosyal güvenlik, vatandaşlık, askerlik. Hollanda'nın iç meselelerini işleme. Gerekirse isteğe bağlı Cuma gönderisini de hazırla. Önümüzdeki 10 günde `takvim/ozel-gunler.md`'de bir özel gün varsa onun içeriğini de hazırla.
 4. Her gönderi için `icerik/YYYY-AA-GG_kisa-ad/` klasörü oluştur ve içine şu dosyaları koy: `spec.json`, `caption.txt`, `meta.json` (`durum: "taslak"`, `hukukcu_onayi: false`, `alt_text`, `kaynaklar`, `dogrulanacak`).
 5. Görselleri üret ve kontrol et:
    ```bash
