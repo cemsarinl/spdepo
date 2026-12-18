@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Kredi kartı borcunuzu ödeyemiyor musunuz?",
+      "buyuk": "48 aya kadar\n**YAPILANDIRMA**\nyolu açıldı.",
+      "sonra": "BDDK kararı, 17.12.2026. Borç silinmiyor; vadeye yayılıyor."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Hangi borçlar?",
+      "cevaplar": [
+        {
+          "baslik": "Dönem borcu ödenmemiş bireysel kredi kartları."
+        },
+        {
+          "baslik": "Gecikmiş ihtiyaç kredileri ve kredili mevduat hesapları.",
+          "aciklama": "Gecikme 30 günü aşmış olmalı."
+        },
+        {
+          "baslik": "Kart borcunda faize üst sınır var.",
+          "aciklama": "Aylık faiz, Aralık 2026 referans oranını aşamaz."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Bankanıza başvurun.",
+          "aciklama": "Süre, karar tarihinden itibaren üç ay."
+        },
+        {
+          "baslik": "Ödeme planını yazılı isteyin.",
+          "aciklama": "Vade, faiz oranı ve toplam geri ödeme."
+        },
+        {
+          "baslik": "Toplam tutara bakın.",
+          "aciklama": "Vade uzadıkça toplam ödeme artar."
+        }
+      ],
+      "kaynak": "Kaynak: BDDK Kurul Kararı, 17.12.2026, No. 11619. TCMB Tebliği (Sayı: 2026/14), RG 18.12.2026, S. 33464."
+    }
+  ]
+}
