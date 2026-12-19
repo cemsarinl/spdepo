@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "hollanda",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Türk vatandaşlığından izinle çıktım. Türkiye'deki mirasım ve tapum gider mi?' sorusu, 'Evet, gider.' ve 'Hayır, sürer.' şıkları, üçten geriye sayım ve damga gibi inen 'Haklarınız DEVAM EDER.' cevabı. İkinci sahne: terazi, ev ve kişiler simgeleriyle üç adımlı akış; Türk vatandaşlarına tanınan haklar sürer, miras ve taşınmaz edinme buna dâhildir, altsoy da yararlanır. Üçüncü sahne: seçme ve seçilme hakkı, memuriyet ve askerlik yükümlülüğü bulunmadığını gösteren üç uyarı kartı. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
@@ -30,5 +30,8 @@
   ],
   "senaryo": "Hollanda vatandaşı oldunuz, Türk vatandaşlığından izinle çıktınız. Türkiye'deki mirasınız ve tapunuz gider mi? Hayır. Haklarınız devam eder. Kanuna göre Türk vatandaşlarına tanınan haklardan yararlanmayı sürdürürsünüz. Miras ve taşınmaz edinme buna dâhildir. Altsoyunuz da yararlanır. Ama dikkat. Seçme ve seçilme hakkı, memuriyet ve askerlik yükümlülüğü yoktur. Mavi Kart isteyin. Hollanda'da Türk başkonsolosluğuna, Türkiye'de nüfus müdürlüğüne başvurulur. İşlemlerde kartı göstermeniz yeterlidir.",
   "not": "Hareketli sürüm; 16 Aralık kaydırmalı gönderisinin konusunu işler.",
-  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 14.12.2026",
+  "medya_id": "18185454343439840",
+  "permalink": "https://www.instagram.com/reel/DhI3ToBJp68/",
+  "yayin_zamani": "2026-12-19T17:28:24+0000"
 }
