@@ -3,7 +3,7 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "kaynaklar": [
     "Olay (haberlerden): 20.12.2026, 00.36, Van Muradiye, Mw 5,7 (AFAD verisi haberlerde). Beş yaralı, bazı evlerde hasar, can kaybı yok; hasar tespiti sürüyor. https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351 ; https://www.cumhuriyet.com.tr/turkiye/5-7-lik-deprem-van-muradiye-yi-vurdu-2-evde-kismi-hasar-olustu-5-kisi-yaralandi-2566483 ; https://www.milligazete.com.tr/vanda-57lik-deprem-hasar-tespiti-icin-ekipler-sahaya-indi",
@@ -20,5 +20,8 @@
     "Kapak: 'Eviniz depremde hasar gördü. İlk adım ne? Önce güvenlik, sonra KAYIT.'",
     "Haklarınızı korumak için: hasarı belgeleyin, hasar tespitini takip edin, sigortanız varsa gecikmeden bildirin. Altında kaynak satırı ve yasal not."
   ],
-  "onay": "Kullanıcı onayı (\"Onay\"), 20.12.2026"
+  "onay": "Kullanıcı onayı (\"Onay\"), 20.12.2026",
+  "medya_id": "18039055031908861",
+  "permalink": "https://www.instagram.com/p/DhKRCg2iZJS/",
+  "yayin_zamani": "2026-12-20T06:32:04+0000"
 }
