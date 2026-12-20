@@ -1,0 +1,49 @@
+{
+  "seri": "hollanda",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 7.6,
+      "punto": 62,
+      "ust": "Hollanda'da yıllarca çalıştım.",
+      "soru": "Bu süreler Türkiye'de emekliliğime **sayılır** mı?",
+      "secenekler": ["Hayır, sayılmaz.", "Borçlanınca sayılır."],
+      "dogru": 1,
+      "damga": "Borçlanınca\n**SAYILIR.**",
+      "alt": "Şart: süreler **Türk vatandaşı** olarak geçmiş olmalı."
+    },
+    {
+      "tip": "akis",
+      "sure": 7.4,
+      "aralik": 1.7,
+      "soru": "Tutar nasıl **hesaplanır?**",
+      "adimlar": [
+        {"ikon": "belge", "baslik": "Her gün için seçilen kazancın yüzde 45'i ödenir."},
+        {"ikon": "terazi", "baslik": "Alt sınır asgari ücrete bağlıdır.", "aciklama": "Asgari ücretin otuzda biri."},
+        {"ikon": "takvim", "baslik": "Hesapta başvuru tarihi esas alınır."}
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.2,
+      "aralik": 1.35,
+      "soru": "Ama **dikkat.**",
+      "kartlar": [
+        {"ikon": "takvim", "baslik": "2027 asgari ücreti henüz açıklanmadı.", "aciklama": "Artınca en düşük tutar da artar."},
+        {"ikon": "saat", "baslik": "Borç üç ay içinde ödenir.", "aciklama": "Süre tebliğ tarihinden başlar."},
+        {"ikon": "ev", "baslik": "Aylık için kesin dönüş şarttır."}
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 7.4,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        {"baslik": "Sürelerinizi belgeleyin.", "aciklama": "Kanun, belgelenen süreleri esas alır."},
+        {"baslik": "Sosyal Güvenlik Kurumuna başvurun.", "aciklama": "Yurt dışındayken de istekte bulunulabilir."}
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: 3201 sayılı Kanun m. 1, 3, 4, 6. 5510 sayılı Kanun m. 82. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

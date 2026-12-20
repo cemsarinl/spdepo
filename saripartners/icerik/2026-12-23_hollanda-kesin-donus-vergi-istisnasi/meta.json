@@ -1,0 +1,39 @@
+{
+  "tarih": "2026-12-23",
+  "saat": "09:50",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "tur": "hollanda",
+  "format": "carousel",
+  "kaynaklar": [
+    "OKUNDU (mevzuat.gov.tr'den 20.12.2026'da indirilen güncel kanun metni): 193 sayılı Gelir Vergisi Kanunu mükerrer m. 20/D 'Yurt dışından elde edilen kazanç ve iratlar için vergi istisnası' (Ek: 21/5/2026-7582/4 md.). Dayanılan fıkralar: f. 1 (Türkiye'de yerleşmiş sayılan gerçek kişilerin, yerleşmiş sayılmasından önceki son üç takvim yılında Türkiye'de ikametgahının ve vergi mükellefiyetinin bulunmaması şartıyla Türkiye dışında elde ettiği kazanç ve iratları yirmi yıl boyunca gelir vergisinden müstesnadır), f. 2 (madde kapsamına girmeden önce Türkiye'de elde edilen gayrimenkul sermaye iradı, menkul sermaye iradı veya değer artışı kazancı nedeniyle mükellefiyet istisnaya engel değildir), f. 3 (bu kazanç ve iratlar için yıllık beyanname verilmez; başka gelirler için beyanname verilse de dahil edilmez), f. 5 (yabancı memleketlerde ödenen vergiler Türkiye'de tarh edilen gelir vergisinden mahsup edilemez), f. 6 (şartların taşınmadığının sonradan tespiti hâlinde tahakkuk ettirilmeyen vergiler ziyaa uğramış sayılır), f. 7 (usul ve esasları Hazine ve Maliye Bakanlığı belirler). https://www.mevzuat.gov.tr/mevzuatmetin/1.4.193.pdf",
+    "OKUNDU (aynı metin): 193 sayılı Kanun m. 4 (ikametgahı Türkiye'de bulunanlar ve bir takvim yılı içinde Türkiye'de devamlı olarak altı aydan fazla oturanlar Türkiye'de yerleşmiş sayılır; geçici ayrılmalar süreyi kesmez). m. 3, m. 5 ve m. 6 da okundu; gönderide kullanılmadı.",
+    "OKUNDU (aynı metnin sonundaki yürürlük cetveli): 7582 sayılı Kanun'la eklenen mükerrer m. 20/D, '1/1/2026 tarihinden itibaren Türkiye'ye yerleşmiş sayılanlara uygulanmak üzere yayımı tarihinde (4/6/2026)' yürürlüğe girmiştir.",
+    "OKUNDU (resmigazete.gov.tr, 20.12.2026): Gelir Vergisi Genel Tebliği (Seri No: 333), RG 4.7.2026 S. 33300. m. 3(4): istisnadan faydalanmak isteyenler, yerleşmiş sayıldığı takvim yılının sonuna kadar, takvim yılının son iki ayında yerleşmiş sayılanlar ise takip eden takvim yılının ikinci ayının sonuna kadar tarha yetkili vergi dairesine başvurarak İstisna Belgesi (EK-1) almalıdır. m. 3(7): Türkiye'de elde edilen kazanç ve iratlar kapsam dışıdır. https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-14.htm"
+  ],
+  "dogrulanacak": [
+    "Tebliğ, bir alt görev aracılığıyla Resmî Gazete sayfasından okundu; sayfanın Türkçe harf kodlaması bozuktu. m. 3(4)'teki başvuru süresi ve İstisna Belgesi şartı avukatça metinden teyit edilmeli. Başvuru yöntemi ve EK-1 formu okunmadı.",
+    "2026 içinde yerleşmiş sayılanlar için başvuru süresinin 31.12.2026'da dolduğu sonucu tebliğ m. 3(4)'ten çıkarılmıştır; gönderide tarih yazılmadı.",
+    "'Önceki kira geliri mükellefiyeti engel değildir.' başlığı m. 20/D f. 2'nin sadeleştirmesidir; kira gelirinin kendisi istisna dışıdır.",
+    "Yirmi yıllık sürenin hangi tarihten başladığı kanun metninde açıkça yazmıyor; gönderide başlangıç tarihi verilmedi.",
+    "'Türkiye'de elde edilen gelir kapsam dışıdır.' cümlesi, f. 1'deki 'Türkiye dışında elde ettiği kazanç ve iratları' ifadesinin karşıt anlamından çıkarılmıştır; maddede ayrı bir kapsam dışı gelir listesi yoktur. Hangi gelirin 'Türkiye dışında elde edilmiş' sayılacağı (ör. Hollanda'dan ödenen emekli aylığı, Türkiye'den uzaktan çalışılarak yurt dışındaki işverenden alınan ücret) incelenmedi.",
+    "'İstisna yalnızca gelir vergisi içindir.' cümlesi maddenin 'gelir vergisinden müstesnadır' ifadesine dayanır. Veraset ve intikal vergisi, damga vergisi, sosyal güvenlik primi ve diğer yükümlülükler incelenmedi ve yazılmadı.",
+    "'Türkiye'deki kira geliri engel değildir.' başlığı, f. 2'deki 'gayrimenkul sermaye iradı' teriminin sadeleştirmesidir. Hüküm yalnızca madde kapsamına girmeden ÖNCEKİ mükellefiyetin engel olmadığını söyler; bu gelirlerin kendisi istisna kapsamında değildir. Başlığın yanlış anlaşılma riski avukatça değerlendirilmeli.",
+    "'Vergi mükellefiyetinin bulunmaması' şartının kapsamı (ör. yalnızca tevkifat yoluyla vergilenen gelirler, vergi kimlik numarası bulunması) ve Türkiye'de nüfus/adres kaydı bulunmasının 'ikametgah' sayılıp sayılmayacağı kanun metninden anlaşılmıyor. Arama özetlerinde bu konuda bir özelgeden söz ediliyor; okunmadı.",
+    "'Şartlar yoksa vergi ziyaı doğar.' cümlesi f. 6'ya dayanır. Vergi ziyaı cezasının oranı ve gecikme faizi (VUK) okunmadı ve yazılmadı.",
+    "f. 4 (istisna kapsamındaki kazançlara ilişkin gider ve maliyetlerin vergiye tabi kazançların tespitinde dikkate alınmaması) gönderiye alınmadı.",
+    "'1 Ocak 2026'dan itibaren yerleşmiş sayılanlara uygulanır.' bilgisi kanun metninin sonundaki yürürlük cetvelinden alındı; 7582 sayılı Kanun'un yürürlük maddesinin kendisi okunmadı. Bu tarihten önce dönenlerin durumu incelenmedi.",
+    "Hollanda vergi mevzuatı ve Türkiye–Hollanda çifte vergilendirmeyi önleme anlaşması hakkında hiçbir bilgi verilmedi; Hollanda'nın kendi vergilendirmesi sürebilir. Yalnızca 'Hollanda tarafı için yerel uzmana danışın.' notu eklendi.",
+    "§4'teki 'Hollanda'dan nasıl yapılır' (konsolosluk, e-Devlet) bilgisi verilemedi; başvuru usulü birincil kaynaktan okunmadı. Adımlar yalnızca kanundaki şartların kontrolüne dayanıyor.",
+    "'Kesin dönüş' kanun terimi değildir; madde 'Türkiye'de yerleşmiş sayılma'yı esas alır (m. 4). Madde vatandaşlık şartı aramıyor; gönderi de aramadı.",
+    "Vergi, sitedeki ayrı bir faaliyet alanı değildir (icerik-plani §0); gönderi bilgilendirme düzeyinde tutuldu.",
+    "Görsellerde format 'post' (1080x1350) kullanıldı; meta.json 'format' alanı şablondaki gibi 'carousel' yazıldı.",
+    "Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı."
+  ],
+  "alt_text": [
+    "Krem zeminde 'Türkiye'ye kesin dönüş yapıyorum. Hollanda'daki gelirim Türkiye'de vergilenir mi?' sorusu ve büyük harflerle 'Şartlar varsa 20 YIL istisna.' Altında: Türkiye dışında elde edilen kazanç ve iratlar, yirmi yıl boyunca Türk gelir vergisinden müstesnadır.",
+    "Kanunun kuralı: şart önceki son üç takvim yılıdır, önceki kira geliri mükellefiyeti engel değildir, bu gelirler için yıllık beyanname verilmez.",
+    "Sınırlar: istisna yalnızca gelir vergisi içindir, yurt dışında ödenen vergi mahsup edilmez, şartlar yoksa vergi ziyaı doğar.",
+    "Hollanda'dan adımlar: yerleşme tarihinizi belirleyin, vergi dairesinden İstisna Belgesi alın, gelirlerinizi kaynağına göre ayırın. Altta kaynak ve yasal not."
+  ]
+}

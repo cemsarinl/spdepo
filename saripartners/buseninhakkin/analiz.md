@@ -1,6 +1,6 @@
-# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 13 Aralık 2026)
+# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 20 Aralık 2026)
 
-Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında. Bu dosya 13 Aralık 2026'da yenilendi (45 gönderi); aşağıdaki ilk üç tablo ve çıkarımlar 6 Aralık çekimine göredir, değişenler "13 Aralık 2026 güncellemesi" bölümündedir.
+Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında. Bu dosya 13 Aralık 2026'da yenilendi (45 gönderi); aşağıdaki ilk üç tablo ve çıkarımlar 6 Aralık çekimine göredir, değişenler "13 Aralık 2026 güncellemesi" bölümündedir. Dosya 20 Aralık 2026'da yeniden yenilendi (46 gönderi); bu haftanın değişimi "20 Aralık 2026 güncellemesi" bölümündedir.
 
 **Sınır:** Yorum **metinleri** bu hafta da okunamadı. Hesap henüz sisteme bağlı değil; mevcut erişim yalnızca @saripartners hesabına ait. Bu yüzden "insanlar ne soruyor" sorusu doğrudan cevaplanamıyor. Analiz; izlenme, beğeni ve yorum **sayılarına** ve gönderilerin **açıklama metinlerine** dayanıyor. Yorum metinleri için @buseninhakkin hesabının aynı sistem kullanıcısına varlık olarak eklenmesi ve anahtarın `instagram_manage_comments` izniyle yenilenmesi gerekir.
 
@@ -57,7 +57,7 @@ Gruplama açıklama metnindeki kelimelere göre yapıldı; videoların içeriği
 
 ## Bu analize göre konu havuzu
 
-Durum sütunu 13 Aralık 2026 itibarıyladır.
+Durum sütunu 20 Aralık 2026 itibarıyladır.
 
 | # | Konu | Dayandığı veri | Durum |
 |---|---|---|---|
@@ -66,15 +66,64 @@ Durum sütunu 13 Aralık 2026 itibarıyladır.
 | 3 | Düğünde takılan altınlar kimin? | Aile en çok izlenen konu; rakip raporunda başlık 5 | 6 Aralık'ta yazıldı |
 | 4 | Kardeşlerden biri imza vermiyor: miras kalan ev satılamaz mı? | Miras yorum yoğunluğu; rakip raporunda başlık 3 | 6 Aralık'ta yazıldı |
 | 5 | Kirayı geç ödemek tahliye sebebi olur mu? | Arama talebi sıra 7; rakip raporunda başlık 8 | 6 Aralık'ta yazıldı |
-| 6 | Eşine miras kalan ev boşanmada paylaşılır mı? | Aile ve mirası birleştiriyor | Bekliyor |
+| 6 | Eşine miras kalan ev boşanmada paylaşılır mı? | Aile ve mirası birleştiriyor | 13 Aralık'ta yazıldı |
 | 7 | Maaşın ne kadarı haczedilir? Emekli maaşına haciz gelir mi? | Kendi videosu 606 bin izlenme; arama talebi sıra 11 | 10 Aralık'ta yazıldı |
 | 8 | İstifa eden kıdem tazminatı alabilir mi? | İş videoları medyanı 196 bin; arama talebi sıra 1 ve 15 | 10 Aralık'ta yazıldı |
 | 9 | Mirası reddetmek için süre ne kadar? | Arama talebi sıra 9; 29 Eylül videosu 2.566 izlenmede kaldı, yeni açılışla denenebilir | Bekliyor |
-| 10 | Kardeşim miras kalan evde oturuyor: ecrimisil | Miras | Bekliyor |
-| 11 | Eşim maaşıma el koyuyor: ekonomik şiddet ve koruma kararı | 1.000 izlenmede en çok yorum (1,30) | Bekliyor |
+| 10 | Kardeşim miras kalan evde oturuyor: ecrimisil | Miras | 13 Aralık'ta yazıldı |
+| 11 | Eşim maaşıma el koyuyor: ekonomik şiddet ve koruma kararı | 1.000 izlenmede en çok yorum (1,30) | 13 Aralık'ta yazıldı |
 | 12 | Boşandıktan sonra ev kimde kalır: mal rejimi tasfiyesi ve 10 yıl | 406 bin izlenme, 28 yorum | Bekliyor |
 | 13 | Araç değer kaybı nasıl istenir? | 2026'nın tek çıkış yapan videosu; arama talebi sıra 5 | Bekliyor (başvuru usulü güncel mevzuattan doğrulanmalı) |
 | 14 | Sokak hayvanına zarar verene ne olur? | 913 bin izlenme, 35 yorum | Bekliyor |
+| 15 | Hollanda'da boşandınız, Türkiye'de hâlâ evli görünüyorsunuz: tanıma ve miras | Yön güncellemesi (Hollanda'daki Türkler: boşanma); aile izlenmede birinci grup | 20 Aralık'ta yazıldı |
+| 16 | Yurt dışı borçlanmadan sonra aylık: kesin dönüş şartı | Yön güncellemesi (emeklilik); 26.09.2023 borçlanma videosunun devamı | 20 Aralık'ta yazıldı |
+| 17 | Sigorta ödemedi: Sigorta Tahkim Komisyonu ve önce şirkete başvuru | Araç hasarı videosu 2026'nın ikinci büyük videosu; sigorta dizisi | 20 Aralık'ta yazıldı |
+| 18 | İcra kağıdı geldi: ödeme emrinden sonraki adımlar (maaş, banka hesabı, itirazın sonucu) | 18 Aralık videosunun devamı; sayısı henüz düşük, bir hafta izlenecek | Bekliyor |
+| 19 | Türkiye'deki mirası Hollanda'dan almak: mirasçılık belgesi ve bankadaki para | Miras, izleyen başına en çok yorum getiren konu; Hollanda hattı | Bekliyor |
+| 20 | Türkiye'deki evin kira geliri ve Türkiye'de beyan | Yön güncellemesi (vergi); kira orta sırada | Bekliyor (vergi mevzuatı güncel metinden doğrulanmalı) |
+
+## 20 Aralık 2026 güncellemesi
+
+Veri: Business Discovery, 20 Aralık 2026 akşam çekimi (saat 20:50 civarı, Türkiye saati). `gonderiler.json` aynı alanlarla yenilendi. Çağrı 13 Aralık'takiyle aynıdır; bu kez `media.limit(100)` ile tek sayfada 46 gönderi geldi. Karşılaştırmalar 13 Aralık akşam çekimine göredir (yedi gün).
+
+- **Yorum metinleri hâlâ okunamıyor.** Hesap sisteme bağlı değil; Business Discovery başka hesabın yalnızca yorum **sayısını** veriyor. Bu haftaki 46 yeni yorumun soru mu, etiketleme mi olduğu bilinmiyor. Aşağıdaki çıkarımlar sayılara ve açıklama metinlerine dayanır.
+- **Takipçi: 18.581'den 18.896'ya çıktı (+315, yaklaşık %1,7).** Geçen hafta artış +2.115 idi; hakaret videosunun getirdiği dalga yavaşladı.
+- **Bir yeni video var: 18 Aralık, "Kapına icra kağıdı geldi ama borcun yok mu? Sakın yırtıp atma!"** Açıklaması, borç olmasa bile tebliğden itibaren 7 gün içinde icra dairesine itiraz edilmezse takibin kesinleşeceğini ve banka hesaplarına haciz gelebileceğini anlatıyor. İki buçuk günde 2.270 izlenme, 24 beğeni aldı; yorum yok. Henüz çok yeni; ama hakaret videosu ilk altı gününde 231.458 izlenmeye ulaşmıştı, bu video o hızda başlamadı.
+- **Haftanın büyümesi yine tek videodan geldi.** Sosyal medyada hakaret videosu 231.458'den 259.715 izlenmeye (+28.257), 5.211'den 5.913 beğeniye (+702) ve 271'den 317 yoruma (+46) çıktı. Hesaptaki toplam izlenme artışının (+32.637) yüzde 87'si ve yorum artışının tamamı bu videodandır. 1.000 izlenmede yorum 1,22'ye çıktı (geçen hafta 1,17).
+- **Hakaret videosu izlenme sıralamasında 17. sıradan 16. sıraya çıktı** (tahliye taahhütnamesi videosunu geçti). İlk 10 değişmedi; eşik 545.755 izlenmedir. Yorumda ve beğenide hesabın birincisi olmayı sürdürüyor (317 yorum; ikinci 129. 5.913 beğeni; ikinci 2.041).
+- **Araç hasarı videosu yavaşlayarak büyüyor:** 79.584'ten 80.702'ye (+1.118), beğeni 2.011'den 2.041'e (+30), yorum 28'de kaldı. Geçen haftaki artış +2.217 idi.
+- **Diğer 2026 videoları haftada 45–210 izlenme aldı** (geçen hafta 300–700). Akran zorbalığı +210, WhatsApp delil +88, "iade yoktur" +76. Eski videolarda hareket yok denecek kadar az (en fazla +40).
+- **Toplamlar:** 46 gönderi, 12.855.259 izlenme (+32.637), 20.334 beğeni (+766), 923 yorum (+46). Hesabın `media_count` alanı hâlâ 45 gösteriyor; liste 46 gönderi döndürdü.
+- **2026 dönüşü:** Eylül 2026'dan beri paylaşılan 10 videonun medyan izlenmesi 3.500'dür (geçen hafta 9 video için 3.617). İki video bu düzeyin çok üstündedir (259.715 ve 80.702); kalan sekiz video 2.270–4.064 arasındadır.
+
+### En çok izlenen konular (20 Aralık itibarıyla)
+
+İlk 10 sıralaması 6 Aralık tablosundakiyle aynıdır; sayılar en fazla birkaç yüz arttı. İlk 10'un altısı aile ve boşanma (kayınvalide, evliliğin sorumlulukları, iletişimi kesen eş, evlilik öncesi bilgi, eşin hakareti, şiddete uğrayan kadınlar; birinci sıradaki videonun konusu açıklamadan anlaşılmıyor ve bu sayıya dahil değil), ikisi iş ve maaş (maaş hesabına haciz, çalışanlar için bilgi), biri hayvan hakları. 2026 videoları içinde sıralama: sosyal medyada hakaret (259.715), araç hasarı (80.702), akran zorbalığı (4.064), gizlice elde edilen mesajlar (3.966), kiracı ve anahtar (3.662).
+
+### Hangi konu türleri çalışıyor
+
+1. **Somut olay ve tek adım.** 2026'da 10 bin izlenmeyi geçen iki video da izleyicinin başına gelen bir olayla açılıyor ve yapılacak tek bir şey söylüyor (hakarette e-Tespit, araç hasarında izlenecek yol). Yeni icra videosu da aynı kalıpta; ilk iki günü zayıf, bir hafta sonra yeniden bakılmalı.
+2. **Aile ve boşanma, hesabın tarihsel olarak en çok izlenen konusudur** (6 Aralık tablosunda 12 video, 6,47 milyon izlenme, medyan 533 bin). 2026'da bu gruptan yeni video çekilmedi; Ekim'deki "gizlice elde edilen mesajlar" videosu 3.966'da kaldı.
+3. **Miras az izleniyor, çok yorum alıyor** (1.000 izlenmede 0,25 yorum; aile videolarında 0,05). 2026'daki tek miras videosu (mirasta borç, 29 Eylül) 2.588 izlenmede kaldı.
+4. **Dijital hayat ve delil konuları 2026'da öne çıktı:** hakaret ve e-Tespit (259.715). Aynı başlıktaki WhatsApp delil videosu ise 3.102'de kaldı; fark, hakaret videosunun izleyiciyi mağdur olarak çağırmasıdır ("Size ... mi edildi?"). Bu bir yorumdur, yorum metinleri okunamadığı için sınanamadı.
+5. **Soyut hak anlatımı çalışmıyor.** "İş yerindeki haklarını bil" (3.338) ve "bu bilgi de sende olsun" (3.662) gibi olay vermeyen açılışlar 2026 medyanında kaldı.
+
+### saripartners için konu çıkarımı (faaliyet alanlarına göre)
+
+| Faaliyet alanı | @buseninhakkin verisi | Önerilen konu |
+|---|---|---|
+| Aile ve miras | İzlenmede birinci grup; mirasta izleyen başına en çok yorum | Hollanda'da boşanıp Türkiye'de evli görünmek ve mirasa etkisi (bu hafta video metni yazıldı) · Türkiye'deki mirası Hollanda'dan almak: mirasçılık belgesi ve bankadaki para |
+| Tanıma ve tenfiz | Hesapta hiç video yok; aile grubunun içinden anlatılabilir | Hollanda'daki nafaka ve velayet kararlarının Türkiye'de uygulanması (Hollanda hattı konu havuzunda) |
+| Sözleşme, alacak ve icra | "Maaş hesabına haciz" 606.200 izlenme; 18 Aralık icra videosu yeni | İcra kağıdı geldi dizisi: ödeme emri, itiraz, maaş ve banka hesabı. Süreler İcra ve İflas Kanunu metninden doğrulanmadan yazılmamalı |
+| Sigorta | Araç hasarı 2026'nın ikinci videosu (80.702 izlenme, 2.041 beğeni, 28 yorum) | Sigorta ödemedi: Sigorta Tahkim Komisyonu (bu hafta video metni yazıldı) · Araç değer kaybı (havuzda 13 numara; başvuru usulü ve 2027 değişiklikleri okunmadan yazılmamalı) |
+| İş | İş ve maaş videolarının medyanı 196 bin (6 Aralık tablosu); 2026'daki iş videosu 3.338 | Soyut "haklarını bil" yerine tek olay: fazla mesai ücreti ödenmedi, ücret geç yattı. @saripartners'ta 15 Aralık kar ve işe gidememe gönderisi bu kalıptaydı |
+| Gayrimenkul | Kira orta sırada: tahliye taahhütnamesi 247.039, kötü niyetli mal sahibi 112 bin | Hollanda'dan Türkiye'deki evi kiraya vermek ya da satmak: vekâletname ve kira gelirinin Türkiye'de beyanı (vergi mevzuatı güncel metinden doğrulanmalı) |
+| Bankacılık ve finans | Hesapta doğrudan video yok | Kredi kartı borcu yapılandırma (18 Aralık acil gönderisi işlendi); bu alanda video denemesi yapılmadı, veri yok |
+| Şirketler | Hesapta video yok; geniş kitle konusu değil | İçtihat Notu serisinde kalmalı |
+| Hollanda'daki Türkler: emeklilik | 26.09.2023 "Yurt dışında çalışıp Türkiye'de emekli olabilirsin" videosu var | Borçlanmadan sonra aylık için kesin dönüş şartı (bu hafta video metni yazıldı) |
+| Hollanda'daki Türkler: vergi | Hesapta video yok | Türkiye'deki banka hesabının Hollanda'ya bildirilmesi; yalnızca resmi kaynakla ve Hollanda tarafı için uyarı notuyla |
+
+**Bu hafta yazılan üç metin:** 15, 16 ve 17 numaralı konular (`buseninhakkin/metinler/2026-12-20.md`). 13 Aralık'ta önerilen üç konudan 11 numara aynı gün yazılmıştı; 12 (mal rejimi tasfiyesi ve 10 yıl) ve 13 (araç değer kaybı) hâlâ bekliyor. Bekleyen konular: 9, 12, 13, 14, 18, 19 ve 20.
 
 ## 13 Aralık 2026 güncellemesi
 

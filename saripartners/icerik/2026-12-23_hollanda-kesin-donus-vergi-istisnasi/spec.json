@@ -1,0 +1,66 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Türkiye'ye kesin dönüş yapıyorum. Hollanda'daki gelirim Türkiye'de vergilenir mi?",
+      "buyuk": "Şartlar varsa\n**20 YIL**\nistisna.",
+      "sonra": "Türkiye dışında elde edilen kazanç ve iratlar, yirmi yıl boyunca Türk gelir vergisinden müstesnadır."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Şart: önceki son üç takvim yılı.",
+          "aciklama": "Bu yıllarda Türkiye'de ikametgahınız ve vergi mükellefiyetiniz bulunmamalıdır."
+        },
+        {
+          "baslik": "Önceki kira geliri mükellefiyeti engel değildir.",
+          "aciklama": "Önceden Türkiye'de gayrimenkul veya menkul sermaye iradı ya da değer artışı kazancı nedeniyle mükellef olmak istisnayı engellemez."
+        },
+        {
+          "baslik": "Bu gelirler için yıllık beyanname verilmez."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Sınırları ne?",
+      "cevaplar": [
+        {
+          "baslik": "İstisna yalnızca gelir vergisi içindir.",
+          "aciklama": "Türkiye'de elde edilen gelirler kapsam dışıdır."
+        },
+        {
+          "baslik": "Yurt dışında ödenen vergi mahsup edilmez.",
+          "aciklama": "Bu gelirler için yabancı ülkede ödenen vergi, Türkiye'deki gelir vergisinden düşülemez."
+        },
+        {
+          "baslik": "Şartlar yoksa vergi ziyaı doğar.",
+          "aciklama": "Şartların taşınmadığı sonradan tespit edilirse tahakkuk ettirilmeyen vergiler ziyaa uğramış sayılır."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Hollanda'dan adım adım:",
+      "maddeler": [
+        {
+          "baslik": "Yerleşme tarihinizi belirleyin.",
+          "aciklama": "Hüküm, 1 Ocak 2026'dan itibaren Türkiye'de yerleşmiş sayılanlara uygulanır."
+        },
+        {
+          "baslik": "Vergi dairesinden İstisna Belgesi alın.",
+          "aciklama": "Başvuru, yerleşmiş sayıldığınız takvim yılının sonuna kadar yapılır. Yılın son iki ayında yerleşenler için süre, izleyen yılın şubat ayı sonudur."
+        },
+        {
+          "baslik": "Gelirlerinizi kaynağına göre ayırın.",
+          "aciklama": "İstisna yalnızca Türkiye dışında elde edilenler içindir."
+        }
+      ],
+      "kaynak": "Kaynak: 193 sayılı Gelir Vergisi Kanunu mükerrer m. 20/D ve m. 4. 333 Seri No.lu Gelir Vergisi Genel Tebliği (Resmî Gazete 4.7.2026, S. 33300). Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

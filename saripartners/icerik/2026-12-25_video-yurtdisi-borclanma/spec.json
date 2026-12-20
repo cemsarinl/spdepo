@@ -1,0 +1,65 @@
+{
+  "format": "reel",
+  "seri": "hollanda",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 7,
+      "soru": "Hollanda'da yıllarca çalıştım. Bu süreler Türkiye'de emekliliğime sayılır mı?",
+      "buyuk": "Borçlanınca\n**SAYILIR.**",
+      "sonra": "Şart: süreler Türk vatandaşı olarak geçmiş olmalı."
+    },
+    {
+      "tip": "cevap",
+      "sure": 7,
+      "soru": "Tutar nasıl hesaplanır?",
+      "cevaplar": [
+        {
+          "baslik": "Her gün için seçilen kazancın yüzde 45'i ödenir."
+        },
+        {
+          "baslik": "Alt sınır asgari ücrete bağlıdır.",
+          "aciklama": "Asgari ücretin otuzda biri."
+        },
+        {
+          "baslik": "Hesapta başvuru tarihi esas alınır."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 6,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {
+          "baslik": "2027 asgari ücreti henüz açıklanmadı.",
+          "aciklama": "Artınca en düşük tutar da artar."
+        },
+        {
+          "baslik": "Borç üç ay içinde ödenir.",
+          "aciklama": "Süre tebliğ tarihinden başlar."
+        },
+        {
+          "baslik": "Aylık için kesin dönüş şarttır."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 7,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Sürelerinizi belgeleyin.",
+          "aciklama": "Kanun, belgelenen süreleri esas alır."
+        },
+        {
+          "baslik": "Sosyal Güvenlik Kurumuna başvurun.",
+          "aciklama": "Yurt dışındayken de istekte bulunulabilir."
+        }
+      ],
+      "kaynak": "Kaynak: 3201 sayılı Kanun m. 1, 3, 4, 6. 5510 sayılı Kanun m. 82. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

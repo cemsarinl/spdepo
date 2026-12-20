@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "etiket": "İçtihat Notu · Hukuk Genel Kurulu",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Boşanmadan sonra süren birliktelik, yabancı kararın\n*tanınmasına engel sayılmadı.*",
+      "alt": "Yargıtay Hukuk Genel Kurulu, E. 2022/766, K. 2023/975, T. 18.10.2023.",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "Olay",
+      "baslik": "Hollanda'da boşanma,\n*on dört yıl sonra* tanıma",
+      "govde": "Taraflar 1985'te evlenmiştir. Hollanda'da Arnhem Aile Mahkemesinin boşanma kararı **09.08.2004** tarihinde kesinleşmiştir. Eşler birlikte yaşamayı sürdürmüş, 2008'de ortak çocukları doğmuştur.\n\nKadın eş 12.12.2017'de Türkiye'de boşanma davası açmış, erkek eş **09.01.2018**'de yabancı kararın tanınmasını ve tenfizini istemiştir. İlk derece mahkemesi davayı kabul etmiş, Bölge Adliye Mahkemesi **reddetmiş** ve Yargıtay 2. Hukuk Dairesinin bozma kararına karşı **direnmiştir**."
+    },
+    {
+      "tip": "metin",
+      "ust": "Uyuşmazlık",
+      "baslik": "Tanıma istemi ve\n*dürüstlük kuralı*",
+      "govde": "Bölge Adliye Mahkemesine göre, üzerinden **on dört yıl** geçmiş bir boşanma kararının tanınmasını istemek TMK m. 2'ye aykırıdır. Mahkeme, tanımanın 2008'de doğan çocuğun **soybağını** da etkileyeceğini belirtmiştir.\n\nHukuk Genel Kurulu, boşanma kararına rağmen birlikte yaşamış ve çocuk sahibi olmuş eşlerden birinin tanıma davası açmakla **dürüst davranma kuralına** uyup uymadığını incelemiştir."
+    },
+    {
+      "tip": "metin",
+      "ust": "Gerekçe",
+      "baslik": "Önce *kanundaki şartlar*",
+      "govde": "Tanıma ve tenfiz davasında mahkeme yalnızca **kanundaki şartları** inceler. 5718 sayılı Kanun'da tanıma veya tenfiz istemi için bir **süre** öngörülmemiştir. Kararın verildiği ülkede boşanmış sayılan eşin tanıma istemekte **hukuki yararı** vardır.\n\nDürüstlük kuralı **ikincil** niteliktedir ve **son çare** olarak uygulanır. Uygulanması gereken kurallar bir yana bırakılarak davanın dürüstlük kuralına dayanılarak reddi usul ve yasaya aykırı bulunmuştur."
+    },
+    {
+      "tip": "liste",
+      "ust": "Sonuç",
+      "baslik": "Hüküm ve *notlar*",
+      "maddeler": [
+        "Direnme kararı **oy çokluğuyla** bozulmuş, dosya Bölge Adliye Mahkemesine gönderilmiştir. Davanın nihai sonucu bu karardan anlaşılmamaktadır.",
+        "MÖHUK m. 59 uyarınca tanınan boşanma, yabancı kararın **kesinleştiği tarihten** itibaren hüküm doğurur.",
+        "Boşanma kararı icrası gereken bir **eda hükmü** de içeriyorsa, o bölüm için tenfiz şartları aranır.",
+        "2. Hukuk Dairesi, **25.03.2025** tarihli, E. 2024/5965, K. 2025/3057 sayılı kararında süre ve hukuki yarar ilkelerini bu karara atıfla yinelemiştir."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Yargıtay Hukuk Genel Kurulu, E. 2022/766, K. 2023/975, T. 18.10.2023. İlgili kurallar: 5718 sayılı MÖHUK m. 50, 52, 54, 58, 59 ve 4721 sayılı Türk Medenî Kanunu m. 2."
+    }
+  ]
+}

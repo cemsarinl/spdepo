@@ -1,0 +1,77 @@
+{
+  "seri": "hollanda",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 7.6,
+      "punto": 62,
+      "ust": "Türkiye'ye kesin dönüş yapıyorum.",
+      "soru": "Hollanda'daki gelirim Türkiye'de **vergilenir** mi?",
+      "secenekler": [
+        "Evet, vergilenir.",
+        "Şartlar varsa hayır."
+      ],
+      "dogru": 1,
+      "damga": "Şartlar varsa\n**20 YIL İSTİSNA.**",
+      "alt": "İstisna yalnızca **gelir vergisi** içindir."
+    },
+    {
+      "tip": "akis",
+      "sure": 7.4,
+      "aralik": 1.7,
+      "soru": "Kanun ne **diyor?**",
+      "adimlar": [
+        {
+          "ikon": "takvim",
+          "baslik": "Şart: önceki son üç takvim yılı.",
+          "aciklama": "Türkiye'de ikametgah ve vergi mükellefiyeti bulunmamalı."
+        },
+        {
+          "ikon": "ev",
+          "baslik": "Önceki kira geliri mükellefiyeti engel değildir."
+        },
+        {
+          "ikon": "belge",
+          "baslik": "Bu gelirler için yıllık beyanname verilmez."
+        }
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.2,
+      "aralik": 1.35,
+      "soru": "Ama **dikkat.**",
+      "kartlar": [
+        {
+          "ikon": "ev",
+          "baslik": "Türkiye'de elde edilen gelir kapsam dışıdır."
+        },
+        {
+          "ikon": "terazi",
+          "baslik": "Yurt dışında ödenen vergi mahsup edilmez."
+        },
+        {
+          "ikon": "kalkan",
+          "baslik": "Şartlar yoksa vergi ziyaı doğar."
+        }
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 7.4,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        {
+          "baslik": "Yerleşme tarihinizi belirleyin.",
+          "aciklama": "Hüküm, 1 Ocak 2026'dan itibaren yerleşmiş sayılanlara uygulanır."
+        },
+        {
+          "baslik": "Vergi dairesinden İstisna Belgesi alın.",
+          "aciklama": "Başvuru süresi kural olarak yerleşilen takvim yılının sonunda biter."
+        }
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: 193 sayılı Gelir Vergisi Kanunu mükerrer m. 20/D ve m. 4. 333 Seri No.lu Gelir Vergisi Genel Tebliği (Resmî Gazete 4.7.2026, S. 33300). Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

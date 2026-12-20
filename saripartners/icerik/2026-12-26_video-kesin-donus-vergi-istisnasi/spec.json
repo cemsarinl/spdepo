@@ -1,0 +1,44 @@
+{
+  "format": "reel",
+  "seri": "hollanda",
+  "tema": "koyu",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "sure": 7,
+      "soru": "Türkiye'ye kesin dönüş yapıyorum. Hollanda'daki gelirim Türkiye'de vergilenir mi?",
+      "buyuk": "Şartlar varsa\n**20 YIL**\nistisna.",
+      "sonra": "İstisna yalnızca gelir vergisi içindir."
+    },
+    {
+      "tip": "cevap",
+      "sure": 7,
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {"baslik": "Şart: önceki son üç takvim yılı.", "aciklama": "Türkiye'de ikametgah ve vergi mükellefiyeti bulunmamalı."},
+        {"baslik": "Türkiye'deki kira geliri engel değildir."},
+        {"baslik": "Bu gelirler için yıllık beyanname verilmez."}
+      ]
+    },
+    {
+      "tip": "cevap",
+      "sure": 6,
+      "soru": "Ama dikkat.",
+      "cevaplar": [
+        {"baslik": "Türkiye'de elde edilen gelir kapsam dışıdır."},
+        {"baslik": "Yurt dışında ödenen vergi mahsup edilmez."},
+        {"baslik": "Şartlar yoksa vergi ziyaı doğar."}
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "sure": 7,
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {"baslik": "Yerleşme tarihinizi belirleyin.", "aciklama": "Hüküm, 1 Ocak 2026'dan itibaren yerleşmiş sayılanlara uygulanır."},
+        {"baslik": "Gelirlerinizi kaynağına göre ayırın.", "aciklama": "İstisna yalnızca Türkiye dışında elde edilenler içindir."}
+      ],
+      "kaynak": "Kaynak: 193 sayılı Gelir Vergisi Kanunu mükerrer m. 20/D (7582 sayılı Kanun m. 4 ile eklendi) ve m. 4. Uygulama usulünü Hazine ve Maliye Bakanlığı belirler. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

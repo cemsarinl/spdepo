@@ -1,0 +1,67 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Hollanda'da yıllarca çalıştım. Bu süreler Türkiye'de emekliliğime sayılır mı?",
+      "buyuk": "Borçlanınca\n**SAYILIR.**",
+      "sonra": "Yurt dışı borçlanma isteğe bağlıdır. Tutar, başvuru tarihindeki asgari ücrete göre değişir."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Türk vatandaşları borçlanabilir.",
+          "aciklama": "İzinle çıkanlar da. Yalnızca Türk vatandaşı olarak geçen süreler sayılır."
+        },
+        {
+          "baslik": "18 yaşından sonraki süreler borçlanılır.",
+          "aciklama": "Sigortalılık, bir yıla kadar işsizlik ve ev kadınlığı süreleri."
+        },
+        {
+          "baslik": "Aylık için kesin dönüş şarttır.",
+          "aciklama": "Borcun tamamı ödenmiş olmalıdır."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Tutar nasıl hesaplanır?",
+      "cevaplar": [
+        {
+          "baslik": "Her gün için seçilen kazancın yüzde 45'i ödenir.",
+          "aciklama": "Kazanç, alt ve üst sınır arasında seçilir."
+        },
+        {
+          "baslik": "Alt sınır asgari ücrete bağlıdır.",
+          "aciklama": "Asgari ücret artınca en düşük tutar da artar."
+        },
+        {
+          "baslik": "Hesapta başvuru tarihi esas alınır.",
+          "aciklama": "2027 asgari ücreti henüz açıklanmadı."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Hollanda'dan adım adım:",
+      "maddeler": [
+        {
+          "baslik": "Sürelerinizi belgeleyin.",
+          "aciklama": "Kanun, belgelenen süreleri esas alır."
+        },
+        {
+          "baslik": "Sosyal Güvenlik Kurumuna başvurun.",
+          "aciklama": "Kanuna göre yurt dışındayken de borçlanma isteğinde bulunulabilir."
+        },
+        {
+          "baslik": "Borcu üç ay içinde ödeyin.",
+          "aciklama": "Süre tebliğ tarihinden başlar. Ödenmezse yeniden başvuru gerekir."
+        }
+      ],
+      "kaynak": "Kaynak: 3201 sayılı Kanun m. 1, 3, 4, 6. 5510 sayılı Kanun m. 82. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}
