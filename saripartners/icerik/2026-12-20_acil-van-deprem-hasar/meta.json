@@ -1,0 +1,23 @@
+{
+  "tarih": "2026-12-20",
+  "saat": "acil",
+  "tur": "acil",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "Olay (haberlerden): 20.12.2026, 00.36, Van Muradiye, Mw 5,7 (AFAD verisi haberlerde). Beş yaralı, bazı evlerde hasar, can kaybı yok; hasar tespiti sürüyor. https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351 ; https://www.cumhuriyet.com.tr/turkiye/5-7-lik-deprem-van-muradiye-yi-vurdu-2-evde-kismi-hasar-olustu-5-kisi-yaralandi-2566483 ; https://www.milligazete.com.tr/vanda-57lik-deprem-hasar-tespiti-icin-ekipler-sahaya-indi",
+    "6102 sayılı Türk Ticaret Kanunu m. 1446: 18.12.2026'da mevzuat.gov.tr'deki güncel kanun metninden okundu."
+  ],
+  "dogrulanacak": [
+    "AFAD'ın ve Valiliğin resmi açıklamaları okunmadı; olay bilgisi haberlere dayanıyor. Hasarın ölçeği kaynaklar arasında farklı (iki ev / çok sayıda ev).",
+    "Zorunlu deprem sigortasının (6305 sayılı Kanun ve genel şartlar) kendi bildirim süresi olabilir; okunmadığı için gönderiye süre yazılmadı, yalnızca TTK m. 1446'daki genel kural verildi.",
+    "Hasar tespitine itiraz usulü ve süresi okunmadığı için gönderide yok.",
+    "'Hasarlı yapıya girmeyin' ve 'belgeleyin' genel güvenlik ve ispat önerileridir; mevzuattan alınmadı.",
+    "Dava ya da başvuru çağrısı yoktur."
+  ],
+  "alt_text": [
+    "Kapak: 'Eviniz depremde hasar gördü. İlk adım ne? Önce güvenlik, sonra KAYIT.'",
+    "Haklarınızı korumak için: hasarı belgeleyin, hasar tespitini takip edin, sigortanız varsa gecikmeden bildirin. Altında kaynak satırı ve yasal not."
+  ]
+}

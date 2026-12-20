@@ -1,0 +1,31 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Eviniz depremde hasar gördü. İlk adım ne?",
+      "buyuk": "Önce güvenlik,\nsonra\n**KAYIT.**",
+      "sonra": "Hasarlı yapıya girmeyin. Hasarı belgeleyin ve bildirin."
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Haklarınızı korumak için",
+      "maddeler": [
+        {
+          "baslik": "Hasarı belgeleyin.",
+          "aciklama": "Fotoğraf ve video çekin. Tarihi not edin."
+        },
+        {
+          "baslik": "Hasar tespitini takip edin.",
+          "aciklama": "Ekipler sahada. Evinizin incelendiğinden emin olun."
+        },
+        {
+          "baslik": "Sigortanız varsa gecikmeden bildirin.",
+          "aciklama": "Geç bildirim zararı artırırsa tazminattan indirim yapılabilir."
+        }
+      ],
+      "kaynak": "Kaynak: 6102 sayılı Türk Ticaret Kanunu m. 1446. Resmi duyurular için AFAD ve Van Valiliği."
+    }
+  ]
+}
