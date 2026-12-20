@@ -301,7 +301,6 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 
 **Kontrol edilecekler:**
 
-- [ ] EKSİK: Kapak görseli indirilemedi (ağ izni, 20.12.2026). Kart karesi (gorseller/02.jpg) ve reel.mp4 henüz üretilmedi; bu haliyle yayınlanamaz.
 - [ ] Kanca metni videonun içeriğiyle örtüşüyor mu?
 
 **Durum:** ⏳ Onay bekliyor
