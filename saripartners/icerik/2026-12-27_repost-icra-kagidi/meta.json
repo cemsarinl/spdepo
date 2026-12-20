@@ -3,8 +3,8 @@
   "saat": "20:30",
   "tur": "repost",
   "format": "reel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kanca": "İcra kağıdı geldi\\n*borcun yok mu?*",
   "kaynak_medya_id": "18098200181286027",
   "kaynak_permalink": "https://www.instagram.com/reel/DhFb6SpwR5x/",
@@ -14,5 +14,6 @@
   ],
   "dogrulanacak": [
     "Kanca metni videonun içeriğiyle örtüşüyor mu?"
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
 }

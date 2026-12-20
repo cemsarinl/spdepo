@@ -1,8 +1,8 @@
 {
   "tarih": "2026-12-23",
   "saat": "09:50",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tur": "hollanda",
   "format": "carousel",
   "kaynaklar": [
@@ -35,5 +35,6 @@
     "Kanunun kuralı: şart önceki son üç takvim yılıdır, önceki kira geliri mükellefiyeti engel değildir, bu gelirler için yıllık beyanname verilmez.",
     "Sınırlar: istisna yalnızca gelir vergisi içindir, yurt dışında ödenen vergi mahsup edilmez, şartlar yoksa vergi ziyaı doğar.",
     "Hollanda'dan adımlar: yerleşme tarihinizi belirleyin, vergi dairesinden İstisna Belgesi alın, gelirlerinizi kaynağına göre ayırın. Altta kaynak ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
 }

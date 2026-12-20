@@ -1,8 +1,8 @@
 {
   "tarih": "2026-12-21",
   "saat": "09:50",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "tur": "hollanda",
   "format": "carousel",
   "kaynaklar": [
@@ -31,5 +31,6 @@
     "Kanunun kuralı: Türk vatandaşları ve izinle çıkanlar borçlanabilir, 18 yaşından sonraki süreler borçlanılır, aylık için kesin dönüş şarttır.",
     "Tutarın hesabı: her gün için seçilen kazancın yüzde 45'i ödenir, alt sınır asgari ücrete bağlıdır, hesapta başvuru tarihi esas alınır. 2027 asgari ücreti henüz açıklanmadı.",
     "Hollanda'dan adımlar: sürelerinizi belgeleyin, Sosyal Güvenlik Kurumuna başvurun, borcu üç ay içinde ödeyin. Altta kaynak ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
 }

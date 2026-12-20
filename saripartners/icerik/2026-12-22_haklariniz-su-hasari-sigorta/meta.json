@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "haklariniz",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "6102 sayılı Türk Ticaret Kanunu m. 1420, 1427, 1446, 1447. Metinler 18.12.2026'da mevzuat.gov.tr'deki güncel kanun PDF'inden okundu (https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6102.pdf).",
     "Konu seçimi: @spglobalsigorta'da en çok izlenen videolar su baskını ve çatıdan su sızması üzerine (saripartners/spglobalsigorta/analiz.md)."
@@ -19,5 +19,6 @@
     "Krem zeminde 'Evinizi su bastı. Sigortanız var. İlk iş ne?' sorusu ve büyük harflerle 'Hasarı hemen BİLDİRİN.'",
     "Kanunun kuralları: hasarı gecikmeden bildirin, ödeme borcu en geç 45 günde doğar, inceleme üç ayda bitmezse avans ödenir.",
     "Yapılacaklar: hasarı belgeleyin, poliçenize bakın, zamanaşımı süresini kaçırmayın. Altında kaynak satırı ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
 }

@@ -54,7 +54,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Görsellerde format 'post' (1080x1350) kullanıldı; meta.json 'format' alanı örnek klasördeki gibi 'carousel' yazıldı.
 - [ ] Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -87,7 +87,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] 'Her su hasarı her poliçede teminat altında değildir.' genel bir uyarıdır; genel şartlar okunmadı.
 - [ ] Zorunlu deprem sigortası ve sorumluluk sigortalarındaki özel süreler bu gönderinin kapsamı dışında.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -138,7 +138,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Görsellerde format 'post' (1080x1350) kullanıldı; meta.json 'format' alanı şablondaki gibi 'carousel' yazıldı.
 - [ ] Felemenkçe özet bir Felemenkçe bilen tarafından okunmalı.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -191,7 +191,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Karar 18.10.2023 tarihlidir; 'son 1-2 ay' ölçütünün dışındadır. Görev tanımındaki 2023-2026 aralığına girdiği, Hollanda kararına ilişkin olduğu ve net bir kural koyduğu için seçildi. Kararın yayımlanmış bir üst incelemesi olamaz (HGK kararı kesin); ancak sonraki tarihli aykırı bir HGK ya da İBK kararı bulunup bulunmadığı kapsamlı biçimde taranmadı. Lexpera, Lebib Yalkın ve Sinerji'de arama yapılmadı.
 - [ ] Açıklama 2.166 karakterdir (sınır 2.200); ekleme yapılırsa sınır aşılır. Açıklamadaki #MÖHUK etiketi kısaltmadır.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -232,7 +232,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Video hareketli grafik olarak üretildi: node render/hareketli.js icerik/2026-12-25_video-yurtdisi-borclanma/hareketli.json icerik/2026-12-25_video-yurtdisi-borclanma/reel.mp4 --kapak 6.9 --bv 3600k. Süre 28,6 sn, dosya 10,8 MB, sığmama uyarısı yok. spec.json yalnızca içerik kaydıdır; render.js ile üretilmedi.
 - [ ] Videoda ses olarak yalnızca üreticinin efekt sesleri var; seslendirme.md kullanıcının okuması için yazıldı, kayıt yapılmadı. Seslendirmede 'yeni asgari ücret' denir; ekranda '2027 asgari ücreti' yazar.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -277,7 +277,7 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 - [ ] Video hareketli grafik olarak üretildi: node render/hareketli.js icerik/2026-12-26_video-kesin-donus-vergi-istisnasi/hareketli.json icerik/2026-12-26_video-kesin-donus-vergi-istisnasi/reel.mp4 --kapak 6.9 --bv 3600k. Süre 28,6 sn, dosya 10,8 MB, sığmama uyarısı yok. spec.json yalnızca içerik kaydıdır; render.js ile üretilmedi.
 - [ ] Videoda ses olarak yalnızca üreticinin efekt sesleri var; seslendirme.md kullanıcının okuması için yazıldı, kayıt yapılmadı.
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---
 
@@ -303,6 +303,6 @@ Bu paylaşım genel bilgilendirme amaçlıdır; hukuki görüş veya tavsiye nit
 
 - [ ] Kanca metni videonun içeriğiyle örtüşüyor mu?
 
-**Durum:** ⏳ Onay bekliyor
+**Durum:** ✅ Onaylandı
 
 ---

@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "ictihat",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "Yargıtay Hukuk Genel Kurulu, E. 2022/766, K. 2023/975, 18.10.2023. UltraLaw karar deposu: https://mcp.ultralaw.ai/karar/yargitay:963026900?i=gfBV7XfkyH1_0xZvXoXLhR (künye depoda doğrulandı; 27.860 karakterlik metnin tamamı okundu: dava, cevap, ilk derece, istinaf, bozma, direnme, uyuşmazlık, gerekçe 1-27. paragraflar ve hüküm). Depodaki kaynak adresi: https://emsal.uyap.gov.tr/karar/963026900",
     "Yargıtay 2. Hukuk Dairesi, E. 2024/5965, K. 2025/3057, 25.03.2025. UltraLaw karar deposu: https://mcp.ultralaw.ai/karar/yargitay:1144429500?i=tF2Gq4l37RiENimloEob_c (künye depoda doğrulandı; 4.344 karakterlik metnin tamamı okundu; 3. paragrafta HGK kararına atıf var)",
@@ -35,5 +35,6 @@
     "Gerekçe: mahkemenin yalnızca kanundaki şartları incelemesi, tanıma için süre bulunmaması, hukuki yarar ve dürüstlük kuralının ikincil niteliği.",
     "Hüküm ve notlar: direnme kararının oy çokluğuyla bozulması, MÖHUK madde 59, eda hükmü için tenfiz şartları ve 2. Hukuk Dairesinin 25.03.2025 tarihli kararı.",
     "Künye: Yargıtay Hukuk Genel Kurulu, E. 2022/766, K. 2023/975, 18.10.2023; ilgili kurallar ve genel bilgilendirme notu."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
 }
