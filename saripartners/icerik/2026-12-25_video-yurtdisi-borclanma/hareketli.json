@@ -29,7 +29,7 @@
       "aralik": 1.35,
       "soru": "Ama **dikkat.**",
       "kartlar": [
-        {"ikon": "takvim", "baslik": "2027 asgari ücreti henüz açıklanmadı.", "aciklama": "Artınca en düşük tutar da artar."},
+        {"ikon": "takvim", "baslik": "2027'de en düşük günlük tutar artıyor.", "aciklama": "Açıklanan asgari ücrete göre 495,45 TL'den 644,49 TL'ye."},
         {"ikon": "saat", "baslik": "Borç üç ay içinde ödenir.", "aciklama": "Süre tebliğ tarihinden başlar."},
         {"ikon": "ev", "baslik": "Aylık için kesin dönüş şarttır."}
       ]

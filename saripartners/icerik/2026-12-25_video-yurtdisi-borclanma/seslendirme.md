@@ -18,7 +18,7 @@ Her gün için kazancın yüzde kırk beşi ödenir. Alt sınır asgari ücrete 
 
 Zaman: 15,0 – 21,2 sn (süre 6,2 sn). Metin: 12 kelime, yaklaşık 5,2 sn.
 
-Ama dikkat. Yeni asgari ücret henüz açıklanmadı. Aylık için kesin dönüş şarttır.
+Ama dikkat. Yeni asgari ücretle en düşük tutar artıyor. Aylık için kesin dönüş şarttır.
 
 ## Sahne 4: Yapılacaklar ve kaynak
 

@@ -1,0 +1,49 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "2027 asgari ücreti açıklandı. Yurt dışı borçlanma tutarı değişir mi?",
+      "buyuk": "Günlük tutar\n**ARTIYOR.**",
+      "sonra": "Açıklanan rakama göre en düşük günlük tutar 495,45 TL'den 644,49 TL'ye çıkıyor."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Hesap nasıl yapılır?",
+      "cevaplar": [
+        {
+          "baslik": "Her gün için kazancın yüzde 45'i ödenir.",
+          "aciklama": "Kazancın alt sınırı, brüt asgari ücretin otuzda biridir."
+        },
+        {
+          "baslik": "2026: günde en az 495,45 TL.",
+          "aciklama": "Brüt 33.030 TL üzerinden."
+        },
+        {
+          "baslik": "2027: günde en az 644,49 TL.",
+          "aciklama": "Açıklanan brüt 42.966 TL üzerinden."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Bilmeniz gerekenler:",
+      "maddeler": [
+        {
+          "baslik": "Başvuru tarihi esas alınır.",
+          "aciklama": "Kanuna göre tutar, başvuru tarihindeki alt sınıra göre hesaplanır."
+        },
+        {
+          "baslik": "Borç üç ay içinde ödenir.",
+          "aciklama": "Süre tebliğ tarihinden başlar. Ödenmezse yeniden başvuru gerekir."
+        },
+        {
+          "baslik": "Aylık için kesin dönüş şarttır.",
+          "aciklama": "Borcun tamamı da ödenmiş olmalıdır."
+        }
+      ],
+      "kaynak": "Kaynak: 3201 sayılı Kanun m. 4 ve 6. 5510 sayılı Kanun m. 82. 2027 asgari ücreti Bakanlık açıklamasına dayanır; karar henüz Resmî Gazete'de yayımlanmadı. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tarih": "2026-12-22",
+  "saat": "acil",
+  "tur": "acil",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "OKUNDU (mevzuat.gov.tr metni, 20.12.2026): 3201 sayılı Kanun m. 4 f. 1 (borç tutarı, başvuru tarihindeki 5510 m. 82'deki prime esas asgari ve azami günlük kazanç arasında seçilecek günlük kazancın %45'idir; borç tebliğden itibaren üç ay içinde ödenir) ve m. 6/A (kesin dönüş, borcun tamamının ödenmesi, yazılı istek).",
+    "OKUNDU: 5510 sayılı Kanun m. 82 f. 1 (günlük kazancın alt sınırı asgari ücretin otuzda biridir).",
+    "HABER (resmî metin okunmadı): 2027 asgari ücreti net 36.521 TL, brüt 42.966 TL (bazı kaynaklarda 42.965,88 TL), günlük brüt 1.432,20 TL; Bakan açıklaması 22.12.2026. https://www.ntv.com.tr/ntvpara/4-saat-surdu-asgari-ucrette-ucuncu-toplanti-sona-erdi-1756748 ; https://www.cnbce.com/haberler/2027-asgari-ucretinin-detaylari-belli-oldu-iste-isverene-yuku-ve-calisan-kesintisi-h44626"
+  ],
+  "dogrulanacak": [
+    "2027 brüt asgari ücreti haberlere dayanıyor; komisyon kararı henüz Resmî Gazete'de yayımlanmadı. Bir kaynak brütü 42.939 TL veriyor. 644,49 TL, 1.432,20 x 0,45 hesabıdır.",
+    "495,45 TL, 33.030 / 30 x 0,45 hesabıdır; SGK'nın ilan ettiği tutarla karşılaştırılmadı.",
+    "3201 m. 4, alt sınırı farklı belirleme yetkisini Cumhurbaşkanına verir; yürürlükte böyle bir karar olup olmadığına bakılmadı. Varsa iki tutar da değişir.",
+    "'Başvuru tarihi esas alınır.' kanun metnidir. 31.12.2026'ya kadar yapılan başvurunun 2026 tutarıyla hesaplanacağı sonucu gönderide açıkça yazılmadı; 'yıl bitmeden başvurun' çağrısı yapılmadı.",
+    "Hollanda'dan başvuru usulü okunmadı.",
+    "Felemenkçe özet Felemenkçe bilen biri tarafından okunmalı."
+  ],
+  "alt_text": [
+    "Kapak: '2027 asgari ücreti açıklandı. Yurt dışı borçlanma tutarı değişir mi?' sorusu ve büyük harflerle 'Günlük tutar ARTIYOR.' Altında 495,45 TL'den 644,49 TL'ye çıktığı bilgisi.",
+    "Hesap: her gün için kazancın yüzde 45'i; 2026'da günde en az 495,45 TL, 2027'de günde en az 644,49 TL.",
+    "Bilmeniz gerekenler: başvuru tarihi esas alınır, borç üç ay içinde ödenir, aylık için kesin dönüş şarttır. Altta kaynak ve yasal not."
+  ]
+}

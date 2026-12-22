@@ -3,10 +3,10 @@
   "saat": "20:30",
   "tur": "hollanda",
   "format": "reel",
-  "durum": "onaylandi",
-  "hukukcu_onayi": true,
+  "durum": "taslak",
+  "hukukcu_onayi": false,
   "alt_text": [
-    "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Bu süreler Türkiye'de emekliliğime sayılır mı?' sorusu, 'Hayır, sayılmaz.' ve 'Borçlanınca sayılır.' şıkları, üçten geriye sayım ve damga gibi inen 'Borçlanınca SAYILIR.' cevabı. İkinci sahne: belge, terazi ve takvim simgeleriyle üç adımlı akış; her gün için seçilen kazancın yüzde 45'i ödenir, alt sınır asgari ücrete bağlıdır, hesapta başvuru tarihi esas alınır. Üçüncü sahne: 2027 asgari ücretinin henüz açıklanmadığını, borcun üç ay içinde ödeneceğini ve aylık için kesin dönüşün şart olduğunu gösteren üç uyarı kartı. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
+    "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Bu süreler Türkiye'de emekliliğime sayılır mı?' sorusu, 'Hayır, sayılmaz.' ve 'Borçlanınca sayılır.' şıkları, üçten geriye sayım ve damga gibi inen 'Borçlanınca SAYILIR.' cevabı. İkinci sahne: belge, terazi ve takvim simgeleriyle üç adımlı akış; her gün için seçilen kazancın yüzde 45'i ödenir, alt sınır asgari ücrete bağlıdır, hesapta başvuru tarihi esas alınır. Üçüncü sahne: 2027'de en düşük günlük tutarın arttığını, borcun üç ay içinde ödeneceğini ve aylık için kesin dönüşün şart olduğunu gösteren üç uyarı kartı. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
   ],
   "kaynaklar": [
     "OKUNDU (mevzuat.gov.tr'den 20.12.2026'da indirilmiş güncel metin; https://www.mevzuat.gov.tr/mevzuatmetin/1.5.3201.pdf): 3201 sayılı Yurt Dışında Bulunan Türk Vatandaşlarının Yurt Dışında Geçen Sürelerinin Sosyal Güvenlikleri Bakımından Değerlendirilmesi Hakkında Kanun. Dayanılan hükümler: m. 1 (Değişik: 10/9/2014-6552/28 md.; Türk vatandaşları ile doğumla Türk vatandaşı olup çıkma izniyle vatandaşlığı kaybedenlerin, on sekiz yaşını doldurduktan sonra Türk vatandaşı olarak yurt dışında geçen ve belgelendirilen sigortalılık süreleri, bu sürelerin arasında veya sonunda her birinde bir yıla kadar olan işsizlik süreleri ve ev kadını olarak geçen süreleri, istekleri hâlinde değerlendirilir), m. 3 (Değişik: 17/7/2019-7186/8 md.; Sosyal Güvenlik Kurumuna müracaat), m. 4 f. 1 (borçlanılacak her gün için tutar, başvuru tarihindeki prime esas asgari ve azami günlük kazanç arasında seçilecek günlük kazancın yüzde 45'idir; alt sınırı farklı belirlemeye Cumhurbaşkanı yetkilidir; borç tebliğden itibaren üç ay içinde ödenir; ödenmezse yeniden başvuru şartı aranır), m. 4 f. 3 (yurt dışında iken borçlanma isteğinde bulunacaklar), m. 6/A (aylık tahsisi için yurda kesin dönülmüş olması, borcun tamamının ödenmiş olması ve sonrasında yazılı istekte bulunulması şarttır).",
@@ -15,7 +15,7 @@
     "Haber kaynağı kullanılmadı. Gündem bağlantısı (borçlanma tutarının asgari ücrete bağlı olması) yalnızca 3201 m. 4 ile 5510 m. 82'nin birlikte okunmasından çıkarıldı; rakam ve tahmin yazılmadı."
   ],
   "dogrulanacak": [
-    "'2027 asgari ücreti henüz açıklanmadı.' cümlesi 20.12.2026 tarihli görev bilgisine dayanır; kanun metninden çıkmaz. Yayın gününde asgari ücret açıklanmışsa bu cümle slayttan, açıklamadan ve videodan çıkarılmalı ya da güncellenmelidir. Tutar ve tahmin yazılmadı.",
+    "22.12.2026: asgari ücret açıklandığı için 'henüz açıklanmadı' kartı '2027'de en düşük günlük tutar artıyor.' olarak değişti; onay sıfırlandı. Rakamlar haberlere dayanır, karar Resmî Gazete'de yayımlanmadı.",
     "3201 m. 4 f. 1, borçlanma tutarına esas alt sınırı prime esas asgari günlük kazancın üstünde belirleme yetkisini Cumhurbaşkanına verir. Bu yetkiyle çıkarılmış ve yürürlükte olan bir karar bulunup bulunmadığı kontrol edilmedi. Varsa 'Alt sınır asgari ücrete bağlıdır.' ve 'Asgari ücret artınca en düşük tutar da artar.' cümleleri gözden geçirilmelidir.",
     "'Asgari ücret artınca en düşük tutar da artar.' cümlesi, 3201 m. 4 (başvuru tarihindeki alt sınırın yüzde 45'i) ile 5510 m. 82'nin (alt sınır asgari ücretin otuzda biri) birlikte okunmasından çıkarılmış bir sonuçtur; tek bir maddede bu sözlerle yazmaz. Yeni asgari ücretin hangi tarihten itibaren başvurulara uygulanacağı yazılmadı. 'Yıl bitmeden başvuru' yönünde bir çağrı bilerek yapılmadı.",
     "Hollanda'dan başvurunun nasıl yapıldığı (e-Devlet, posta, sosyal güvenlik müşavirliği ya da ataşelik, istenen belgeler, Hollanda kurumundan alınacak hizmet belgesi) kanun metninde yok; yönetmelik ve SGK uygulaması okunmadı. Bu yüzden yalnızca 'Sosyal Güvenlik Kurumuna başvurun.' ve m. 4 f. 3'e dayanan 'yurt dışındayken de borçlanma isteğinde bulunulabilir' bilgisi yazıldı. Avukat güncel usulü teyit etmeli.",
@@ -29,7 +29,6 @@
     "Video hareketli grafik olarak üretildi: node render/hareketli.js icerik/2026-12-25_video-yurtdisi-borclanma/hareketli.json icerik/2026-12-25_video-yurtdisi-borclanma/reel.mp4 --kapak 6.9 --bv 3600k. Süre 28,6 sn, dosya 10,8 MB, sığmama uyarısı yok. spec.json yalnızca içerik kaydıdır; render.js ile üretilmedi.",
     "Videoda ses olarak yalnızca üreticinin efekt sesleri var; seslendirme.md kullanıcının okuması için yazıldı, kayıt yapılmadı. Seslendirmede 'yeni asgari ücret' denir; ekranda '2027 asgari ücreti' yazar."
   ],
-  "senaryo": "Hollanda'da yıllarca çalıştınız. Bu süreler Türkiye'de emekliliğinize sayılır mı? Borçlanınca sayılır. Her gün için kazancın yüzde kırk beşi ödenir. Alt sınır asgari ücrete bağlıdır. Başvuru tarihi esas alınır. Ama dikkat. Yeni asgari ücret henüz açıklanmadı. Aylık için kesin dönüş şarttır. Sürelerinizi belgeleyin. Sosyal Güvenlik Kurumuna başvurun. Yurt dışındayken de istekte bulunabilirsiniz.",
-  "not": "Hareketli sürüm; 21 Aralık kaydırmalı gönderisinin konusunu işler.",
-  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
+  "senaryo": "Hollanda'da yıllarca çalıştınız. Bu süreler Türkiye'de emekliliğinize sayılır mı? Borçlanınca sayılır. Her gün için kazancın yüzde kırk beşi ödenir. Alt sınır asgari ücrete bağlıdır. Başvuru tarihi esas alınır. Ama dikkat. Yeni asgari ücretle en düşük tutar artıyor. Aylık için kesin dönüş şarttır. Sürelerinizi belgeleyin. Sosyal Güvenlik Kurumuna başvurun. Yurt dışındayken de istekte bulunabilirsiniz.",
+  "not": "Hareketli sürüm; 21 Aralık kaydırmalı gönderisinin konusunu işler."
 }
