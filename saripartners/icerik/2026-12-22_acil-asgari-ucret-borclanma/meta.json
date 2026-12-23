@@ -3,8 +3,8 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "OKUNDU (mevzuat.gov.tr metni, 20.12.2026): 3201 sayılı Kanun m. 4 f. 1 (borç tutarı, başvuru tarihindeki 5510 m. 82'deki prime esas asgari ve azami günlük kazanç arasında seçilecek günlük kazancın %45'idir; borç tebliğden itibaren üç ay içinde ödenir) ve m. 6/A (kesin dönüş, borcun tamamının ödenmesi, yazılı istek).",
     "OKUNDU: 5510 sayılı Kanun m. 82 f. 1 (günlük kazancın alt sınırı asgari ücretin otuzda biridir).",
@@ -22,5 +22,6 @@
     "Kapak: '2027 asgari ücreti açıklandı. Yurt dışı borçlanma tutarı değişir mi?' sorusu ve büyük harflerle 'Günlük tutar ARTIYOR.' Altında 495,45 TL'den 644,49 TL'ye çıktığı bilgisi.",
     "Hesap: her gün için kazancın yüzde 45'i; 2026'da günde en az 495,45 TL, 2027'de günde en az 644,49 TL.",
     "Bilmeniz gerekenler: başvuru tarihi esas alınır, borç üç ay içinde ödenir, aylık için kesin dönüş şarttır. Altta kaynak ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (\"Uygun\"), 23.12.2026"
 }
