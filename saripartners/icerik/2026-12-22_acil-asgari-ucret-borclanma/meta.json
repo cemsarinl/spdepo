@@ -3,7 +3,7 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "kaynaklar": [
     "OKUNDU (mevzuat.gov.tr metni, 20.12.2026): 3201 sayılı Kanun m. 4 f. 1 (borç tutarı, başvuru tarihindeki 5510 m. 82'deki prime esas asgari ve azami günlük kazanç arasında seçilecek günlük kazancın %45'idir; borç tebliğden itibaren üç ay içinde ödenir) ve m. 6/A (kesin dönüş, borcun tamamının ödenmesi, yazılı istek).",
@@ -23,5 +23,8 @@
     "Hesap: her gün için kazancın yüzde 45'i; 2026'da günde en az 495,45 TL, 2027'de günde en az 644,49 TL.",
     "Bilmeniz gerekenler: başvuru tarihi esas alınır, borç üç ay içinde ödenir, aylık için kesin dönüş şarttır. Altta kaynak ve yasal not."
   ],
-  "onay": "Kullanıcı onayı (\"Uygun\"), 23.12.2026"
+  "onay": "Kullanıcı onayı (\"Uygun\"), 23.12.2026",
+  "medya_id": "18085437611452969",
+  "permalink": "https://www.instagram.com/p/DhSCZX0kRyu/",
+  "yayin_zamani": "2026-12-23T06:58:02+0000"
 }
