@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "hollanda",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Bu süreler Türkiye'de emekliliğime sayılır mı?' sorusu, 'Hayır, sayılmaz.' ve 'Borçlanınca sayılır.' şıkları, üçten geriye sayım ve damga gibi inen 'Borçlanınca SAYILIR.' cevabı. İkinci sahne: belge, terazi ve takvim simgeleriyle üç adımlı akış; her gün için seçilen kazancın yüzde 45'i ödenir, alt sınır asgari ücrete bağlıdır, hesapta başvuru tarihi esas alınır. Üçüncü sahne: 2027'de en düşük günlük tutarın arttığını, borcun üç ay içinde ödeneceğini ve aylık için kesin dönüşün şart olduğunu gösteren üç uyarı kartı. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
@@ -31,5 +31,8 @@
   ],
   "senaryo": "Hollanda'da yıllarca çalıştınız. Bu süreler Türkiye'de emekliliğinize sayılır mı? Borçlanınca sayılır. Her gün için kazancın yüzde kırk beşi ödenir. Alt sınır asgari ücrete bağlıdır. Başvuru tarihi esas alınır. Ama dikkat. Yeni asgari ücretle en düşük tutar artıyor. Aylık için kesin dönüş şarttır. Sürelerinizi belgeleyin. Sosyal Güvenlik Kurumuna başvurun. Yurt dışındayken de istekte bulunabilirsiniz.",
   "not": "Hareketli sürüm; 21 Aralık kaydırmalı gönderisinin konusunu işler.",
-  "onay": "Kullanıcı onayı (güncellenen sürüm, \"Uygun\"), 23.12.2026"
+  "onay": "Kullanıcı onayı (güncellenen sürüm, \"Uygun\"), 23.12.2026",
+  "medya_id": "17919995712570702",
+  "permalink": "https://www.instagram.com/reel/DhYUIBrswVz/",
+  "yayin_zamani": "2026-12-25T17:28:49+0000"
 }
