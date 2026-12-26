@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "hollanda",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "alt_text": [
     "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Türkiye'ye kesin dönüş yapıyorum. Hollanda'daki gelirim Türkiye'de vergilenir mi?' sorusu, 'Evet, vergilenir.' ve 'Şartlar varsa hayır.' şıkları, geriye sayım ve damga gibi inen 'Şartlar varsa 20 YIL İSTİSNA.' cevabı. İkinci sahne: takvim, ev ve belge simgeleriyle üç adımlı akış; şart önceki son üç takvim yılıdır, önceki kira geliri mükellefiyeti engel değildir, bu gelirler için yıllık beyanname verilmez. Üçüncü sahne: Türkiye'de elde edilen gelirin kapsam dışı olduğunu, yurt dışında ödenen verginin mahsup edilmediğini ve şartlar yoksa vergi ziyaı doğduğunu gösteren üç uyarı kartı. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
@@ -35,5 +35,8 @@
   ],
   "senaryo": "Türkiye'ye kesin dönüş yapıyorsunuz. Hollanda'daki geliriniz Türkiye'de vergilenir mi? Şartlar varsa yirmi yıl gelir vergisinden müstesnadır. Önceki son üç takvim yılında Türkiye'de ikametgahınız ve vergi mükellefiyetiniz bulunmamalı. Önceki kira geliri mükellefiyeti engel değildir. Ama dikkat. Türkiye'de elde edilen gelir kapsam dışıdır. Yurt dışında ödenen vergi mahsup edilmez. Yerleşme tarihinizi belirleyin. Yerleştiğiniz yılın sonuna kadar vergi dairesinden istisna belgesi alın.",
   "not": "Hareketli sürüm; 23 Aralık kaydırmalı gönderisinin konusunu işler.",
-  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026",
+  "medya_id": "18087188231551624",
+  "permalink": "https://www.instagram.com/reel/Dha5Bo9ho7e/",
+  "yayin_zamani": "2026-12-26T17:29:46+0000"
 }
