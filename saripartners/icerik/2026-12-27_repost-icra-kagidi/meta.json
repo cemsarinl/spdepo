@@ -3,7 +3,7 @@
   "saat": "20:30",
   "tur": "repost",
   "format": "reel",
-  "durum": "onaylandi",
+  "durum": "yayinlandi",
   "hukukcu_onayi": true,
   "kanca": "İcra kağıdı geldi\\n*borcun yok mu?*",
   "kaynak_medya_id": "18098200181286027",
@@ -15,5 +15,8 @@
   "dogrulanacak": [
     "Kanca metni videonun içeriğiyle örtüşüyor mu?"
   ],
-  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026"
+  "onay": "Kullanıcı onayı (haftalık paket), 20.12.2026",
+  "medya_id": "18107627096532830",
+  "permalink": "https://www.instagram.com/reel/DhddsoBqnHu/",
+  "yayin_zamani": "2026-12-27T17:28:43+0000"
 }
