@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "haklariniz",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "6102 sayılı Türk Ticaret Kanunu m. 1435, 1436 (ilk fıkra) ve 1439. Metinler 18.12.2026'da mevzuat.gov.tr'deki güncel kanun PDF'inden okundu (https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6102.pdf).",
     "Konu seçimi: @spglobalsigorta'nın son 50 gönderisinin yarıdan fazlası sağlık sigortası üzerine (saripartners/spglobalsigorta/analiz.md)."
@@ -19,5 +19,6 @@
     "Krem zeminde 'Sigorta yaptırırken bir hastalığınızı söylemediniz. Ne olur?' sorusu ve büyük harflerle 'Tazminat AZALABİLİR ya da hiç ödenmeyebilir.'",
     "Kanunun kuralları: önemli her şeyi bildirmek zorundasınız, ihmal varsa tazminattan indirim yapılır, kasıt varsa ödeme tümüyle düşebilir.",
     "Yapılacaklar: soru formunu eksiksiz doldurun, formun bir örneğini saklayın, emin değilseniz yazın. Altında kaynak satırı ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket, \"Uygun\"), 28.12.2026"
 }

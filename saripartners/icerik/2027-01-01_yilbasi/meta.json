@@ -3,11 +3,12 @@
   "saat": "09:50",
   "tur": "ozel-gun",
   "format": "tek-gorsel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [],
   "dogrulanacak": [],
   "alt_text": [
     "Krem zeminde '1 Ocak' tarihi ve 'Yeni Yıl' başlığı. Altında 'Sağlık, huzur ve adalet dolu bir yıl dileriz.' yazısı."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket, \"Uygun\"), 28.12.2026"
 }

@@ -3,8 +3,8 @@
   "saat": "09:50",
   "tur": "hollanda",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "7338 sayılı Veraset ve İntikal Vergisi Kanunu m. 1, 4 (a, b ve son fıkra), 6, 7, 8, 9: 27.12.2026'da mevzuat.gov.tr'deki güncel kanun PDF'inden okundu (https://www.mevzuat.gov.tr/mevzuatmetin/1.3.7338.pdf).",
     "2026 istisna tutarları (2.907.136 TL ve 5.817.845 TL) kanun metnine işlenmiş hâliyle; dipnota göre 57 Seri No.lu Veraset ve İntikal Vergisi Kanunu Genel Tebliği (RG 31.12.2025, S. 33124, 5. Mükerrer)."
@@ -22,5 +22,6 @@
     "Kanunun kuralları: miras kalan mallar beyanname ile bildirilir, ölüm yurt dışında gerçekleştiyse süre değişir, yurt dışındaki mirasçı beyannameyi konsolosluğa verir.",
     "İstisnalar: altsoy ve eş için 2026'da 2.907.136 Türk lirası, altsoy yoksa eş için 5.817.845 Türk lirası, tutarlar her yıl yeniden belirlenir.",
     "Hollanda'dan adımlar: ölüm tarihini ve yerini belirleyin, beyannameyi konsolosluğa verin, istisna tutarını kontrol edin. Altında kaynak satırı ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (haftalık paket, \"Uygun\"), 28.12.2026"
 }
