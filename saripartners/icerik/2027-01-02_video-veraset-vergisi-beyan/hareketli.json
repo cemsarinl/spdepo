@@ -1,0 +1,77 @@
+{
+  "seri": "hollanda",
+  "sahneler": [
+    {
+      "tip": "karar",
+      "sure": 7.6,
+      "punto": 62,
+      "ust": "Türkiye'de miras kaldı. Hollanda'da yaşıyorum.",
+      "soru": "Vergi beyanı için **sürem** ne kadar?",
+      "secenekler": [
+        "Bir ay.",
+        "Altı ay."
+      ],
+      "dogru": 1,
+      "damga": "**ALTI AY.**",
+      "alt": "Ölüm Türkiye'de gerçekleştiyse ve mirasçı **yurt dışındaysa.**"
+    },
+    {
+      "tip": "akis",
+      "sure": 7.4,
+      "aralik": 1.7,
+      "soru": "Kanun ne **diyor?**",
+      "adimlar": [
+        {
+          "ikon": "belge",
+          "baslik": "Miras kalan mallar beyanname ile bildirilir."
+        },
+        {
+          "ikon": "takvim",
+          "baslik": "Ölüm yurt dışındaysa süre değişir.",
+          "aciklama": "Dört, altı ya da sekiz ay."
+        },
+        {
+          "ikon": "ev",
+          "baslik": "Yurt dışındaki mirasçı beyannameyi konsolosluğa verir."
+        }
+      ]
+    },
+    {
+      "tip": "uyarilar",
+      "sure": 6.2,
+      "aralik": 1.35,
+      "soru": "Her mirasta vergi **çıkmaz.**",
+      "kartlar": [
+        {
+          "ikon": "kalkan",
+          "baslik": "Altsoy ve eş için istisna vardır."
+        },
+        {
+          "ikon": "terazi",
+          "baslik": "2026'da kişi başına 2.907.136 Türk lirası."
+        },
+        {
+          "ikon": "takvim",
+          "baslik": "Tutarlar her yıl yeniden belirlenir."
+        }
+      ]
+    },
+    {
+      "tip": "kontrol",
+      "sure": 7.4,
+      "soru": "Ne **yapmalı?**",
+      "maddeler": [
+        {
+          "baslik": "Ölüm tarihini ve yerini belirleyin.",
+          "aciklama": "Süre ölüm tarihinden başlar."
+        },
+        {
+          "baslik": "Beyannameyi konsolosluğa verin.",
+          "aciklama": "Mirasçılar ayrı ayrı ya da birlikte verebilir."
+        }
+      ],
+      "kapanis": "Kaydedin.",
+      "kaynak": "Kaynak: 7338 sayılı Veraset ve İntikal Vergisi Kanunu m. 1, 4, 7, 8 ve 9. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}

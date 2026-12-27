@@ -1,0 +1,20 @@
+{
+  "tarih": "2027-01-02",
+  "saat": "20:30",
+  "tur": "hollanda",
+  "format": "reel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "30 Aralık kaydırmalı gönderisiyle aynı: 7338 sayılı Kanun m. 1, 4, 7, 8, 9 (mevzuat.gov.tr PDF, 27.12.2026)."
+  ],
+  "dogrulanacak": [
+    "2027 istisna tutarları yayımlanırsa üçüncü sahnedeki 2026 rakamı güncellenmeli; güncellenirse onay sıfırlanır.",
+    "30 Aralık gönderisindeki doğrulama notları bu video için de geçerlidir."
+  ],
+  "alt_text": [
+    "Antrasit zeminde altın vurgulu, dört sahneli hareketli video. Birinci sahne: 'Türkiye'de miras kaldı. Hollanda'da yaşıyorum. Vergi beyanı için sürem ne kadar?' sorusu, 'Bir ay.' ve 'Altı ay.' şıkları ve 'ALTI AY.' cevabı. İkinci sahne: beyanname, süreler ve konsolosluk adımları. Üçüncü sahne: altsoy ve eş için istisnayı gösteren üç kart. Dördüncü sahne: yapılacaklar listesi, 'Kaydedin.' düğmesi ve kaynak satırı."
+  ],
+  "senaryo": "Türkiye'de miras kaldı, siz Hollanda'dasınız. Vergi beyanı için süreniz ne kadar? Ölüm Türkiye'de gerçekleştiyse altı ay. Miras kalan mallar beyanname ile bildirilir. Ölüm yurt dışındaysa süre değişir. Beyanname konsolosluğa verilir. Her mirasta vergi çıkmaz. Altsoy ve eş için istisna vardır. Tutarlar her yıl yeniden belirlenir. Ölüm tarihini ve yerini belirleyin. Beyannameyi konsolosluğa verin.",
+  "not": "Hareketli sürüm; 30 Aralık kaydırmalı gönderisinin konusunu işler."
+}

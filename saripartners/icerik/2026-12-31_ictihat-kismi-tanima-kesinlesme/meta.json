@@ -1,0 +1,27 @@
+{
+  "tarih": "2026-12-31",
+  "saat": "09:50",
+  "tur": "ictihat",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "Yargıtay 2. Hukuk Dairesi, 2023/6865 E., 2023/5009 K., 01.11.2023: künye UltraLaw deposunda doğrulandı, kararın tam metni 27.12.2026'da okundu (https://mcp.ultralaw.ai/karar/yargitay:984493400). Akıbet: onama, oy birliği.",
+    "5718 sayılı MÖHUK m. 50, 53 ve 56: daha önce indirilen mevzuat.gov.tr kanun PDF'inden okundu."
+  ],
+  "dogrulanacak": [
+    "Karar metninde çocukların adları ve bir adres anonimleştirilmemiş hâlde geçiyor; gönderide hiçbiri kullanılmadı.",
+    "Yargıtay'ın kendi gerekçesi kısadır; 'Uygulama' slaytındaki ilk üç madde kararın gerekçesi değil, kanun metninden benim çıkardığım notlardır ve öyle sunulmuştur.",
+    "Karar m. 53 ve 56'yı 'İlgili Hukuk' bölümünde saymıyor (50, 52, 54, 58 sayılı); künye slaytındaki madde listesi benim eklememi içeriyor.",
+    "İlk derece gerekçesi hem 'kesinleştiği ispat edilemedi' hem 'ilamla kaldırıldı' diyor; gönderi ikisini de aktarıyor.",
+    "m. 54 ve 58 metinleri bu oturumda yeniden okunmadı."
+  ],
+  "alt_text": [
+    "Antrasit zeminde İçtihat Notu kapağı: 'Hollanda kararının kesinleşen bölümü tanındı, kesinleşmeyen bölümü tenfiz edilmedi.' Altında karar künyesi.",
+    "Olay: Hollanda mahkemesinin boşanma, velayet ve nafaka kararı için tanıma ve tenfiz istemi; davalının savunması.",
+    "İlk derece: boşanma hükmü 8 Ekim 2020'de kesinleşmiş, diğer hükümler istinaf edilmiş; boşanma tanınmış, tenfiz istemleri reddedilmiş.",
+    "İstinaf ve temyiz: Bölge Adliye Mahkemesi istinafı esastan reddetmiş, Yargıtay 2. Hukuk Dairesi oy birliğiyle onamış.",
+    "Uygulama notları: kısmi tenfiz, kesinleşme şartı, kesinleşmeyi gösteren onanmış belge, onamanın kısa gerekçeli olması.",
+    "Künye ve ilgili kurallar, altında yasal not."
+  ]
+}

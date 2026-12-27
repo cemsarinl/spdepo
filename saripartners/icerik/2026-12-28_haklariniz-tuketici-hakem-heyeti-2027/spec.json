@@ -1,0 +1,49 @@
+{
+  "format": "post",
+  "seri": "haklariniz",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "2027'de tüketici hakem heyetine hangi tutara kadar başvurulur?",
+      "buyuk": "**237.000 TL**\naltı.",
+      "sonra": "Yeni sınır 1 Ocak 2027'de uygulanmaya başlar."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Sınırın altında heyete başvuru zorunludur.",
+          "aciklama": "Sınırın üzerindeki uyuşmazlıklar için heyete başvurulamaz."
+        },
+        {
+          "baslik": "Heyetin kararı tarafları bağlar.",
+          "aciklama": "Karar, mahkeme ilamı gibi icraya konulabilir."
+        },
+        {
+          "baslik": "Karara iki hafta içinde itiraz edilebilir.",
+          "aciklama": "İtiraz tüketici mahkemesine yapılır ve icrayı kendiliğinden durdurmaz."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Ne yapmalı?",
+      "maddeler": [
+        {
+          "baslik": "Uyuşmazlığın değerini belirleyin.",
+          "aciklama": "Başvuru yolu bu değere göre değişir."
+        },
+        {
+          "baslik": "Yetkili heyete başvurun.",
+          "aciklama": "Yerleşim yerinizdeki ya da işlemin yapıldığı yerdeki heyet."
+        },
+        {
+          "baslik": "Tebliğ tarihini not edin.",
+          "aciklama": "İki haftalık itiraz süresi tebliğle başlar."
+        }
+      ],
+      "kaynak": "Kaynak: 6502 sayılı Tüketicinin Korunması Hakkında Kanun m. 68 ve 70. Parasal sınırların artırılmasına ilişkin Tebliğ (Resmî Gazete 25.12.2026, S. 33471)."
+    }
+  ]
+}

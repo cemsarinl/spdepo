@@ -1,0 +1,48 @@
+{
+  "format": "post",
+  "seri": "ictihat",
+  "tema": "koyu",
+  "etiket": "İçtihat Notu · Yargıtay 2. Hukuk Dairesi",
+  "slaytlar": [
+    {
+      "tip": "kapak",
+      "baslik": "Hollanda kararının kesinleşen bölümü tanındı,\n*kesinleşmeyen bölümü tenfiz edilmedi.*",
+      "alt": "Yargıtay 2. Hukuk Dairesi, E. 2023/6865, K. 2023/5009, T. 01.11.2023.",
+      "ipucu": "Kaydırın"
+    },
+    {
+      "tip": "metin",
+      "ust": "Olay",
+      "baslik": "Hollanda'da boşanma,\n*velayet ve nafaka*",
+      "govde": "Davacı, Hollanda'da Noord Holland Mahkemesinin verdiği kararın **tanınmasını ve tenfizini** istemiştir. Karar boşanmayı, ortak çocukların velayetini ve nafakayı düzenlemektedir.\n\nDavalı, karara karşı Hollanda'da kanun yoluna başvurulduğunu, velayete ilişkin ilk kararın **ortadan kalktığını** savunmuş ve davanın reddini istemiştir."
+    },
+    {
+      "tip": "metin",
+      "ust": "İlk derece",
+      "baslik": "Boşanma kesin,\n*kalanı değil*",
+      "govde": "Mahkeme, dosyadaki Hollanda mahkemesi yazısına dayanarak boşanma hükmünün **8 Ekim 2020**'de kesinleştiğini saptamıştır. Boşanma dışındaki hükümler istinaf edilmiştir.\n\nTaraflara kesinleşmiş, Türkçeye çevrilmiş ve **apostil şerhli** ilamları sunmaları için süre verilmiş, eksiklik giderilmemiştir. Boşanma hükmünün **tanınmasına**; velayet, nafaka ve kişisel ilişkiye ilişkin tenfiz istemlerinin **reddine** karar verilmiştir."
+    },
+    {
+      "tip": "metin",
+      "ust": "İstinaf ve temyiz",
+      "baslik": "Karar *onandı*",
+      "govde": "Bölge Adliye Mahkemesi, boşanma bölümünün kesinleştiği, nafaka ve velayet bölümlerinin kesinleşmediği gerekçesiyle davalının istinaf başvurusunu **esastan reddetmiştir**.\n\nYargıtay 2. Hukuk Dairesi, uyuşmazlığı boşanma hükmü yönünden tanıma şartlarının gerçekleşip gerçekleşmediği olarak nitelendirmiş ve kararı **oy birliğiyle onamıştır**. İstinafa başvurmayan davacının temyiz dilekçesi reddedilmiştir."
+    },
+    {
+      "tip": "liste",
+      "ust": "Uygulama",
+      "baslik": "Dosya için *notlar*",
+      "maddeler": [
+        "Yabancı ilamın bölümleri **ayrı ayrı** değerlendirilebilir. MÖHUK m. 56, ilamın kısmen tenfizine karar verilebileceğini öngörür.",
+        "Tenfiz için ilamın, verildiği devletin kanunlarına göre **kesinleşmiş** olması gerekir (m. 50).",
+        "Dilekçeye, kesinleşmeyi gösteren ve o ülke makamlarınca usulen onanmış **yazı veya belge** ile onanmış tercümesi eklenir (m. 53).",
+        "Onama **kısa gerekçelidir**. Daire, alt derece kararını usul ve kanuna uygun bulmakla yetinmiştir."
+      ]
+    },
+    {
+      "tip": "kapanis",
+      "baslik": "Künye",
+      "govde": "Yargıtay 2. Hukuk Dairesi, E. 2023/6865, K. 2023/5009, T. 01.11.2023. İlgili kurallar: 5718 sayılı MÖHUK m. 50, 52, 53, 54, 56 ve 58."
+    }
+  ]
+}

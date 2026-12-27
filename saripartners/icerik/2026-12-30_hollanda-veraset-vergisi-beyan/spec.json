@@ -1,0 +1,64 @@
+{
+  "format": "post",
+  "seri": "hollanda",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Türkiye'de miras kaldı. Hollanda'da yaşıyorum. Vergi beyanı için ne kadar sürem var?",
+      "buyuk": "**ALTI AY.**",
+      "sonra": "Ölüm Türkiye'de gerçekleştiyse ve mirasçı yurt dışındaysa süre, ölüm tarihini izleyen altı aydır."
+    },
+    {
+      "tip": "cevap",
+      "soru": "Kanun ne diyor?",
+      "cevaplar": [
+        {
+          "baslik": "Miras kalan mallar beyanname ile bildirilir.",
+          "aciklama": "Mirasçı yurt dışında yaşasa da Türkiye'deki mallar kapsamdadır."
+        },
+        {
+          "baslik": "Ölüm yurt dışındaysa süre değişir.",
+          "aciklama": "Mirasçı aynı ülkedeyse dört, Türkiye'deyse altı, başka ülkedeyse sekiz ay."
+        },
+        {
+          "baslik": "Beyanname konsolosluğa verilir."
+        }
+      ]
+    },
+    {
+      "tip": "cevap",
+      "soru": "Her mirasta vergi çıkar mı?",
+      "cevaplar": [
+        {
+          "baslik": "Altsoy ve eş için istisna vardır.",
+          "aciklama": "2026'da her birinin miras payının 2.907.136 Türk lirası vergi dışıdır."
+        },
+        {
+          "baslik": "Altsoy yoksa eşin istisnası 5.817.845 Türk lirasıdır."
+        },
+        {
+          "baslik": "Tutarlar her yıl yeniden belirlenir.",
+          "aciklama": "Ev eşyası ve ölenin kişisel eşyası ayrıca vergi dışıdır."
+        }
+      ]
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Hollanda'dan adım adım:",
+      "maddeler": [
+        {
+          "baslik": "Ölüm tarihini ve yerini belirleyin.",
+          "aciklama": "Süre ölüm tarihinden başlar; uzunluğu ölüm yerine ve sizin bulunduğunuz ülkeye bağlıdır."
+        },
+        {
+          "baslik": "Beyannameyi konsolosluğa verin.",
+          "aciklama": "Mirasçılar ayrı ayrı ya da birlikte verebilir."
+        },
+        {
+          "baslik": "İstisna tutarını o yılın tebliğinden kontrol edin."
+        }
+      ],
+      "kaynak": "Kaynak: 7338 sayılı Veraset ve İntikal Vergisi Kanunu m. 1, 4, 7, 8 ve 9. Hollanda tarafı için yerel uzmana danışın."
+    }
+  ]
+}
