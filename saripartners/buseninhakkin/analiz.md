@@ -1,6 +1,6 @@
-# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 20 Aralık 2026)
+# @buseninhakkin: yorum ve ilgi analizi (ilk analiz 24 Kasım 2026, son güncelleme 27 Aralık 2026)
 
-Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında. Bu dosya 13 Aralık 2026'da yenilendi (45 gönderi); aşağıdaki ilk üç tablo ve çıkarımlar 6 Aralık çekimine göredir, değişenler "13 Aralık 2026 güncellemesi" bölümündedir. Dosya 20 Aralık 2026'da yeniden yenilendi (46 gönderi); bu haftanın değişimi "20 Aralık 2026 güncellemesi" bölümündedir.
+Veri: Instagram Business Discovery, 6 Aralık 2026 çekimi. 44 gönderi, 16.466 takipçi, toplam 12,58 milyon izlenme, 14.190 beğeni, 603 yorum. Ham liste `gonderiler.json` dosyasında. Bu dosya 13 Aralık 2026'da yenilendi (45 gönderi); aşağıdaki ilk üç tablo ve çıkarımlar 6 Aralık çekimine göredir, değişenler "13 Aralık 2026 güncellemesi" bölümündedir. Dosya 20 Aralık 2026'da yeniden yenilendi (46 gönderi); o haftanın değişimi "20 Aralık 2026 güncellemesi" bölümündedir. Dosya 27 Aralık 2026'da yeniden yenilendi (47 gönderi); bu haftanın değişimi "27 Aralık 2026 güncellemesi" bölümündedir.
 
 **Sınır:** Yorum **metinleri** bu hafta da okunamadı. Hesap henüz sisteme bağlı değil; mevcut erişim yalnızca @saripartners hesabına ait. Bu yüzden "insanlar ne soruyor" sorusu doğrudan cevaplanamıyor. Analiz; izlenme, beğeni ve yorum **sayılarına** ve gönderilerin **açıklama metinlerine** dayanıyor. Yorum metinleri için @buseninhakkin hesabının aynı sistem kullanıcısına varlık olarak eklenmesi ve anahtarın `instagram_manage_comments` izniyle yenilenmesi gerekir.
 
@@ -81,6 +81,56 @@ Durum sütunu 20 Aralık 2026 itibarıyladır.
 | 18 | İcra kağıdı geldi: ödeme emrinden sonraki adımlar (maaş, banka hesabı, itirazın sonucu) | 18 Aralık videosunun devamı; sayısı henüz düşük, bir hafta izlenecek | Bekliyor |
 | 19 | Türkiye'deki mirası Hollanda'dan almak: mirasçılık belgesi ve bankadaki para | Miras, izleyen başına en çok yorum getiren konu; Hollanda hattı | Bekliyor |
 | 20 | Türkiye'deki evin kira geliri ve Türkiye'de beyan | Yön güncellemesi (vergi); kira orta sırada | Bekliyor (vergi mevzuatı güncel metinden doğrulanmalı) |
+
+## 27 Aralık 2026 güncellemesi
+
+Veri: Business Discovery, 27 Aralık 2026 akşam çekimi (saat 20:50 civarı, Türkiye saati). `gonderiler.json` aynı alanlarla yenilendi. Çağrı 20 Aralık'takiyle aynıdır; `media.limit(100)` ile tek sayfada 47 gönderi geldi. Karşılaştırmalar 20 Aralık akşam çekimine göredir (yedi gün).
+
+- **Yorum metinleri hâlâ okunamıyor; yalnızca yorum sayıları var.** Bu hafta iki yol denendi: gönderinin yorum ucu ve Business Discovery içinde yorum alanı. İkisi de hata verdi (izin yok, alan desteklenmiyor). Bu haftaki 36 yeni yorumun soru mu, etiketleme mi olduğu bilinmiyor. Aşağıdaki çıkarımlar sayılara ve açıklama metinlerine dayanır.
+- **Takipçi: 18.896'dan 19.060'a çıktı (+164, yaklaşık yüzde 0,9).** Geçen hafta artış +315, ondan önceki hafta +2.115 idi. Hakaret videosunun getirdiği dalga yavaşlamayı sürdürüyor.
+- **20 Aralık'tan beri bir yeni video var: 25 Aralık, "Eşinden gizli kefil mi oldun? Hem iyi hem kötü bir haberim var."** Açıklaması, Türk Borçlar Kanunu m. 584'e göre evli kişinin eşinin yazılı rızası olmadan kefil olamayacağını anlatıyor ve "o yufka yürekli eşine gönder" çağrısıyla bitiyor. İki günde 1.538 izlenme ve 18 beğeni aldı; yorum yok. 18 Aralık icra videosu iki buçuk günde 2.270 izlenmedeydi; bu video ondan da yavaş başlamış görünüyor.
+- **18 Aralık icra videosu beklenen çıkışı yapmadı.** İkinci haftasında 2.270'ten 2.488 izlenmeye çıktı (+218). Beğeni 24'ten 26'ya çıktı; ilk yorumunu aldı (1). Dokuz günün sonunda 2026 medyanının (3.357) altındadır. Geçen hafta "bir hafta sonra yeniden bakılmalı" denmişti; sonuç budur.
+- **Haftanın büyümesi yine tek videodan geldi; hızı yarıya indi.** Sosyal medyada hakaret videosu 259.715'ten 273.280 izlenmeye (+13.565), 5.913'ten 6.239 beğeniye (+326) ve 317'den 350 yoruma (+33) çıktı. Geçen haftaki artış +28.257 izlenmeydi. Hesaptaki toplam izlenme artışının (+17.142) yüzde 79'u ve yorum artışının (36) 33'ü bu videodandır. 1.000 izlenmede yorum 1,28'e çıktı (geçen hafta 1,22).
+- **Hakaret videosu izlenme sıralamasında 16. sırada kaldı.** 15. sıradaki video 318.690 izlenmededir. İlk 10 değişmedi; eşik 545.757 izlenmedir. Video yorumda ve beğenide hesabın birincisi olmayı sürdürüyor.
+- **Araç hasarı videosu aynı hızda büyüyor:** 80.702'den 81.918'e (+1.216), beğeni 2.041'den 2.085'e (+44), yorum 28'den 29'a çıktı. Geçen haftaki artış +1.118 idi.
+- **Diğer 2026 videoları haftada 4-245 izlenme aldı.** Akran zorbalığı +245, WhatsApp delil +45, "iade yoktur" +42. 2023 ve 2024 videolarının tamamında toplam artış yaklaşık 215 izlenmedir.
+- **Toplamlar:** 47 gönderi, 12.872.401 izlenme (+17.142), 20.732 beğeni (+398), 959 yorum (+36). Hesabın `media_count` alanı 46 gösteriyor; liste 47 gönderi döndürdü.
+- **2026 dönüşü:** Eylül 2026'dan beri paylaşılan 11 videonun medyan izlenmesi 3.357'dir (geçen hafta 10 video için 3.500). İki video bu düzeyin çok üstündedir (273.280 ve 81.918); kalan dokuz video 1.538-4.309 arasındadır.
+
+### 20 Aralık'tan beri yayınlanan gönderiler
+
+| Tarih | Video | İzlenme | Beğeni | Yorum |
+|---|---|---|---|---|
+| 25.12 | Eşinden gizli kefil mi oldun? (kefalette eşin yazılı rızası) | 1.538 | 18 | 0 |
+
+Bu dönemde başka gönderi yok. 18 Aralık icra videosu geçen haftanın güncellemesinde sayılmıştı.
+
+### Son 30 günde en çok ilgi gören konular (28 Kasım - 27 Aralık)
+
+Bu aralıkta üç video yayınlandı. Eski videolar için izlenme artışı 6 Aralık çekimine göre hesaplandı (21 gün); 29 Kasım çekiminde izlenme alanı olmadığı için tam 30 günlük artış hesaplanamıyor.
+
+| Sıra | Konu | Video | İzlenme | Beğeni | Yorum |
+|---|---|---|---|---|---|
+| 1 | Sosyal medyada hakaret ve e-Tespit | 7 Aralık (yeni) | 273.280 | 6.239 | 350 |
+| 2 | Araç hasarı ve sigorta | 4 Kasım (6 Aralık'tan beri artış) | +4.551 | +160 | +1 |
+| 3 | İcra kağıdı ve itiraz | 18 Aralık (yeni) | 2.488 | 26 | 1 |
+| 4 | Kefalet ve eş rızası | 25 Aralık (yeni, iki günlük) | 1.538 | 18 | 0 |
+| 5 | Akran zorbalığı | 9 Kasım (6 Aralık'tan beri artış) | +931 | +24 | +1 |
+| 6 | WhatsApp mesajlarının delil değeri | 23 Kasım (6 Aralık'tan beri artış) | +835 | +9 | +1 |
+| 7 | Tüketici: "iade yoktur" yazısı | 16 Kasım (6 Aralık'tan beri artış) | +605 | +9 | +1 |
+
+- **İlgi tek konuda toplandı.** 6 Aralık'tan beri hesaba eklenen izlenmenin yaklaşık yüzde 95'i hakaret videosundandır (yaklaşık 288 binin 273.280'i). Bu dönemdeki 356 yeni yorumun 350'si de bu videodadır.
+- **İkinci konu sigortadır.** Araç hasarı videosu yayınından yedi hafta sonra hâlâ haftada binin üstünde izlenme alıyor. 2026'da yavaşlamadan büyüyen tek eski video budur.
+- **Borç konulu iki yeni video (icra kağıdı, kefalet) çıkış yapmadı.** İkisi de "somut olay ve tek adım" kalıbındadır ve "arkadaşına ya da eşine gönder" çağrısı içerir. İkisi de 2026 medyanının altındadır (2.488 ve 1.538; medyan 3.357). Kefalet videosu iki günlüktür; hüküm erkendir.
+- **Kalıp tek başına yetmiyor.** Geçen hafta "somut olay ve tek adım" kalıbının çalıştığı yazılmıştı. Aynı kalıptaki iki borç videosu düşük kaldığına göre, hakaret ve araç hasarı videolarını ayıran şey kalıp değil konu olabilir: ikisi de izleyicinin mağdur olduğu ve karşı taraftan bir şey isteyebildiği durumlardır; icra ve kefalet videolarında izleyici borçlu taraftadır. Bu bir yorumdur; yorum metinleri okunamadığı için sınanamadı.
+- **Aile ve boşanma, miras, iş ve kira konularında son 30 günde yeni video yok.** Bu konuların güncel ilgisi hakkında yeni veri yoktur; tarihsel sıralama 6 Aralık tablosundaki gibidir.
+
+### saripartners için not
+
+- 27 Aralık'ta @saripartners'ta yayınlanan yeniden paylaşım kartının kaynağı 18 Aralık icra videosudur (2.488 izlenme). 15 Aralık kartının kaynağı hakaret videosuydu ve kart 247 erişim aldı. Kaynağı düşük izlenen bir kartın sonucu gelecek haftanın raporunda görülecektir.
+- Konu havuzundaki 18 numaralı konu (icra kağıdından sonraki adımlar) için dayanak zayıfladı: kaynak video dokuz günde 2.488 izlenmede kaldı. Konu, "Sözleşme, alacak ve icra" faaliyet alanı nedeniyle havuzda kalabilir; öncelik verisi yoktur.
+- Sigorta dizisi için dayanak sürüyor (araç hasarı +1.216). Havuzdaki 13 numaralı konu (araç değer kaybı) hâlâ bekliyor.
+- @saripartners hesap verisinde 25 Aralık günü kaynağı bulunamayan yaklaşık 1.200 Reels görüntülemesi var; kefalet videosunun yayın saatiyle ve izlenmesiyle örtüşüyor. Videonun ortak paylaşım olarak yayınlanıp yayınlanmadığı API'den doğrulanamadı (ayrıntı `rapor/2026-12-27_haftalik.md` dosyasındadır).
 
 ## 20 Aralık 2026 güncellemesi
 
