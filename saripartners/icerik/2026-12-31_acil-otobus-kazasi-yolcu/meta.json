@@ -1,0 +1,24 @@
+{
+  "tarih": "2026-12-31",
+  "saat": "acil",
+  "tur": "acil",
+  "format": "carousel",
+  "durum": "taslak",
+  "hukukcu_onayi": false,
+  "kaynaklar": [
+    "Olay (haberlerden): 31.12.2026 sabaha karşı, Erzurum-Tortum kara yolu Aktaş mevkii; Diyarbakır'dan Tiflis'e giden tur otobüsü uçuruma yuvarlandı; 23 ölü, 25 yaralı (Vali ve İçişleri Bakanı açıklamaları haberlerde). https://tr.euronews.com/2026/12/31/erzurumda-tur-otobusu-ucuruma-yuvarlandi-en-az-23-kisi-hayatini-kaybetti ; https://www.haberler.com/3-sayfa/erzurum-tortum-da-tur-otobusu-ucuruma-yuvarlandi-20577399-haberi/",
+    "2918 sayılı Karayolları Trafik Kanunu m. 85, 97, 98, 99, 109: 31.12.2026'da mevzuat.gov.tr'deki güncel kanun metninden okundu."
+  ],
+  "dogrulanacak": [
+    "Olay bilgisi haberlere dayanıyor; Valiliğin resmi açıklaması doğrudan okunmadı. Can kaybı sayısı değişebilir.",
+    "'Tedaviyi SGK karşılar' m. 98/1'in sadeleştirmesidir: bedel, genel sağlık sigortalıları için belirlenen geri ödeme usul ve esasları çerçevesinde karşılanır.",
+    "Otobüs uluslararası seferdeydi (Diyarbakır-Tiflis) ancak kaza Türkiye'de oldu; yabancılık unsuru ve taşıma sözleşmesinden doğan ayrı talepler ele alınmadı.",
+    "Zorunlu koltuk ferdi kaza sigortası ve taşımacının zorunlu sigortaları okunmadığı için gönderide yok (4925 sayılı Kanun'daki sigorta maddeleri 2016'da yürürlükten kaldırılmış).",
+    "Manevi tazminat zamanaşımı m. 109'un lafzında yok ('maddi zararlar'); gönderi yalnızca maddi zararı söylüyor (slaytta 'Süre: iki yıl' kısaltması).",
+    "Dava ya da başvuru çağrısı yoktur. Olay günü paylaşımın uygunluğu kullanıcı takdirindedir."
+  ],
+  "alt_text": [
+    "Kapak: 'Trafik kazasında yaralandınız. Tedavi giderini kim karşılar? Tedaviyi SGK karşılar. Sosyal güvenceniz olsun ya da olmasın.'",
+    "Kanun ne diyor: tedavi gideri SGK'dan; firma da sorumlu; süre iki yıl. Altında kaynak satırı ve yasal not."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format": "post",
+  "seri": "acil",
+  "slaytlar": [
+    {
+      "tip": "vurgu",
+      "soru": "Trafik kazasında yaralandınız. Tedavi giderini kim karşılar?",
+      "buyuk": "Tedaviyi\n**SGK**\nkarşılar.",
+      "sonra": "Sosyal güvenceniz olsun ya da olmasın."
+    },
+    {
+      "tip": "adimlar",
+      "soru": "Kanun ne diyor?",
+      "maddeler": [
+        {
+          "baslik": "Tedavi gideri SGK'dan.",
+          "aciklama": "Resmi ya da özel hastane fark etmez. Sosyal güvenceye bakılmaz."
+        },
+        {
+          "baslik": "Firma da sorumlu.",
+          "aciklama": "Aracın işleteni ile bileti kesen firma zarardan birlikte sorumludur."
+        },
+        {
+          "baslik": "Süre: iki yıl.",
+          "aciklama": "Zararı ve sorumluyu öğrendiğiniz günden başlar. En geç on yıl."
+        }
+      ],
+      "kaynak": "Kaynak: 2918 sayılı Karayolları Trafik Kanunu m. 85, 98, 109. Resmi duyurular için Erzurum Valiliği."
+    }
+  ]
+}
