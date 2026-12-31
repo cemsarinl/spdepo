@@ -3,8 +3,8 @@
   "saat": "acil",
   "tur": "acil",
   "format": "carousel",
-  "durum": "taslak",
-  "hukukcu_onayi": false,
+  "durum": "onaylandi",
+  "hukukcu_onayi": true,
   "kaynaklar": [
     "Olay (haberlerden): 31.12.2026 sabaha karşı, Erzurum-Tortum kara yolu Aktaş mevkii; Diyarbakır'dan Tiflis'e giden tur otobüsü uçuruma yuvarlandı; 23 ölü, 25 yaralı (Vali ve İçişleri Bakanı açıklamaları haberlerde). https://tr.euronews.com/2026/12/31/erzurumda-tur-otobusu-ucuruma-yuvarlandi-en-az-23-kisi-hayatini-kaybetti ; https://www.haberler.com/3-sayfa/erzurum-tortum-da-tur-otobusu-ucuruma-yuvarlandi-20577399-haberi/",
     "2918 sayılı Karayolları Trafik Kanunu m. 85, 97, 98, 99, 109: 31.12.2026'da mevzuat.gov.tr'deki güncel kanun metninden okundu."
@@ -20,5 +20,6 @@
   "alt_text": [
     "Kapak: 'Trafik kazasında yaralandınız. Tedavi giderini kim karşılar? Tedaviyi SGK karşılar. Sosyal güvenceniz olsun ya da olmasın.'",
     "Kanun ne diyor: tedavi gideri SGK'dan; firma da sorumlu; süre iki yıl. Altında kaynak satırı ve yasal not."
-  ]
+  ],
+  "onay": "Kullanıcı onayı (\"acil onay\"), 31.12.2026"
 }
