@@ -441,7 +441,7 @@ def _xlsx(baslik, sutunlar, satirlar, toplam=None):
     w.title = re.sub(r"[\[\]:*?/\\]", "-", baslik)[:31]
     w.append([s[0] for s in sutunlar])
     for c in w[1]:
-        c.font, c.fill = Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="217346")
+        c.font, c.fill = Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="125B87")
     bic = {"para": "#,##0.00", "fiyat": "#,##0.00##", "oran": "0.0#", "sayi": "0.###", "tarih": "DD.MM.YYYY"}
 
     def yaz(L):

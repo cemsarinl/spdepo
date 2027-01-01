@@ -196,12 +196,21 @@ final class Uygulama: NSObject, NSApplicationDelegate, WKNavigationDelegate, WKU
 
     @objc func yazdir(_ s: Any?) {
         let w = NSApp.keyWindow?.contentView as? WKWebView ?? web!
+        // Tablo ekranda yalnızca görünen satırları çizer; bu haberle yazdırma için hepsini çizer.
+        w.evaluateJavaScript("dispatchEvent(new Event('beforeprint'))") { _, _ in self.yazdirmaPenceresi(w) }
+    }
+
+    @objc func yazdirildi(_ i: NSPrintOperation, tamam: Bool, baglam: UnsafeMutableRawPointer?) {
+        web.evaluateJavaScript("dispatchEvent(new Event('afterprint'))")
+    }
+
+    func yazdirmaPenceresi(_ w: WKWebView) {
         let b = NSPrintInfo.shared.copy() as! NSPrintInfo
         b.orientation = .landscape
         b.horizontalPagination = .fit
         let i = w.printOperation(with: b)
         i.view?.frame = w.bounds
-        i.runModal(for: w.window ?? pencere, delegate: nil, didRun: nil, contextInfo: nil)
+        i.runModal(for: w.window ?? pencere, delegate: self, didRun: #selector(yazdirildi(_:tamam:baglam:)), contextInfo: nil)
     }
 
     @objc func yenile(_ s: Any?) { if web.url == nil { ac() } else { web.reloadFromOrigin() } }

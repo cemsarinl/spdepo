@@ -4,7 +4,7 @@ const harf = i => (i >= 26 ? String.fromCharCode(64 + Math.floor(i / 26)) : '') 
 class Tablo {
   constructor(kap, o) {
     Object.assign(this, {kap, sut: o.sutunlar, ham: o.satirlar, toplam: o.toplam, ek: o.ekle, o, r: 0, c: 0, r2: 0, c2: 0, suz: {}, sira: null, taslak: o.taslaklar || []});
-    kap.innerHTML = `<table class="tablo" role="grid"><colgroup><col style="width:calc(56px*var(--z))">${this.sut.map(s => `<col style="width:calc(${s.gen || 130}px*var(--z))">`).join('')}</colgroup><thead></thead><tbody></tbody><tfoot></tfoot></table>`;
+    kap.innerHTML = `<table class="tablo" role="grid"><colgroup><col style="width:calc(92px*var(--z))">${this.sut.map(s => `<col style="width:calc(${Math.round((s.gen || 130) * 1.05)}px*var(--z))">`).join('')}</colgroup><thead></thead><tbody></tbody><tfoot></tfoot></table>`;
     kap.tabIndex = 0; this.g = $('tbody', kap);
     kap.onscroll = () => this.ciz(); kap.onkeydown = e => this.tus(e); kap.onpaste = e => this.yapistir(e); kap.oncopy = e => this.kopyala(e);
     kap.onmousedown = e => this.bas(e); kap.onmouseover = e => { if (this.suruk) { const h = this.hucre(e.target); if (h) { this.r2 = h[0]; this.c2 = h[1]; this.ciz(); this.secildi(); } } };
@@ -14,7 +14,7 @@ class Tablo {
     this.hazirla(); if (o.sona) { this.r = this.r2 = Math.max(this.L.length - 1, 0); this.c = this.c2 = this.ilkSutun(); } this.ciz();
     if (o.sona) kap.scrollTop = kap.scrollHeight; this.ciz(); this.secildi();
   }
-  get yuk() { return 30 * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1); }
+  get yuk() { return 34 * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1); }
   ilkSutun() { const i = this.sut.findIndex(s => !s.hesap && !s.sanal); return i < 0 ? 0 : i; }
   deger(s, r) { return r.d ? r.d[s.ad] : r[s.ad]; }
   hazirla() {
@@ -23,25 +23,26 @@ class Tablo {
     if (this.sira) { const s = this.sut[this.sira[0]], y = this.sira[1], g = r => SAYISAL.has(s.tip) || s.tip === 'tarih' ? r[s.ad] : goster(s, r[s.ad]); L.sort((a, b) => { a = g(a); b = g(b); return (a == null || a === '') - (b == null || b === '') || (typeof a === 'string' ? a.localeCompare(b, 'tr') : a - b) * y; }); }
     if (this.ek) { if (!this.taslak.length || Object.keys(this.taslak.at(-1).e).length) this.taslak.push(this.bosTaslak()); L = L.concat(this.taslak); }
     this.L = L; this.r = Math.min(this.r, Math.max(L.length - 1, 0)); this.r2 = Math.min(this.r2, Math.max(L.length - 1, 0));
-    $('thead', this.kap).innerHTML = `<tr class="harf"><th class="no"></th>${this.sut.map((_, i) => `<th data-h="${i}">${harf(i)}</th>`).join('')}</tr><tr class="bas"><th class="no">No</th>${this.sut.map((s, i) => `<th data-b="${i}" title="Tıklayın: süz ve sırala">${kac(s.baslik)}<span class="ok">${i in this.suz ? '⧩' : this.sira?.[0] === i ? (this.sira[1] > 0 ? '▲' : '▼') : '▾'}</span></th>`).join('')}</tr>`;
+    $('thead', this.kap).innerHTML = `<tr class="harf"><th class="no"></th>${this.sut.map((_, i) => `<th data-h="${i}">${harf(i)}</th>`).join('')}</tr><tr class="bas"><th class="no">No</th>${this.sut.map((s, i) => `<th data-b="${i}" class="${SAYISAL.has(s.tip) ? 's' : ''}${i in this.suz ? ' suzulu' : ''}" title="Tıklayın: süz ve sırala">${kac(s.baslik)}<span class="ok">${ik(i in this.suz ? 'huni' : this.sira?.[0] === i ? (this.sira[1] > 0 ? 'artan' : 'azalan') : 'asagi')}</span></th>`).join('')}</tr>`;
     const suzlu = Object.keys(this.suz).length > 0;
     $('tfoot', this.kap).innerHTML = this.toplam ? `<tr><td class="no"></td>${this.sut.map((s, i) => `<td class="${SAYISAL.has(s.tip) ? 's' : ''}">${kac(typeof this.toplam[i] === 'string' ? this.toplam[i] + (suzlu ? ' (süzülen)' : '') : this.toplam[i] == null ? '' : goster(s, suzlu ? (/bakiye \(/i.test(s.baslik) ? null : this.L.reduce((t, r) => t + (r[s.ad] || 0), 0)) : this.toplam[i]))}</td>`).join('')}</tr>` : '';
   }
   bosTaslak() { const d = {}; for (const s of this.sut) if (s.vars != null && !s.sanal) d[s.ad] = s.vars === 'bugun' ? S.ben.bugun : s.vars; if (S.proje && this.sut.some(s => s.ad === 'proje_id')) d.proje_id = S.proje; return {d, e: {}, h: {}}; }
   ciz() {
     if (this.ed) return;
-    const h = this.yuk, bas = Math.max(0, Math.floor(this.kap.scrollTop / h) - 8), son = Math.min(this.L.length, bas + Math.ceil(this.kap.clientHeight / h) + 20), [r1, r2] = [Math.min(this.r, this.r2), Math.max(this.r, this.r2)], [c1, c2] = [Math.min(this.c, this.c2), Math.max(this.c, this.c2)];
+    const h = this.yuk, bas = this.hepsi ? 0 : Math.max(0, Math.floor(this.kap.scrollTop / h) - 8), son = this.hepsi ? this.L.length : Math.min(this.L.length, bas + Math.ceil(this.kap.clientHeight / h) + 20), [r1, r2] = [Math.min(this.r, this.r2), Math.max(this.r, this.r2)], [c1, c2] = [Math.min(this.c, this.c2), Math.max(this.c, this.c2)];
     const bos = n => n > 0 ? `<tr style="height:${n * h}px"><td colspan="${this.sut.length + 1}" style="border:0"></td></tr>` : '';
     let m = bos(bas);
     for (let i = bas; i < son; i++) {
-      const r = this.L[i], t = !!r.d, kirli = t && Object.keys(r.e).length, sin = t ? 'taslak' : (r.onay === 'bekliyor' ? 'bekliyor' : r.onay === 'red' ? 'red' : '') + (r.talep_var ? ' talepli' : '');
-      m += `<tr class="${sin}"><td class="no${i >= r1 && i <= r2 ? ' sec' : ''}">${t ? kirli ? '<button class="kay" data-k title="Satırı kaydet (Ctrl+S)">✔ Kaydet</button>' : '✎ Yeni' : r.id ?? i + 1}</td>`;
+      const r = this.L[i], t = !!r.d, kirli = t && Object.keys(r.e).length, sin = t ? 'taslak' : (r.onay === 'bekliyor' ? 'bekliyor' : r.onay === 'red' ? 'red' : '') + (r.talep_var ? ' talepli' : '') + (S.kayitli.has(this.o.sayfa + ':' + r.id) ? ' kayitli' : '');
+      const [im, ne] = t ? [] : r.onay === 'bekliyor' ? ['saat', 'Yönetici onayı bekliyor'] : r.onay === 'red' ? ['carpi', 'Reddedildi'] : r.talep_var ? ['saat', 'Talep yönetici onayında'] : S.kayitli.has(this.o.sayfa + ':' + r.id) ? ['tamam', 'Az önce kaydettiniz'] : [];
+      m += `<tr class="${sin}"><td class="no${i >= r1 && i <= r2 ? ' sec' : ''}"${ne ? ` title="${ne}"` : ''}>${im ? ik(im) : ''}${t ? kirli ? '<button class="kay" data-k title="Satırı kaydet (Ctrl+S)">Kaydet</button>' : ik('kalem') + 'Yeni' : r.id ?? i + 1}</td>`;
       this.sut.forEach((s, j) => {
         const v = this.deger(s, r), sec = i >= r1 && i <= r2 && j >= c1 && j <= c2, ha = t && r.h[s.ad];
         let ic = kac(goster(s, v)), k = SAYISAL.has(s.tip) ? 's' : '';
         if (s.hesap || s.sanal) k += ' hesap'; if (s.tip === 'para' && v < 0) k += ' eksi'; if (sec) k += ' ar'; if (i === this.r && j === this.c) k += ' im'; if (ha) k += ' hata';
-        if (s.tip === 'dosya' && v) ic = `<span class="belge" data-d="${v}">📎 Aç</span>`; else if (s.tip === 'dosya' && !v && (t || this.o.doldurulur?.(s, r))) ic = '<span class="yukle">⬆ Yükle</span>';
-        if (t && s.zorunlu && (v == null || v === '') && s.tip !== 'dosya') k += ' zor'; 
+        if (s.tip === 'dosya' && v) ic = `<span class="belge" data-d="${v}">${ik('atac')}Aç</span>`; else if (s.tip === 'dosya' && !v && (t || this.o.doldurulur?.(s, r))) ic = `<span class="yukle">${ik('yukle')}Yükle</span>`;
+        if (t && s.zorunlu && (v == null || v === '') && s.tip !== 'dosya') k += ' zor'; if (ha) ic = ik('uyari') + ic;
         m += `<td class="${k}" data-r="${i}" data-c="${j}"${ha ? ` title="${kac(ha)}"` : ''}>${ic}</td>`;
       });
       m += '</tr>';
@@ -50,7 +51,7 @@ class Tablo {
     $$('.harf th[data-h]', this.kap).forEach((e, i) => e.classList.toggle('sec', i >= c1 && i <= c2));
   }
   /* Excel gibi: kayıtların altında boş satırlar */
-  dolgu() { let m = '', n = Math.max(0, Math.ceil(this.kap.clientHeight / this.yuk) - this.L.length - 2); while (n-- > 0) m += `<tr class="dolgu"><td class="no"></td>${'<td></td>'.repeat(this.sut.length)}</tr>`; return m; }
+  dolgu() { let m = '', n = Math.max(0, Math.floor(this.kap.clientHeight / this.yuk) - this.L.length - 2 - (this.toplam ? 1 : 0)); while (n-- > 0) m += `<tr class="dolgu"><td class="no"></td>${'<td></td>'.repeat(this.sut.length)}</tr>`; return m; }
   hucre(e) { const t = e.closest?.('td[data-r]'); return t && [+t.dataset.r, +t.dataset.c]; }
   bas(e) {
     if (e.target.closest('.editor')) return;
@@ -104,7 +105,7 @@ class Tablo {
       else if (x.key === 'Enter' || x.key === 'Tab') { x.preventDefault(); if (this.bitir()) { this.kap.focus(); r.d ? this.ileri(x.shiftKey ? -1 : 1) : x.key === 'Enter' ? this.sec(this.r + 1, this.c) : this.sec(this.r, this.c + 1); } }
     };
     e.onblur = () => setTimeout(() => { if (this.ed?.e === e && document.activeElement !== e && !document.querySelector('dialog[open]')) this.bitir(true); }, 150);
-    if (s.tip === 'tarih') { const b = document.createElement('input'); b.type = 'date'; b.tabIndex = -1; b.value = v || S.ben.bugun; b.style.cssText = 'position:absolute;right:2px;top:3px;width:24px;height:calc(100% - 6px);z-index:5;border:0;padding:0;background:#fff'; b.setAttribute('aria-label', 'Takvimden seç'); b.onmousedown = x => { x.preventDefault(); x.stopPropagation(); b.showPicker?.(); }; b.onchange = () => { e.value = tarih(b.value); this.bitir(); this.kap.focus(); }; td.append(b); }
+    if (s.tip === 'tarih') { const b = document.createElement('input'); b.type = 'date'; b.tabIndex = -1; b.value = v || S.ben.bugun; b.style.cssText = 'position:absolute;right:2px;top:4px;width:26px;height:calc(100% - 8px);z-index:5;border:0;padding:0;background:#fff'; b.setAttribute('aria-label', 'Takvimden seç'); b.onmousedown = x => { x.preventDefault(); x.stopPropagation(); b.showPicker?.(); }; b.onchange = () => { e.value = tarih(b.value); this.bitir(); this.kap.focus(); }; td.append(b); }
   }
   liste(q) {
     const {e, s, r} = this.ed; this.ed.l?.remove(); const l = document.createElement('div'); l.className = 'liste'; q = kucuk(q);
@@ -139,3 +140,5 @@ class Tablo {
   async suzgec(i) { const s = this.sut[i], y = await pencere({baslik: s.baslik, alanlar: [{ad: 'suz', baslik: 'İçinde geçen', vars: this.suz[i] || '', ipucu: 'Boş bırakırsanız hepsi görünür.'}, {ad: 'sira', baslik: 'Sıralama', tip: 'secim', secenek: [['0', 'Değiştirme'], ['1', "A'dan Z'ye / küçükten büyüğe"], ['-1', "Z'den A'ya / büyükten küçüğe"]]}], tamam: 'Uygula'}); if (!y) return; if (y.suz) this.suz[i] = y.suz; else delete this.suz[i]; this.sira = +y.sira ? [i, +y.sira] : this.sira; this.hazirla(); this.sec(0, i); }
   yenile(L) { this.ham = L; if (this.ed) return; this.hazirla(); this.ciz(); }
 }
+/* Ekranda yalnızca görünen satırlar çizilir; yazdırırken hepsi çizilir. */
+for (const [olay, hepsi] of [['beforeprint', true], ['afterprint', false]]) addEventListener(olay, () => { if (S.tablo) { S.tablo.hepsi = hepsi; S.tablo.ciz(); } });

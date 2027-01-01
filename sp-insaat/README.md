@@ -17,7 +17,7 @@ Nakit ödeme ve kasadan her çıkış yönetici onayı olmadan hesaba geçmez. A
 
 ## Kod
 
-FastAPI + SQLite, arayüz derlemesiz düz JavaScript. `app/sema.py` sayfa ve sütunları tanımlar; veritabanı, doğrulama, tablo ve Excel çıktısı oradan türer. `app/muhasebe.py` yevmiye ve raporlar, `app/denetim.py` kurallar, `app/ajanlar.py` haftalık raporlar, `app/ekstre.py` ekstre okuma. Tutarlar kuruş cinsinden tam sayıdır.
+FastAPI + SQLite, arayüz derlemesiz düz JavaScript. `app/sema.py` sayfa ve sütunları tanımlar; veritabanı, doğrulama, tablo ve Excel çıktısı oradan türer. `app/muhasebe.py` yevmiye ve raporlar, `app/denetim.py` kurallar, `app/ajanlar.py` haftalık raporlar, `app/ekstre.py` ekstre okuma, `app/yapayzeka.py` Gemini bağlantısı, `kurulum/` Windows sunucu ve Mac kurulum dosyaları. Tutarlar kuruş cinsinden tam sayıdır.
 
 ```bash
 pip install -r requirements.txt pytest && python -m pytest tests

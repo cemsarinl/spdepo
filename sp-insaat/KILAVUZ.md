@@ -6,8 +6,8 @@ Ekran Excel gibidir: üstte menü, altta sayfalar. **Sarı satır yeni kayıttı
 
 1. Alttan sayfayı seçin (örneğin *Ödemeler*).
 2. Sarı satırda hücreye tıklayıp yazın. **Enter** sonraki hücreye geçer.
-3. Belgeyi *⬆ Yükle* yazan hücreden ekleyin.
-4. Satır başındaki **✔ Kaydet** düğmesine basın.
+3. Belgeyi *Yükle* yazan hücreden ekleyin.
+4. Satır başındaki **Kaydet** düğmesine basın.
 
 Yarım bıraktığınız satır kaybolmaz. "zorunlu" yazan hücreler dolmadan kayıt olmaz.
 
@@ -36,7 +36,7 @@ Yarım bıraktığınız satır kaybolmaz. "zorunlu" yazan hücreler dolmadan ka
 
 ## Renkler
 
-- **Turuncu satır:** yönetici onayı bekliyor (elden ödemeler böyledir).
+- **Mor satır, saat işaretli:** yönetici onayı bekliyor (elden ödemeler böyledir).
 - **Üstü çizili satır:** reddedildi.
 
 ## Yanlış girdim
