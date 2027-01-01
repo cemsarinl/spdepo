@@ -1,0 +1,16 @@
+<service>
+  <id>SPDenetim</id>
+  <name>SP Denetim</name>
+  <description>SP Denetim sunucusu. Durdurulursa kimse programa giremez.</description>
+  <executable>%BASE%\python\python.exe</executable>
+  <arguments>baslat.py</arguments>
+  <workingdirectory>%BASE%</workingdirectory>
+  <env name="SP_VERI" value="%ProgramData%\SP Denetim"/>
+  <env name="SP_ADRES" value="0.0.0.0"/>
+  <env name="SP_PORT" value="8600"/>
+  <startmode>Automatic</startmode>
+  <onfailure action="restart" delay="10 sec"/>
+  <stoptimeout>30 sec</stoptimeout>
+  <logpath>%ProgramData%\SP Denetim\gunluk</logpath>
+  <log mode="roll-by-size"><sizeThreshold>5120</sizeThreshold><keepFiles>4</keepFiles></log>
+</service>

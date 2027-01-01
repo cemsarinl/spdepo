@@ -1,0 +1,12 @@
+data/
+surumler/
+paketler/
+__pycache__/
+.venv/
+*.pyc
+kurulum/*/paket/
+kurulum/*/cikti/
+kurulum/mac/ara*
+kurulum/mac/*.plist
+kurulum/mac/dagitim.xml
+kurulum/windows/py.zip
