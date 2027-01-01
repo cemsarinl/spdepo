@@ -1,0 +1,6 @@
+data/
+surumler/
+paketler/
+__pycache__/
+.venv/
+*.pyc
