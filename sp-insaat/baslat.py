@@ -28,6 +28,10 @@ def dizin(s):
     return KOK / "surumler" / s if s else KOK
 
 
+def no(k):
+    return tuple(map(int, (k / "SURUM").read_text().strip().split(".")))
+
+
 def saglikli(sn):
     ev = "127.0.0.1" if ADRES == "0.0.0.0" else ADRES
     bitis = time.time() + sn
@@ -64,6 +68,8 @@ def kapat(*_):
 
 def main():
     global surec
+    for c in (sys.stdout, sys.stderr):  # Türkçe harfler İngilizce Windows'ta da yazılabilsin
+        c and c.reconfigure(encoding="utf-8", errors="replace")
     VERI.mkdir(parents=True, exist_ok=True)
     signal.signal(signal.SIGTERM, kapat)
     signal.signal(signal.SIGINT, kapat)
@@ -71,6 +77,9 @@ def main():
     bekle = 1
     while True:
         x, t = oku(), time.time()
+        if x.get("aktif") and (not (dizin(x["aktif"]) / "SURUM").exists() or no(KOK) > no(dizin(x["aktif"]))):
+            x = {"aktif": None}  # kurulum dosyasıyla daha yeni bir sürüm kuruldu, içerden yüklenen eski paket bırakılır
+            yaz(x)
         surec = subprocess.Popen([sys.executable, "-m", "uvicorn", "app.main:app", "--host", ADRES, "--port", PORT, "--log-level", "warning"], cwd=dizin(x.get("aktif")), env=ortam)
         if x.get("deneme"):
             if not saglikli(90):

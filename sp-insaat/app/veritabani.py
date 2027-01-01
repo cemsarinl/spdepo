@@ -30,7 +30,7 @@ CREATE INDEX IF NOT EXISTS ix_satir_hesap ON ekstre_satirlari(hesap_id, tarih);
 """
 
 AYAR_VARSAYILAN = {
-    "sirket_adi": "SP İnşaat", "hatirlatma_gunleri": "7,3,1,0", "kilit_tarihi": "", "ai_model": "claude-opus-5-6",
+    "sirket_adi": "SP İnşaat", "hatirlatma_gunleri": "7,3,1,0", "kilit_tarihi": "", "ai_model": "gemini-4-carbon",
     "smtp_sunucu": "", "smtp_port": "587", "smtp_kullanici": "", "smtp_gonderen": "", "disari_eposta": "Evet",
     "rapor_gunu": "0", "rapor_saati": "8", "onay_limiti": "0",
     # Denetim eşikleri (tutarlar TL). Yalnızca yönetici görür ve değiştirir.
@@ -110,6 +110,10 @@ def kur():
                     d.execute(f"ALTER TABLE {ad} ADD COLUMN {k} {t}")
         for k, v in AYAR_VARSAYILAN.items():
             d.execute("INSERT OR IGNORE INTO ayarlar VALUES(?,?)", (k, v))
+        # 1.0.0 başka bir yapay zekâ servisi kullanıyordu: eski model adı ve anahtar temizlenir.
+        d.execute("UPDATE ayarlar SET deger=? WHERE ad='ai_model' AND deger NOT LIKE 'gemini%'", (AYAR_VARSAYILAN["ai_model"],))
+        if "anthropic_anahtar" in gizli_oku():
+            gizli_yaz(anthropic_anahtar=None)
         # Sunucu kapanırken yarım kalan okuma sonsuza dek "okunuyor" görünmesin.
         d.execute("UPDATE ekstreler SET durum='Hata', uyarilar=? WHERE durum='Okunuyor'", (json.dumps(["Sunucu yeniden başladı, lütfen tekrar okutun."], ensure_ascii=False),))
 
@@ -132,7 +136,7 @@ def gizli_oku() -> dict:
 
 
 def gizli_yaz(**k):
-    g = gizli_oku() | k
+    g = {a: v for a, v in (gizli_oku() | k).items() if v is not None}
     p = VERI / "gizli.json"
     t = p.with_suffix(".tmp")
     fd = os.open(t, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)

@@ -1,0 +1,89 @@
+name: SP Denetim kurulum dosyaları
+on:
+  workflow_dispatch:
+  push:
+    paths: ["sp-insaat/**", ".github/workflows/sp-denetim-kurulum.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: sp-denetim-${{ github.ref }}
+  cancel-in-progress: true
+defaults:
+  run:
+    working-directory: sp-insaat
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        id: py
+        with: {python-version: "3.13"}
+      - name: Paketi hazırla
+        run: ./kurulum/windows/hazirla.ps1 -PythonSurum ${{ steps.py.outputs.python-version }}
+      - name: Kurulum dosyasını üret
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          & $iscc "/DSurum=$((Get-Content SURUM).Trim())" kurulum\windows\sp-denetim.iss
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Kur
+        run: |
+          $p = Start-Process kurulum\windows\cikti\SP-Denetim-Sunucu-Kurulum.exe '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/LOG=kur.log' -Wait -PassThru
+          Select-String 'kur.log' -Pattern ' -> ' | ForEach-Object Line
+          if ($p.ExitCode) { Get-Content kur.log -Tail 60; exit 1 }
+          sc.exe qc SPDenetim
+          icacls "$env:ProgramData\SP Denetim"
+      - name: Kurulu sunucuyu sına
+        run: |
+          python -m pip install -q pytest -r requirements.txt
+          python tests/kurulum_sinamasi.py ilk
+      - name: Üstüne yeniden kur
+        run: |
+          $p = Start-Process kurulum\windows\cikti\SP-Denetim-Sunucu-Kurulum.exe '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/LOG=kur2.log' -Wait -PassThru
+          if ($p.ExitCode) { Get-Content kur2.log -Tail 60; exit 1 }
+          python tests/kurulum_sinamasi.py tekrar
+      - name: Kaldır, veri kalsın
+        run: |
+          Start-Process "$env:ProgramFiles\SP Denetim\unins000.exe" '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait
+          Start-Sleep 5
+          if (Get-Service SPDenetim -ErrorAction SilentlyContinue) { throw 'servis kaldı' }
+          if (-not (Test-Path "$env:ProgramData\SP Denetim\spinsaat.db")) { throw 'veri silinmiş' }
+      - name: Servis günlüğü
+        if: always()
+        run: Get-ChildItem "$env:ProgramData\SP Denetim\gunluk" -ErrorAction SilentlyContinue | ForEach-Object { $_.Name; Get-Content $_.FullName -Tail 40 }
+      - uses: actions/upload-artifact@v4
+        with: {name: windows, path: "sp-insaat/kurulum/windows/cikti/*.exe", compression-level: 0}
+
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Derle
+        run: ./kurulum/mac/derle.sh
+      - name: Kur
+        run: |
+          sudo installer -pkg kurulum/mac/cikti/SP-Denetim-Mac-Kurulum.pkg -target /
+          test -d "/Applications/SP Denetim.app"
+          lipo -archs "/Applications/SP Denetim.app/Contents/MacOS/SPDenetim"
+          codesign --verify --strict "/Applications/SP Denetim.app"
+          sleep 4; pgrep -x SPDenetim && echo "kurulumdan sonra kendiliğinden açıldı"; pkill -x SPDenetim || true
+      - name: Sunucuya bağlan
+        run: |
+          python -m pip install -q -r requirements.txt
+          SP_VERI="$RUNNER_TEMP/veri" SP_ZAMANLAYICI=0 python baslat.py > "$RUNNER_TEMP/sunucu.log" 2>&1 &
+          for i in $(seq 40); do curl -sf http://127.0.0.1:8600/saglik && break; sleep 1; done
+          "/Applications/SP Denetim.app/Contents/MacOS/SPDenetim" --deneme 127.0.0.1 "$RUNNER_TEMP/mac.png" | tee "$RUNNER_TEMP/metin.txt"
+          grep -q "Kurulum kodu" "$RUNNER_TEMP/metin.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac
+          compression-level: 0
+          path: |
+            sp-insaat/kurulum/mac/cikti/*.pkg
+            ${{ runner.temp }}/mac.png

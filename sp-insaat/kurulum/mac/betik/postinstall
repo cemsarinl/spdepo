@@ -1,0 +1,7 @@
+#!/bin/bash
+# Kurulum biter bitmez uygulamayı oturumu açık kullanıcı için açar.
+K=$(stat -f %Su /dev/console)
+if [ -n "$K" ] && [ "$K" != root ]; then
+  launchctl asuser "$(id -u "$K")" sudo -u "$K" open "/Applications/SP Denetim.app" || true
+fi
+exit 0

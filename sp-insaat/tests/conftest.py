@@ -14,7 +14,7 @@ class Sunucu:
             s.bind(("127.0.0.1", 0))
             self.port = s.getsockname()[1]
         self.adres, self.veri = f"http://127.0.0.1:{self.port}", veri
-        ortam = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"} | dict(SP_VERI=str(veri), SP_PORT=str(self.port), SP_ZAMANLAYICI="0", **ek)
+        ortam = {k: v for k, v in os.environ.items() if k != "GEMINI_API_KEY"} | dict(SP_VERI=str(veri), SP_PORT=str(self.port), SP_ZAMANLAYICI="0", **ek)
         self.p = subprocess.Popen([sys.executable, str(kod / "baslat.py")], cwd=kod, env=ortam, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         self.bekle()
 

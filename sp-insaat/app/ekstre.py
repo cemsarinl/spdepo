@@ -153,9 +153,9 @@ def ai_ile(d, yol, uzanti, tur):
         mt = {"pdf": "application/pdf", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp"}.get(uzanti)
         if not mt:
             raise yapayzeka.AiHata("Bu dosya türü okunamıyor. PDF, Excel, CSV ya da fotoğraf yükleyin.")
-        icerik = [{"type": "document" if uzanti == "pdf" else "image", "source": {"type": "base64", "media_type": mt, "data": veri}}]
+        icerik = [{"type": "document" if uzanti == "pdf" else "image", "data": veri, "mime_type": mt}]
     icerik.append({"type": "text", "text": f"Bu belge bir {'kredi kartı ekstresi' if tur == 'Kredi Kartı' else 'banka hesap dökümü'}. Tabloya çevir."})
-    c = yapayzeka.yapili_cevap(d, SISTEM, icerik, SEMA, "medium", 128000)
+    c = yapayzeka.yapili_cevap(d, SISTEM, icerik, SEMA, "medium")
     S = [dict(tarih=tarih_coz(s["tarih"]), aciklama=s["aciklama"][:500], karsi_ad=s["karsi_ad"], karsi_iban=s["karsi_iban"], tutar=kurus(s["tutar"]), bakiye=kurus(s["bakiye"])) for s in c["satirlar"]]
     uy = [f"Yapay zekâ okuyamadığı bölüm bildirdi: {c['okunamayan_bolum']}"] if c["okunamayan_bolum"] else []
     if any(not s["tarih"] or not s["tutar"] for s in S):

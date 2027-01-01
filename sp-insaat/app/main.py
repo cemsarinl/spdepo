@@ -1,5 +1,5 @@
 """HTTP uçları. Yetki kontrolü her uçta sunucuda yapılır, ekrandaki gizleme yalnızca kolaylıktır."""
-import hashlib, io, json, os, re, secrets, tempfile, threading, zipfile
+import hashlib, io, json, os, re, secrets, socket, tempfile, threading, zipfile
 from contextlib import asynccontextmanager
 from urllib.parse import quote, urlsplit
 
@@ -660,11 +660,38 @@ def kullanici_kaydet(r: Request, g: dict = Body(), k=Depends(yonetici), d=Depend
     return {"id": id}
 
 
+def adresler():
+    """Bu sunucuya ağdaki diğer bilgisayarlardan ulaşılan adresler."""
+    ev, kapi = os.environ.get("SP_ADRES", "127.0.0.1"), os.environ.get("SP_PORT", "8600")
+    if ev != "0.0.0.0":
+        return [] if ev in ("127.0.0.1", "localhost") else [f"http://{ev}:{kapi}"]
+    try:
+        L = {a[4][0] for a in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET)}
+    except OSError:
+        L = set()
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        try:
+            s.connect(("10.255.255.255", 1))  # paket gönderilmez, yalnızca çıkış adresi öğrenilir
+            L.add(s.getsockname()[0])
+        except OSError:
+            pass
+    return [f"http://{a}:{kapi}" for a in sorted(L) if not a.startswith(("127.", "169.254."))]
+
+
+@app.post("/api/ai_dene")
+def ai_dene(k=Depends(yonetici), d=Depends(vt)):
+    try:
+        yapayzeka.yapili_cevap(d, "Kısa bağlantı denemesi.", "durum alanına tamam yaz.", {"type": "object", "properties": {"durum": {"type": "string"}}, "required": ["durum"]}, "low", 2000)
+    except yapayzeka.AiHata as e:
+        raise Hata(str(e))
+    return {"model": V.ayar(d, "ai_model")}
+
+
 @app.get("/api/ayarlar")
 def ayarlar(k=Depends(yonetici), d=Depends(vt)):
     gz = V.gizli_oku()
     ep = [dict(r) for r in d.execute("SELECT id,kime,konu,durum,hata,zaman,gonderim FROM epostalar ORDER BY id DESC LIMIT 100")]
-    return {"ayarlar": {a: V.ayar(d, a) for a in V.AYAR_VARSAYILAN}, "smtp_sifre_var": bool(gz.get("smtp_sifre")), "ai_var": yapayzeka.var_mi(), "epostalar": ep, "yedekler": sorted((p.name for p in (V.VERI / "yedekler").glob("*.db")), reverse=True)[:60]}
+    return {"ayarlar": {a: V.ayar(d, a) for a in V.AYAR_VARSAYILAN}, "smtp_sifre_var": bool(gz.get("smtp_sifre")), "ai_var": yapayzeka.var_mi(), "adresler": adresler(), "epostalar": ep, "yedekler": sorted((p.name for p in (V.VERI / "yedekler").glob("*.db")), reverse=True)[:60]}
 
 
 @app.post("/api/ayarlar")
@@ -679,7 +706,7 @@ def ayar_kaydet(r: Request, g: dict = Body(), k=Depends(yonetici), d=Depends(vt)
                 raise Hata("Eşikler ve onay sınırı sayı olmalı.")
     if x.get("kilit_tarihi") and not ekstre.tarih_coz(x["kilit_tarihi"]):
         raise Hata("Dönem kapanış tarihi anlaşılamadı.")
-    gz = {a: g[a].strip() for a in ("smtp_sifre", "anthropic_anahtar") if g.get(a)}
+    gz = {a: g[a].strip() for a in ("smtp_sifre", "gemini_anahtar") if g.get(a)}
     with V.yaz(d):
         fark = {a: [V.ayar(d, a), v] for a, v in x.items() if V.ayar(d, a) != v}
         for a, (_, v) in fark.items():

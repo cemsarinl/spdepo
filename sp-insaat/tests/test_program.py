@@ -142,33 +142,82 @@ def test_islem_kaydi_kurcalanamaz(ortam):
         d.execute("UPDATE islem_kaydi SET detay='x' WHERE id=1")
 
 
-def test_ai_istegi_ve_cevabi(monkeypatch, tmp_path):
-    """Sahte servis üzerinden: SDK çağrısı kabul ediliyor mu, cevap okunuyor mu."""
-    gelen = {}
-    cevap = {"ozet": "tamam"}
+@pytest.fixture
+def gemini(monkeypatch, tmp_path):
+    """Sahte Gemini servisi: SDK'nın gerçekten gönderdiği isteği yakalar. gemini(kod, olaylar) -> yakalanan istek"""
+    gelen, yanit = {}, {}
 
     class H(BaseHTTPRequestHandler):
         def do_POST(self):
-            gelen.update(json.loads(self.rfile.read(int(self.headers["content-length"]))), beta=self.headers["anthropic-beta"])
-            o = [("message_start", {"message": {"id": "m", "type": "message", "role": "assistant", "model": "x", "content": [], "stop_reason": None, "stop_sequence": None, "usage": {"input_tokens": 1, "output_tokens": 1}}}),
-                 ("content_block_start", {"index": 0, "content_block": {"type": "text", "text": ""}}), ("content_block_delta", {"index": 0, "delta": {"type": "text_delta", "text": json.dumps(cevap)}}),
-                 ("content_block_stop", {"index": 0}), ("message_delta", {"delta": {"stop_reason": "end_turn", "stop_sequence": None}, "usage": {"output_tokens": 5}}), ("message_stop", {})]
-            self.send_response(200)
-            self.send_header("content-type", "text/event-stream")
+            gelen.update(json.loads(self.rfile.read(int(self.headers["content-length"]))), yol=self.path)
+            self.send_response(yanit["kod"])
+            self.send_header("content-type", "text/event-stream" if yanit["kod"] == 200 else "application/json")
             self.end_headers()
-            for ad, v in o:
-                self.wfile.write(f"event: {ad}\ndata: {json.dumps({'type': ad, **v})}\n\n".encode())
+            self.wfile.write(yanit["govde"].encode())
 
         log_message = lambda *a: None
 
     h = HTTPServer(("127.0.0.1", 0), H)
     threading.Thread(target=h.serve_forever, daemon=True).start()
-    for k, v in dict(ANTHROPIC_API_KEY="deneme", ANTHROPIC_BASE_URL=f"http://127.0.0.1:{h.server_port}", NO_PROXY="127.0.0.1").items():
+    for k, v in dict(GEMINI_API_KEY="deneme", GOOGLE_GEMINI_BASE_URL=f"http://127.0.0.1:{h.server_port}", NO_PROXY="127.0.0.1").items():
         monkeypatch.setenv(k, v)
-    from app import veritabani, yapayzeka
+    from app import veritabani
     monkeypatch.setattr(veritabani, "VERI", tmp_path)
     veritabani.kur()
-    with veritabani.baglanti() as d:
-        assert yapayzeka.yapili_cevap(d, "s", "i", {"type": "object"}) == cevap
+
+    def kur(kod, govde):
+        yanit.update(kod=kod, govde=govde if isinstance(govde, str) else "".join(f"event: {o['event_type']}\ndata: {json.dumps(o)}\n\n" for o in govde))
+        return gelen
+    yield kur
     h.shutdown()
-    assert gelen["fallbacks"] == "default" and "server-side-fallback-2026-07-01" in gelen["beta"] and gelen["output_config"]["format"]["type"] == "json_schema"
+
+
+def _akis(metin, durum="completed"):
+    return [{"event_type": "interaction.created", "interaction": {"id": "i", "status": "in_progress"}},
+            {"event_type": "step.start", "index": 0, "step": {"type": "model_output", "content": []}},
+            *({"event_type": "step.delta", "index": 0, "delta": {"type": "text", "text": p}} for p in (metin[:7], metin[7:])),
+            {"event_type": "step.stop", "index": 0}, {"event_type": "interaction.completed", "interaction": {"id": "i", "status": durum}}]
+
+
+def test_gemini_pdf_ekstre_okur(gemini, tmp_path):
+    from app import ekstre, veritabani
+    c = dict(donem_baslangic="2026-12-01", donem_bitis="2026-12-31", acilis_bakiye=100, kapanis_bakiye=50.5, iban=None, para_birimi="TL", kart_son4=None, okunamayan_bolum=None, belge_suphesi=None,
+             satirlar=[dict(tarih="2026-12-05", aciklama="EFT", karsi_ad="A", karsi_iban=None, tutar=-49.5, bakiye=50.5)])
+    g = gemini(200, _akis(json.dumps(c)))
+    p = tmp_path / "e.pdf"
+    p.write_bytes(b"%PDF-1.4 deneme")
+    with veritabani.baglanti() as d:
+        r = ekstre.ai_ile(d, p, "pdf", "Banka")
+    assert r["satirlar"][0]["tutar"] == -4950 and r["kapanis"] == 5050
+    assert g["model"] == "gemini-4-carbon" and g["store"] is False and g["yol"].split("?")[0].endswith("/interactions")
+    assert g["response_format"]["schema"] == ekstre.SEMA and g["generation_config"]["thinking_level"] == "medium"
+    b = g["input"][0]["content"][0] if "content" in g["input"][0] else g["input"][0]
+    assert b["type"] == "document" and b["mime_type"] == "application/pdf" and b["data"]
+
+
+@pytest.mark.parametrize("kod,govde,beklenen", [
+    (400, json.dumps({"error": {"code": 400, "message": "API key not valid.", "status": "INVALID_ARGUMENT"}}), "geçersiz"),
+    (404, json.dumps({"error": {"code": 404, "message": "yok"}}), "model"),
+    (200, _akis('{"ozet": "ta', "incomplete"), "tamamlamadı"),
+    (200, _akis('{"ozet": "ta'), "okunamadı"),
+    (200, _akis("{}"), "eksik"),
+    (200, [{"event_type": "error", "error": {"message": "dolu"}}], "dolu"),
+])
+def test_gemini_hatalari_anlasilir(gemini, kod, govde, beklenen):
+    from app import veritabani, yapayzeka
+    gemini(kod, govde)
+    with veritabani.baglanti() as d, pytest.raises(yapayzeka.AiHata, match=beklenen):
+        yapayzeka.yapili_cevap(d, "s", "i", {"type": "object", "properties": {"ozet": {"type": "string"}}, "required": ["ozet"]})
+
+
+def test_eski_claude_ayari_temizlenir(monkeypatch, tmp_path):
+    from app import veritabani as V
+    monkeypatch.setattr(V, "VERI", tmp_path)
+    V.kur()
+    V.gizli_yaz(anthropic_anahtar="x", smtp_sifre="s")
+    with V.baglanti() as d:
+        d.execute("INSERT OR REPLACE INTO ayarlar VALUES('ai_model','claude-opus-5-6')")
+        d.commit()
+    V.kur()
+    with V.baglanti() as d:
+        assert V.ayar(d, "ai_model") == "gemini-4-carbon" and V.gizli_oku() == {"smtp_sifre": "s"}
