@@ -67,13 +67,15 @@ const taslakAd = () => `taslak:${S.ben.id}`;
 function taslakYaz() { if (S.ben) localStorage[taslakAd()] = JSON.stringify(Object.fromEntries(Object.entries(TASLAK).map(([s, L]) => [s, L.filter(r => Object.keys(r.e).length)]).filter(x => x[1].length))); }
 addEventListener('beforeunload', taslakYaz); setInterval(taslakYaz, 5000);
 async function git(s, secenek = {}) { if (S.tablo?.ed) S.tablo.bitir(true); if (s !== S.sayfa) S.ekstre = null; S.sayfa = s; S.q = s.startsWith('rapor:') ? (secenek.q || {}) : null; return ac(secenek); }
+/* Yavaş gelen eski ekran, sonradan açılan ekranın tablosunun yerine geçmesin */
+{ let t = null; Object.defineProperty(S, 'tablo', {get: () => t, set: x => { if (!x || x.kap.isConnected) t = x; }}); }
 const ac = dene(async (o = {}) => {
   const s = S.sayfa, k = $('#gov'), y = k.cloneNode(false); /* eski dinleyicileri at */ y.onclick = null; k.replaceWith(y); y.style.cssText = ''; y.tabIndex = -1;
   y.addEventListener('click', e => { const t = e.target.closest('[data-git],[data-rapor]'); if (!t) return; if (t.dataset.rapor) git('rapor:' + t.dataset.rapor); else if (t.dataset.git === 'ekstreler') { git('ekstreler'); ekstreYukle(); } else git(t.dataset.git, {sona: true}); });
   S.tablo = null; S.secim = null; sekmeCiz(); $('#fad').textContent = ''; $('#fic').textContent = ''; $('#top').textContent = '';
   const ad = sayfalar(grupBul(s)).find(x => x[0] === s)?.[1] || ''; $('#bas').innerHTML = kac(ad) + (S.proje ? `<small>${kac(refAd('projeler', S.proje))}</small>` : ''); document.title = `${ad} · SP Denetim`;
-  if (s.startsWith('rapor:')) await raporAc(y); else if (E[s]) { y.innerHTML = '<div class="sayfa">Yükleniyor…</div>'; await E[s](y); } else await sayfaAc(y, s, o);
-  if (S.sayfa === s) { seritCiz(); const t = !!S.tablo; $('.formul').classList.toggle('gizli', !t); $('#serit').classList.toggle('gizli', !$('#serit').children.length); S.tablo?.ciz(); }
+  try { if (s.startsWith('rapor:')) await raporAc(y); else if (E[s]) { y.innerHTML = '<div class="sayfa">Yükleniyor…</div>'; await E[s](y); } else await sayfaAc(y, s, o); } catch (x) { if (y.isConnected) throw x; }
+  if (y.isConnected) { seritCiz(); const t = !!S.tablo; $('.formul').classList.toggle('gizli', !t); $('#serit').classList.toggle('gizli', !$('#serit').children.length); S.tablo?.ciz(); }
 });
 function secildi(h) { S.secim = h; if (!h) return; $('#fad').textContent = h.ad; const ha = h.satir?.d && h.satir.h[h.sutun.ad], ip = ha || h.satir?.d && h.sutun.ipucu; $('#fic').innerHTML = h.metin && h.sutun.tip !== 'dosya' ? kac(h.metin) : ip ? `<span class="${ha ? 'eksi' : 'ip'}">${ha ? '' : kac(h.sutun.baslik) + ': '}${kac(ip)}</span>` : `<span class="soluk">${kac(h.sutun.baslik)}</span>`; $('#top').textContent = h.adet > 1 ? `Ortalama: ${NF.format(h.toplam / h.adet)}     Sayı: ${h.adet}     Toplam: ${NF.format(h.toplam)}` : ''; const r = h.satir; if (r !== S._sr) { S._sr = r; seritCiz(); } }
 
